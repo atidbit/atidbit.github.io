@@ -3,6 +3,7 @@ layout: cats
 title: Daily Cat Memes
 description: "A fresh cat meme every day. One cat, one meme, no noise."
 ---
+{% include cat-signup.html %}
 {%- assign memes = site.cat_memes | where_exp: "m", "m.date <= site.time" | sort: "date" | reverse -%}
 <h2 class="visually-hidden">Latest memes</h2>
 <div class="feed">

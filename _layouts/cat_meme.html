@@ -14,6 +14,7 @@ layout: cats
   <div class="meme-note">{{ content }}</div>
   {%- endif %}
 </article>
+{% include cat-signup.html %}
 {%- assign prev_ok = false -%}
 {%- if page.previous -%}{%- assign prev_ok = true -%}{%- endif -%}
 {%- assign next_ok = false -%}

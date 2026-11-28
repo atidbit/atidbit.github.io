@@ -103,3 +103,8 @@ main { padding-top: 16px; padding-bottom: 32px; }
   .meme-img img { transition: opacity .2s; }
   .meme-img:hover img { opacity: .93; }
 }
+
+/* Email signup */
+.cat-signup { margin: 0 0 24px; padding: 4px 2px 2px; text-align: center; }
+.cat-signup-line { margin: 0 0 10px; color: var(--muted); }
+.meme-single + .cat-signup { margin-top: 20px; margin-bottom: 8px; }
