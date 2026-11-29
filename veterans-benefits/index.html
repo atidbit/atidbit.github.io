@@ -220,6 +220,28 @@ permalink: /veterans-benefits/
       color: #9aa3ad;
       font-size: 0.88rem;
     }
+
+    .sitrep {
+      width: 100%;
+      max-width: 760px;
+      margin: 1.35rem auto 1.5rem;
+    }
+    .sitrep-frame {
+      aspect-ratio: 16 / 9;
+      width: 100%;
+      overflow: hidden;
+      background: var(--navy-deep);
+      border: 1px solid var(--brass);
+    }
+    .sitrep-frame iframe {
+      display: block;
+    }
+    .sitrep-caption {
+      margin: 0.55rem 0 0;
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
     @media (min-width: 48rem) {
       .sources, .channels {
         grid-template-columns: 1fr 1fr;
@@ -418,6 +440,12 @@ permalink: /veterans-benefits/
     <section id="news" aria-labelledby="news-heading">
       <h2 id="news-heading">VA news</h2>
       <p>Use these live official pages and feeds — not a single story that will go stale — to follow department announcements.</p>
+      <figure class="sitrep" id="sitrep">
+        <div class="sitrep-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=UULFnGRZ9C132rHuxZdzN5NP4A" title="Latest SITREP video from VA" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" style="width:100%;height:100%;border:0"></iframe>
+        </div>
+        <figcaption class="sitrep-caption"><a href="https://www.youtube.com/@vamadesimple" target="_blank" rel="noopener">Latest from VA’s official SITREP channel</a></figcaption>
+      </figure>
       <ul class="sources">
         <li>
           <a href="https://news.va.gov/">VA News</a>
