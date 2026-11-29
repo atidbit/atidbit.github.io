@@ -96,4 +96,10 @@ layout: null
 <priority>0.5</priority>
 </url>
 {%- endfor %}
+<url>
+<loc>https://atidbit.io/veterans-benefits/</loc>
+<lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
+<changefreq>always</changefreq>
+<priority>0.5</priority>
+</url>
 </urlset>
