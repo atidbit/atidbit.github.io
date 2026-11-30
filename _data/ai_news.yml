@@ -31,6 +31,167 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2026-11-30
+    heading: "Monday, Nov 30, 2026"
+    summary: >
+      Anthropic CEO Dario Amodei said the company has delayed pretraining its
+      next model to January while proposing rules to pace frontier AI, the UK
+      prime minister said last week's cyber attack on the DWP was AI-enabled,
+      AWS unveiled agent-ready Quick Docs, Sheets, and Slides, Apple signed news
+      publishers for Siri AI answers, and Mistral and IBM released small open
+      models.
+    sections:
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "Amodei says Anthropic delayed its next model's pretraining to January"
+            source: Dario Amodei
+            url: https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+            date: 2026-11-30
+            summary: "In \"We Must Pace the Frontier, Part 2,\" Amodei outlines proposed AI legislation, including a 60- to 90-day waiting period before much stronger models can be used to improve future ones. He says Anthropic pushed pretraining back at least six weeks to strengthen weight security and alignment, and will trial a 14-day waiting period itself."
+            image: /ai/images/2026/amodei-pace-frontier-part-2.jpg
+            image_alt: "Title card for Dario Amodei's essay We Must Pace the Frontier, Part 2"
+
+          - title: "UK prime minister says the DWP cyber attack was likely AI-enabled"
+            source: BBC News
+            url: https://www.bbc.com/news/articles/cm0evxd9x850o
+            date: 2026-11-30
+            summary: "Andy Burnham told the Liaison Committee the speed and nature of the attack suggest AI tools were used, and ordered an expert-led review. Public access to online pensions and benefits services remains suspended, with no evidence so far that personal data was taken."
+            image: /ai/images/2026/dwp-cyber-attack-ai.jpg
+            image_alt: "Prime Minister Andy Burnham at a House of Commons committee hearing"
+
+      - label: Tools
+        pill: Tools
+        items:
+          - title: "AWS launches Quick Docs, Sheets, and Slides built for people and agents"
+            source: Amazon
+            url: https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work
+            date: 2026-11-30
+            summary: "Agents can edit alongside employees with tracked changes, comments, and live data connections. Quick Docs enters preview in December, with Quick Sheets and Quick Slides following in January 2027."
+            image: /ai/images/2026/aws-quick-docs-sheets-slides.jpg
+            image_alt: "AWS Quick logo"
+
+          - title: "Apple partners with news publishers to bring reporting into Siri AI answers"
+            source: Apple Newsroom
+            url: https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/
+            date: 2026-11-30
+            summary: "Publishers including the Associated Press, BBC, CNN, and The Washington Post will supply past and real-time reporting for Siri AI's world-knowledge responses, which link back to the sources used."
+            image: /ai/images/2026/apple-siri-ai-news-partners.jpg
+            image_alt: "Apple logo"
+
+      - label: Models & Releases
+        pill: Models
+        items:
+          - title: "Mistral releases Clipstral, an open multimodal embedding model"
+            source: Mistral AI
+            url: https://mistral.ai/news/mistral-multimodal-embed/
+            date: 2026-11-30
+            summary: "The 1.2B-parameter model maps images, video, and multilingual text into one shared embedding space for search and classification. Weights and inference code are on Hugging Face under Apache 2.0."
+            image: /ai/images/2026/mistral-clipstral.jpg
+            image_alt: "Mistral graphic announcing Clipstral"
+
+          - title: "IBM releases open Granite models for converting and searching documents"
+            source: IBM Research
+            url: https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work
+            date: 2026-11-30
+            summary: "Granite Docling V2 (500M and 2B), Granite Vision 5.0 4B, and Granite Embedding 748M Vision R2 convert, read, and retrieve documents straight from page images, all under Apache 2.0."
+            image: /ai/images/2026/ibm-granite-docling-v2.jpg
+            image_alt: "Abstract nested hexagon illustration"
+
+      - label: Research
+        pill: Research
+        items:
+          - title: "MIT framework predicts when AI assistance helps or hurts human decisions"
+            source: MIT News
+            url: https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130
+            date: 2026-11-30
+            summary: "The model captures how human biases and an AI system's mechanics combine, showing teams can underperform when people don't realize the AI is telling them something they already know. The work will be presented at NeurIPS."
+            image: /ai/images/2026/mit-human-ai-teams.jpg
+            image_alt: "Illustration of an AI figure surrounded by professionals"
+
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "Ex-Stripe engineers raise $10 million for Vuon, a verification layer for AI agents"
+            source: Business Insider
+            url: https://www.businessinsider.com/ex-stripe-engineers-vuon-raised-10-million-ai-agents-predictable-2026-11
+            date: 2026-11-30
+            summary: "Vuon catches errors in agents' data queries and blocks actions until they follow company rules. Nat Friedman and Daniel Gross led the seed round."
+
+          - title: "Industrial vision AI startup Ripik.ai raises $14 million Series B"
+            source: VCCircle
+            url: https://www.vccircle.com/gajacapital-leads-series-b-funding-in-industrial-ai-startup-ripik-ai
+            date: 2026-11-30
+            summary: "Gaja Capital led the round for the Noida-based company, which monitors steel, mining, and cement operations with computer vision and AI agents and plans to expand into digital twins and robotics."
+            image: /ai/images/2026/ripik-ai-series-b.jpg
+            image_alt: "Ripik.ai founder and CEO Pinak Dattaray"
+    stocks:
+      as_of: "2026-11-27"
+      as_of_label: "Prices as of market close Fri Nov 27, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 150.49
+          change: 1.19
+          change_pct: 0.80
+        - ticker: MSFT
+          name: Microsoft
+          price: 492.85
+          change: 2.92
+          change_pct: 0.60
+        - ticker: GOOGL
+          name: Alphabet
+          price: 274.96
+          change: 1.86
+          change_pct: 0.68
+        - ticker: META
+          name: Meta
+          price: 628.96
+          change: 19.07
+          change_pct: 3.13
+        - ticker: AMZN
+          name: Amazon
+          price: 254.12
+          change: 9.69
+          change_pct: 3.96
+        - ticker: AAPL
+          name: Apple
+          price: 358.54
+          change: 2.96
+          change_pct: 0.83
+        - ticker: AMD
+          name: AMD
+          price: 424.54
+          change: 18.51
+          change_pct: 4.56
+        - ticker: TSM
+          name: TSMC
+          price: 353.34
+          change: 11.00
+          change_pct: 3.21
+        - ticker: AVGO
+          name: Broadcom
+          price: 312.34
+          change: 11.48
+          change_pct: 3.82
+        - ticker: PLTR
+          name: Palantir
+          price: 172.17
+          change: 8.58
+          change_pct: 5.24
+        - ticker: ANT
+          name: Anthropic
+          price: 91.88
+          change: 9.09
+          change_pct: 10.98
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 133.59
+          change: 6.15
+          change_pct: 4.83
+
   - id: 2026-11-29
     heading: "Sunday, Nov 29, 2026"
     summary: >
