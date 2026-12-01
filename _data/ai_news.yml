@@ -31,6 +31,150 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2026-12-01
+    heading: "Tuesday, Dec 1, 2026"
+    summary: >
+      Nvidia CEO Jensen Huang told House committees he believes Nvidia complied
+      with export-control laws, Cloudflare said Anthropic's new lattice papers do
+      not threaten deployed post-quantum encryption, Nvidia previewed Nemotron 4
+      Super and other open models, StepFun released its Step 5 flagship, Ai2
+      open-sourced the DR Tulu 2 research agent, and AWS said Claude will run in
+      customer data centers for the first time.
+    sections:
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "Jensen Huang tells Congress he believes Nvidia complied with export controls"
+            source: CNBC
+            url: https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html
+            date: 2026-12-01
+            summary: "In a prepared statement before closed-door interviews with the House Foreign Affairs and China Select Committees, Huang said Nvidia has not sold restricted chips to any customer it believed would divert them to China, and that he did not believe Megaspeed executive Alice Huang was a spy. He appears publicly before the Senate Banking Committee on Thursday."
+            image: /ai/images/2026/jensen-huang-congress-testimony.jpg
+            image_alt: "Jensen Huang arrives on Capitol Hill surrounded by reporters and police"
+
+          - title: "Cloudflare says post-quantum encryption is still safe after Anthropic's lattice papers"
+            source: Cloudflare Blog
+            url: https://blog.cloudflare.com/pq-is-still-safe/
+            date: 2026-12-01
+            summary: "Anthropic's four papers describe quantum algorithms against the lattice problems behind ML-KEM and ML-DSA, but Cloudflare calls them galactic: they would need a quantum computer with billions of logical qubits and would be slower than known classical attacks at deployed parameters. 73% of human traffic to Cloudflare is now post-quantum encrypted."
+            image: /ai/images/2026/cloudflare-pq-still-safe.jpg
+            image_alt: "Cloudflare Blog title card reading Post-quantum cryptography is still safe"
+
+      - label: Models & Releases
+        pill: Models
+        items:
+          - title: "Nvidia previews Nemotron 4 Super and new open models for industry"
+            source: NVIDIA Newsroom
+            url: https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries
+            date: 2026-12-01
+            summary: "Announced at GTC Washington, D.C., Nemotron 4 Super arrives in early 2027 as the first of a new open model family for coding and knowledge-work agents. Nvidia also unveiled the 8B Nemotron 3.5 Decision model, GR00T 2 for robotics, CodonFM 5B for biology, and a Model Risk Bench built with partners including Microsoft."
+            image: /ai/images/2026/nvidia-nemotron-4-open-models.jpg
+            image_alt: "Nvidia open models announcement graphic"
+
+          - title: "StepFun releases Step 5, its upgraded flagship model for agentic work"
+            source: StepFun
+            url: https://www.stepfun.com/step-5/
+            date: 2026-12-01
+            summary: "Step 5 scores 40 on the Artificial Analysis Intelligence Index, up from 29 for Step 5 Preview, while using 53% fewer output tokens per task. It accepts text, image, and video input with a 1M-token context window and is available through the StepFun API."
+            image: /ai/images/2026/stepfun-step-5.jpg
+            image_alt: "Stylized number 5 graphic for StepFun Step 5"
+
+      - label: Research
+        pill: Research
+        items:
+          - title: "Ai2 releases DR Tulu 2, a 4B open deep research agent"
+            source: Ai2 on Hugging Face
+            url: https://huggingface.co/blog/allenai/dr-tulu2
+            date: 2026-12-01
+            summary: "Trained in simulated search environments built with the new DR-Anything framework, DR-Tulu2-4B sets a new state of the art among open deep research agents on 9 of 10 benchmarks. Ai2 is releasing the weights, training infrastructure, and environments."
+            image: /ai/images/2026/ai2-dr-tulu-2.jpg
+            image_alt: "DR Tulu 2 logo with a browser window illustration"
+
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "AWS will let enterprises run Anthropic's Claude in their own data centers"
+            source: Unite.AI
+            url: https://www.unite.ai/aws-to-offer-claude-in-customer-data-centers-through-ai-factories/
+            date: 2026-12-01
+            summary: "Announced at re:Invent, Claude will be available on-premises for the first time through AWS AI Factories and Amazon Bedrock, with Nitro v7 isolation keeping prompts and outputs out of reach of both AWS and Anthropic. The companies also announced Claude Managed Agents for Amazon Bedrock."
+            image: /ai/images/2026/aws-claude-on-premises.jpg
+            image_alt: "Illustration of a data center with cloud and security icons"
+
+          - title: "Mint Security launches with $35 million to secure enterprise AI agents"
+            source: Newswire
+            url: https://www.newswire.com/newsroom/en/computers-technology-and-internet/mint-security-raises-35m-to-make-securing-ai-agents-as-easy-as-using-th-1257269
+            date: 2026-12-01
+            summary: "Accel, Dell Technologies Capital, and Picture Capital backed the Tel Aviv company, whose platform discovers and monitors AI agents across endpoints, SaaS, and cloud and stops threats in real time using its own in-house security models."
+            image: /ai/images/2026/mint-security-35m.jpg
+            image_alt: "Photo accompanying Mint Security's funding announcement"
+    stocks:
+      as_of: "2026-11-30"
+      as_of_label: "Prices as of market close Mon Nov 30, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 152.55
+          change: 2.06
+          change_pct: 1.37
+        - ticker: MSFT
+          name: Microsoft
+          price: 487.20
+          change: -5.65
+          change_pct: -1.15
+        - ticker: GOOGL
+          name: Alphabet
+          price: 295.16
+          change: 20.20
+          change_pct: 7.35
+        - ticker: META
+          name: Meta
+          price: 633.47
+          change: 4.51
+          change_pct: 0.72
+        - ticker: AMZN
+          name: Amazon
+          price: 258.74
+          change: 4.62
+          change_pct: 1.82
+        - ticker: AAPL
+          name: Apple
+          price: 354.00
+          change: -4.54
+          change_pct: -1.27
+        - ticker: AMD
+          name: AMD
+          price: 427.78
+          change: 3.24
+          change_pct: 0.76
+        - ticker: TSM
+          name: TSMC
+          price: 365.37
+          change: 12.03
+          change_pct: 3.40
+        - ticker: AVGO
+          name: Broadcom
+          price: 324.30
+          change: 11.96
+          change_pct: 3.83
+        - ticker: PLTR
+          name: Palantir
+          price: 168.39
+          change: -3.78
+          change_pct: -2.20
+        - ticker: ANT
+          name: Anthropic
+          price: 106.45
+          change: 14.57
+          change_pct: 15.86
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 137.92
+          change: 4.33
+          change_pct: 3.24
+
   - id: 2026-11-30
     heading: "Monday, Nov 30, 2026"
     summary: >
@@ -39,7 +183,8 @@ days:
       prime minister said last week's cyber attack on the DWP was AI-enabled,
       AWS unveiled agent-ready Quick Docs, Sheets, and Slides, Apple signed news
       publishers for Siri AI answers, and Mistral and IBM released small open
-      models.
+      models. OpenAI also proposed evolving limits on superintelligence, and
+      Nvidia required GPU-location verification for overseas neoclouds.
     sections:
       - label: Policy & Safety
         pill: Policy
@@ -60,6 +205,38 @@ days:
             image: /ai/images/2026/dwp-cyber-attack-ai.jpg
             image_alt: "Prime Minister Andy Burnham at a House of Commons committee hearing"
 
+          - title: "OpenAI proposes evolving limits on how capable superintelligence becomes"
+            source: OpenAI
+            url: https://openai.com/index/people-must-remain-in-control-of-the-future/
+            date: 2026-11-30
+            summary: "In a post by Sam Altman, Greg Brockman, and OpenAI, the company proposes shared standards built on two principles: evolving limits on how smart superintelligence becomes relative to people, and proof of sufficient safeguards before passing each capability threshold. It suggests perplexity as a basis for a shared capability measure."
+            image: /ai/images/2026/openai-people-in-control.jpg
+            image_alt: "OpenAI title card reading People must remain in control of the future"
+
+          - title: "Nvidia will require chip-location verification for overseas neocloud customers"
+            source: NVIDIA Newsroom
+            url: https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs
+            date: 2026-11-30
+            summary: "Non-US neocloud providers must use Fleet Intelligence, which lets customers verify GPU identity and location for BIS audits and covers more than 100,000 datacenter GPUs. Nvidia also created a chief compliance officer role and a new vice president of global intelligence and national security."
+            image: /ai/images/2026/nvidia-export-compliance.jpg
+            image_alt: "Nvidia headquarters building and logo sign"
+
+          - title: "Google adds a setting to keep Search history while opting out of AI training"
+            source: Google
+            url: https://blog.google/products-and-platforms/products/search/search-services-history-controls/
+            date: 2026-11-30
+            summary: "A new control lets users keep Search Services History on while opting out of having future activity in Search, Maps, and Shopping used to train generative AI models. It rolls out globally over the coming months."
+            image: /ai/images/2026/google-search-history-ai-opt-out.jpg
+            image_alt: "Illustration of a laptop with search, toggle, and settings icons"
+
+          - title: "FBI launches Countershift campaign against faster, automated cyberattacks"
+            source: FBI
+            url: https://www.fbi.gov/investigate/cyber/countershift
+            date: 2026-11-30
+            summary: "Over 90 days, the FBI will highlight six shifts in the threat landscape, starting with attackers using automated tools to break into networks faster, and pair each with a defensive action to help organizations keep essential services running during an intrusion."
+            image: /ai/images/2026/fbi-countershift.jpg
+            image_alt: "FBI seal on a dark blue background"
+
       - label: Tools
         pill: Tools
         items:
@@ -78,6 +255,14 @@ days:
             summary: "Publishers including the Associated Press, BBC, CNN, and The Washington Post will supply past and real-time reporting for Siri AI's world-knowledge responses, which link back to the sources used."
             image: /ai/images/2026/apple-siri-ai-news-partners.jpg
             image_alt: "Apple logo"
+
+          - title: "Cursor becomes Grok Build"
+            source: Grok
+            url: https://grok.com/news/cursor-is-now-grok-build
+            date: 2026-11-30
+            summary: "SpaceXSI is unifying its coding products under the Grok Build name: the Cursor desktop app becomes Grok Build with a rewritten Agents Window, and the Grok Build TUI gains Cursor's agent harness and third-party models. Users who tag @Cursor in Slack or GitHub should switch to @Build starting December 7."
+            image: /ai/images/2026/grok-build-cursor.jpg
+            image_alt: "Grok Build logo"
 
       - label: Models & Releases
         pill: Models
