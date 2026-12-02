@@ -31,6 +31,175 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2026-12-02
+    heading: "Wednesday, Dec 2, 2026"
+    summary: >
+      OpenAI brought its dots assistants to ChatGPT Plus worldwide, Amazon
+      released Ergo as an open-weights model for coding and agents at re:Invent,
+      Ai2 open-sourced the MolmoWeb 2 web agents, Google DeepMind introduced
+      CellGemma for predicting how cells respond to treatments, the EU AI Act's
+      ban on nudification apps took effect, and 42 state attorneys general
+      objected to bankrupt Character.AI selling user data.
+    sections:
+      - label: Models & Releases
+        pill: Models
+        items:
+          - title: "OpenAI brings dots, its proactive assistant, to ChatGPT Plus worldwide"
+            source: OpenAI
+            url: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/
+            date: 2026-12-02
+            summary: "Dots are now available globally on Plus, Pro, Business Standard, and Business Premium plans, are enabled by default on ChatGPT Enterprise, and are expanding to the EEA, the UK, and Switzerland. Enterprise teams can try them at no additional charge through January 13, 2027."
+            image: /ai/images/2026/openai-dots-chatgpt-plus.jpg
+            image_alt: "Fuzzy cartoon characters under the headline Bringing dots to more people in ChatGPT"
+
+          - title: "Amazon releases Ergo, an open-weights model for coding and agents"
+            source: AWS News Blog
+            url: https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/
+            date: 2026-12-01
+            summary: "Announced at re:Invent, Ergo runs at over 400 output tokens per second on Amazon Bedrock at $1 per million input tokens and $3 per million output tokens. AWS says it completed its internal holdback tasks 50% faster at 10% lower cost than Kimi K3.1 Pro, and customers can run the open weights on their own infrastructure."
+            image: /ai/images/2026/amazon-ergo-open-weights.jpg
+            image_alt: "AWS title card reading Building for more ambitious agents"
+
+      - label: Research
+        pill: Research
+        items:
+          - title: "Ai2 open-sources MolmoWeb 2 visual web agents trained with reinforcement learning"
+            source: Ai2 on Hugging Face
+            url: https://huggingface.co/blog/allenai/molmoweb2
+            date: 2026-12-02
+            summary: "Ai2 released weights and training data for three sizes from 4B to 27B. Reinforcement learning on live websites raised the 27B model's Online-Mind2Web task success from 64.8% to 75.3%, and it refuses 95.5% of harmful requests on WebTailBench-Refusals."
+            image: /ai/images/2026/ai2-molmoweb-2.jpg
+            image_alt: "Diagram of browser windows linked by a path, with the MolmoWeb 2 logo"
+
+          - title: "Google DeepMind's CellGemma predicts how cells respond to drugs and gene edits"
+            source: Google Blog
+            url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/
+            date: 2026-12-01
+            summary: "Built on Gemma 4 E4B and trained on more than 564 million cell states, the open model runs on a single workstation GPU. With academic partners, it helped identify drugs that sensitize previously resistant tumor cells to CAR T immunotherapy, a finding verified in the lab."
+            image: /ai/images/2026/deepmind-cellgemma.jpg
+            image_alt: "CellGemma wordmark over a blue network of cell-like shapes"
+
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "EU AI Act ban on nudification apps starts applying"
+            source: European Commission
+            url: https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en
+            date: 2026-12-02
+            summary: "From December 2, AI systems that generate non-consensual sexual or intimate content or child sexual abuse material can no longer be placed on the EU market without adequate technical safeguards. The prohibition also applies to anyone who runs or uses such apps for that purpose."
+            image: /ai/images/2026/eu-ai-act-nudification-ban.jpg
+            image_alt: "Close-up of hands holding a smartphone"
+
+          - title: "Bankrupt Character.AI moves to sell user data for $10 million as state AGs object"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/
+            date: 2026-12-01
+            summary: "Data from 21 million U.S. accounts, including conversations and location metadata, is up for auction, with an anonymous LLC as the only disclosed bidder. North Carolina's attorney general and 41 others objected that the buyer would not have to honor Character.AI's privacy policy."
+            image: /ai/images/2026/character-ai-data-sale.jpg
+            image_alt: "Stylized illustration of a young woman holding a phone, with the c.ai logo"
+
+          - title: "OpenAI brings its Daybreak cyber-defense models to Amazon Bedrock"
+            source: OpenAI
+            url: https://openai.com/index/openai-aws-reinvent-2026/
+            date: 2026-12-01
+            summary: "Eligible AWS customers can now use GPT-6 Cyber through Daybreak Red and GPT-6 Sol and Luna through Daybreak Blue to find exploitable flaws and test defenses. OpenAI is offering up to $25 million in AWS credits to eligible customers in essential services industries."
+            image: /ai/images/2026/openai-aws-daybreak-bedrock.jpg
+            image_alt: "Green gradient title card reading OpenAI and AWS expand partnership at re:Invent"
+
+      - label: Tools
+        pill: Tools
+        items:
+          - title: "AWS previews Greenlight to keep AI agents within approved rules"
+            source: About Amazon
+            url: https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates
+            date: 2026-12-01
+            summary: "Organizations write the rules their agents must follow in natural language, and Greenlight uses automated reasoning to turn them into deterministic rules. AWS also announced Bedrock Gateway, which sets dollar spending limits per user, group, or IAM role, and smart routing between models."
+            image: /ai/images/2026/aws-reinvent-2026-briefing.jpg
+            image_alt: "AWS re:Invent 2026 news briefing title card"
+
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "Eon raises $250 million at a $7 billion valuation to ready enterprise data for AI"
+            source: Eon
+            url: https://www.eon.io/blog/eon-raises-250m-to-expand-the-autonomous-data-foundation-for-the-ai-era
+            date: 2026-12-01
+            summary: "Georgian led the round. Eon says its ARR grew more than 10x in the past year, and it recently launched Eon Yukon, a data layer for agents and analytics, and Era, a simulated company for testing agents before deployment."
+            image: /ai/images/2026/eon-250m-raise.jpg
+            image_alt: "Eon logo with the text The autonomous data foundation for the AI era"
+
+          - title: "Kernel raises $60 million to give AI agents secure browsers"
+            source: Kernel
+            url: https://www.kernel.sh/blog/series-b-announcement
+            date: 2026-12-01
+            summary: "Lightspeed led the Series B at a $600 million valuation. Kernel has created more than 200 million browsers for over 4,000 companies and is building identity, login, and payment layers so websites can trust agents."
+    stocks:
+      as_of: "2026-12-01"
+      as_of_label: "Prices as of market close Tue Dec 1, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 156.67
+          change: 4.12
+          change_pct: 2.70
+        - ticker: MSFT
+          name: Microsoft
+          price: 475.46
+          change: -11.74
+          change_pct: -2.41
+        - ticker: GOOGL
+          name: Alphabet
+          price: 299.98
+          change: 4.82
+          change_pct: 1.63
+        - ticker: META
+          name: Meta
+          price: 647.97
+          change: 14.50
+          change_pct: 2.29
+        - ticker: AMZN
+          name: Amazon
+          price: 262.48
+          change: 3.74
+          change_pct: 1.45
+        - ticker: AAPL
+          name: Apple
+          price: 351.19
+          change: -2.81
+          change_pct: -0.79
+        - ticker: AMD
+          name: AMD
+          price: 463.70
+          change: 35.92
+          change_pct: 8.40
+        - ticker: TSM
+          name: TSMC
+          price: 378.32
+          change: 12.95
+          change_pct: 3.54
+        - ticker: AVGO
+          name: Broadcom
+          price: 341.86
+          change: 17.56
+          change_pct: 5.41
+        - ticker: PLTR
+          name: Palantir
+          price: 180.55
+          change: 12.16
+          change_pct: 7.22
+        - ticker: ANT
+          name: Anthropic
+          price: 110.76
+          change: 4.31
+          change_pct: 4.05
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 137.50
+          change: -0.42
+          change_pct: -0.30
+
   - id: 2026-12-01
     heading: "Tuesday, Dec 1, 2026"
     summary: >
