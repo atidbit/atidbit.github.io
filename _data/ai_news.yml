@@ -31,6 +31,140 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2026-12-03
+    heading: "Thursday, Dec 3, 2026"
+    summary: >
+      Google introduced Gemini 4 Live and Gemini 4 Live Translate for faster
+      real-time voice, Ai2 released Molmo 3 with 3D understanding, Anthropic
+      published a study of 2,000 Claude users on AI use and wellbeing, major
+      tech companies backed a faster move to post-quantum cryptography, OpenAI
+      and Salesforce expanded their partnership, and Jeff Dean's Discovery Loop
+      raised a $1.2 billion seed round.
+    sections:
+      - label: Models & Releases
+        pill: Models
+        items:
+          - title: "Google introduces Gemini 4 Live and Gemini 4 Live Translate for real-time voice"
+            source: Google Blog
+            url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/
+            date: 2026-12-02
+            summary: "Google says Gemini 4 Live is more than 3x faster than Gemini 3.8 Live, with initial latency down to 0.39 seconds and adjustable thinking levels. Gemini 4 Live Translate cuts live translation wait times from over three seconds to under two across 70+ languages, and developers get more than 2,000 preset voices."
+            image: /ai/images/2026/gemini-4-live.jpg
+            image_alt: "Google blog header image for Gemini 4 Live and Gemini 4 Live Translate"
+
+          - title: "Ai2 releases Molmo 3, an open vision-language model with 3D understanding"
+            source: Ai2 on Hugging Face
+            url: https://huggingface.co/blog/allenai/molmo3
+            date: 2026-12-03
+            summary: "Molmo 3 ships with open weights, data, and code and adds scene geometry, 3D grounding, and spatial reasoning to Molmo 2's image and video skills. Ai2 reports that on its Normal-Eval benchmark, 74.7% of Molmo 3 8B's predictions land within 11.25 degrees of the reference, ahead of the closed models it tested."
+            image: /ai/images/2026/ai2-molmo-3.jpg
+            image_alt: "Ai2 header image for the Molmo 3 release"
+
+      - label: Research
+        pill: Research
+        items:
+          - title: "Anthropic studies how AI use relates to wellbeing among 2,000 Claude users"
+            source: Anthropic
+            url: https://www.anthropic.com/research/wellbeing-ai-use
+            date: 2026-12-02
+            summary: "Anthropic surveyed and interviewed about 2,000 Claude.ai users in March and followed up with 624 of them in September. Participants' sense of their own capabilities dipped slightly over six months, especially among 18- to 24-year-olds, but the researchers found no sign that changes in Claude use explained the drop."
+            image: /ai/images/2026/anthropic-wellbeing-study.jpg
+            image_alt: "Anthropic illustration for its wellbeing and AI use study"
+
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "Major AI and cloud companies back a faster move to post-quantum cryptography"
+            source: Anthropic
+            url: https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
+            date: 2026-12-02
+            summary: "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a joint statement supporting U.S. government guidance to migrate to NIST's post-quantum cryptography standards as soon as possible, and said they are working to help organizations make the change."
+            image: /ai/images/2026/post-quantum-joint-statement.jpg
+            image_alt: "Anthropic header image for the joint statement on post-quantum cryptography"
+
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "OpenAI and Salesforce bring Salesforce workflows into ChatGPT and dots"
+            source: OpenAI
+            url: https://openai.com/index/expanding-our-salesforce-partnership/
+            date: 2026-12-02
+            summary: "An enhanced Salesforce plugin, now in beta, adds Sales, Marketing Cloud, and Revenue Cloud workflows to ChatGPT and lets teams hand ongoing work to dots. Salesforce will also build more products on OpenAI models and give ChatGPT Enterprise and Codex to all its developers and knowledge workers."
+            image: /ai/images/2026/openai-salesforce-partnership.jpg
+            image_alt: "OpenAI and Salesforce partnership social image"
+
+          - title: "Jeff Dean's AI startup Discovery Loop raises a $1.2 billion seed round"
+            source: Reuters
+            url: https://www.reuters.com/5f374b32b07b/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/
+            date: 2026-12-02
+            summary: "Radical Ventures and Khosla Ventures led the round, with Lightspeed, Kleiner Perkins, Doerr Capital, and Alphabet also participating. The public benefit corporation, co-founded by the former Google chief scientist, aims to build AI that solves problems in machine learning, science, and engineering."
+    stocks:
+      as_of: "2026-12-02"
+      as_of_label: "Prices as of market close Wed Dec 2, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 151.72
+          change: -4.95
+          change_pct: -3.16
+        - ticker: MSFT
+          name: Microsoft
+          price: 476.54
+          change: 1.08
+          change_pct: 0.23
+        - ticker: GOOGL
+          name: Alphabet
+          price: 291.63
+          change: -8.35
+          change_pct: -2.78
+        - ticker: META
+          name: Meta
+          price: 646.30
+          change: -1.67
+          change_pct: -0.26
+        - ticker: AMZN
+          name: Amazon
+          price: 262.47
+          change: -0.01
+          change_pct: -0.00
+        - ticker: AAPL
+          name: Apple
+          price: 350.95
+          change: -0.24
+          change_pct: -0.07
+        - ticker: AMD
+          name: AMD
+          price: 457.75
+          change: -5.95
+          change_pct: -1.28
+        - ticker: TSM
+          name: TSMC
+          price: 370.61
+          change: -7.71
+          change_pct: -2.04
+        - ticker: AVGO
+          name: Broadcom
+          price: 340.36
+          change: -1.50
+          change_pct: -0.44
+        - ticker: PLTR
+          name: Palantir
+          price: 183.84
+          change: 3.29
+          change_pct: 1.82
+        - ticker: ANT
+          name: Anthropic
+          price: 111.78
+          change: 1.02
+          change_pct: 0.92
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 139.87
+          change: 2.37
+          change_pct: 1.72
+
   - id: 2026-12-02
     heading: "Wednesday, Dec 2, 2026"
     summary: >
