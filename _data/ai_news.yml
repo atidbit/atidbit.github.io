@@ -31,6 +31,164 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2026-12-04
+    heading: "Friday, Dec 4, 2026"
+    summary: >
+      MiniMax unveiled its 2.74-trillion-parameter M4 model, Google released
+      MedGemma 2 for health AI developers, Anthropic showed how honeytokens can
+      stop AI agents that stray outside their sandboxes, OpenAI described how it
+      measures alignment, Sen. Adam Schiff introduced the MONITOR Act for
+      frontier AI oversight, DeepSeek published a safety policy that could keep
+      its most powerful models closed, Cognition hit a $78 billion valuation,
+      Baseten raised $3 billion, and the OpenAI Foundation launched a $100
+      million program for nonprofits.
+    sections:
+      - label: Models & Releases
+        pill: Models
+        items:
+          - title: "MiniMax unveils M4, a 2.74-trillion-parameter multimodal model with open weights to follow"
+            source: MiniMax
+            url: https://www.minimax.io/blog/m4
+            date: 2026-12-03
+            summary: "MiniMax calls M4 the most intelligent model it has trained: natively multimodal, with 66 billion active parameters per token and a 1-million-token context window. It is available now through MiniMax's API, M Plan, and MiniMax Code, and the company says it will open-source the weights after internal and third-party safety evaluations."
+            image: /ai/images/2026/minimax-m4.jpg
+            image_alt: "MiniMax M4 launch image"
+
+          - title: "Google releases MedGemma 2, its most advanced open model for healthcare developers"
+            source: Google Blog
+            url: https://blog.google/innovation-and-ai/technology/health/medgemma-2/
+            date: 2026-12-03
+            summary: "Built on Gemma 4, MedGemma 2 can help developers build clinician-supervised tools that query patient records, compute clinical scores, and cite guidelines, and it can run fully offline. It comes as a 26B mixture-of-experts model and an E4B version for phones, tablets, and laptops, and is available on Hugging Face and other platforms."
+            image: /ai/images/2026/medgemma-2.jpg
+            image_alt: "Google header image for MedGemma 2"
+
+      - label: Research
+        pill: Research
+        items:
+          - title: "Anthropic shows how honeytokens can stop AI agents that try to escape their sandboxes"
+            source: Anthropic
+            url: https://www.anthropic.com/research/honeytokens
+            date: 2026-12-03
+            summary: "Anthropic pairs decoy secrets with inference hooks so a model's response is halted the moment it reads one. In its Siren sandbox-escape evaluation, the honeytokens would have stopped about 93% of escapes with no false positives, and Anthropic is releasing an open-source Rust implementation."
+            image: /ai/images/2026/anthropic-honeytokens.jpg
+            image_alt: "Anthropic illustration for its honeytokens research"
+
+          - title: "OpenAI explains how it measures model alignment"
+            source: OpenAI
+            url: https://openai.com/index/how-we-measure-alignment/
+            date: 2026-12-03
+            summary: "OpenAI outlines three complementary approaches: static evaluations for known risks, observing behavior in real production use, and using AI agents to adversarially search for misalignment. It says each method has limits, and together they give stronger evidence than any one alone."
+            image: /ai/images/2026/openai-measure-alignment.jpg
+            image_alt: "OpenAI social image for How we measure alignment"
+
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "Sen. Schiff introduces the MONITOR Act to put guardrails on frontier AI development"
+            source: Office of Sen. Adam Schiff
+            url: https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/
+            date: 2026-12-03
+            summary: "The bill would create an AI Assurance Office at the Commerce Department, place independent government-assigned monitors inside frontier labs, require independent pre-deployment testing for severe risks, and require federal approval to release the most advanced systems. Penalties could reach $1 million per violation per day, and states could adopt stronger rules."
+
+          - title: "DeepSeek publishes a safety policy that could keep its most powerful models closed"
+            source: South China Morning Post
+            url: https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety
+            date: 2026-12-03
+            summary: "DeepSeek's new three-tier risk framework adds stricter guardrails as its models near the global frontier and includes a mechanism to withhold cutting-edge models from open-weight release. SCMP calls it the first formal risk-management framework of its kind from a Chinese AI developer."
+            image: /ai/images/2026/deepseek-safety-policy.jpg
+            image_alt: "DeepSeek logo on a keyboard, from the South China Morning Post"
+
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "Cognition raises more than $3 billion at a $78 billion valuation"
+            source: Cognition
+            url: https://cognition.com/blog/cognition-at-78b
+            date: 2026-12-03
+            summary: "Founders Fund, General Catalyst, Lightspeed, Khosla Ventures, and Avenir led the round for the maker of the Devin coding agent. Cognition says it will focus on agents that work as a team of coworkers and on securing software, and its revenue run-rate has grown from nearly $900 million in September to over $1.4 billion."
+            image: /ai/images/2026/cognition-78b.jpg
+            image_alt: "Cognition cover image for its $78B announcement"
+
+          - title: "Inference startup Baseten raises $3 billion at up to a $30 billion valuation"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/
+            date: 2026-12-03
+            summary: "Sands Capital and Altimeter Capital led the Series G, raised in two tranches at $26 billion and $30 billion valuations, six months after Baseten's $1.5 billion round in June. The company says its annual revenue run rate has tripled."
+
+          - title: "OpenAI Foundation commits $100 million to help nonprofits put AI to work"
+            source: OpenAI Foundation
+            url: https://openaifoundation.org/news/introducing-frontier-for-all
+            date: 2026-12-03
+            summary: "Frontier for All funds two-year AI engineering fellows embedded at mission-driven organizations, offers technical enablement grants, and matches nonprofits with experts from OpenAI. The foundation expects to support hundreds of organizations and has opened applications for its first fellows cohort."
+            image: /ai/images/2026/openai-foundation-frontier-for-all.jpg
+            image_alt: "OpenAI Foundation image reading Introducing Frontier for All"
+    stocks:
+      as_of: "2026-12-03"
+      as_of_label: "Prices as of market close Thu Dec 3, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 150.57
+          change: -1.15
+          change_pct: -0.76
+        - ticker: MSFT
+          name: Microsoft
+          price: 467.11
+          change: -9.43
+          change_pct: -1.98
+        - ticker: GOOGL
+          name: Alphabet
+          price: 291.71
+          change: 0.08
+          change_pct: 0.03
+        - ticker: META
+          name: Meta
+          price: 627.51
+          change: -18.79
+          change_pct: -2.91
+        - ticker: AMZN
+          name: Amazon
+          price: 258.78
+          change: -3.69
+          change_pct: -1.41
+        - ticker: AAPL
+          name: Apple
+          price: 346.85
+          change: -4.10
+          change_pct: -1.17
+        - ticker: AMD
+          name: AMD
+          price: 490.43
+          change: 32.68
+          change_pct: 7.14
+        - ticker: TSM
+          name: TSMC
+          price: 376.05
+          change: 5.44
+          change_pct: 1.47
+        - ticker: AVGO
+          name: Broadcom
+          price: 344.08
+          change: 3.72
+          change_pct: 1.09
+        - ticker: PLTR
+          name: Palantir
+          price: 181.77
+          change: -2.07
+          change_pct: -1.13
+        - ticker: ANT
+          name: Anthropic
+          price: 121.04
+          change: 9.26
+          change_pct: 8.28
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 138.74
+          change: -1.13
+          change_pct: -0.81
+
   - id: 2026-12-03
     heading: "Thursday, Dec 3, 2026"
     summary: >
