@@ -31,6 +31,159 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2026-12-05
+    heading: "Saturday, Dec 5, 2026"
+    summary: >
+      Alibaba's Qwen team released the open-weight Qwen4-35B-A3B, Google made
+      Gemini 4 Neon available in AI Mode, Microsoft widened its Copilot Code
+      preview on Windows, Grok Build added tools for post-quantum migrations,
+      the Justice Department issued guidance on corporate AI compliance, House
+      lawmakers circulated a draft SAFE AI Act for frontier models, OpenAI
+      signed a statewide deal with California, and Nvidia said it would miss
+      its quarterly filing deadline.
+    sections:
+      - label: Models & Releases
+        pill: Models
+        items:
+          - title: "Alibaba's Qwen team releases Qwen4-35B-A3B, an open multimodal model with a 1M-token context"
+            source: Hugging Face
+            url: https://huggingface.co/blog/qwen4
+            date: 2026-12-04
+            summary: "The first production model of the Qwen 4 generation is a mixture-of-experts model with about 35B main parameters and about 3.8B active per token. It takes text, image, and video input, supports a 1-million-token context window, is licensed under Apache-2.0, and launched with day-0 support in tools such as transformers, llama.cpp, vLLM, and MLX."
+            image: /ai/images/2026/qwen4-35b-a3b.jpg
+            image_alt: "Qwen 4 thumbnail from the Hugging Face blog"
+
+          - title: "Gemini 4 Neon is now available in AI Mode in Google Search"
+            source: 9to5Google
+            url: https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/
+            date: 2026-12-04
+            summary: "Google Search users with AI Pro and AI Ultra can now pick Gemini 4 Neon or Carbon to power AI Mode from the + button on mobile or desktop. AI Mode still defaults to Gemini 4 Hydrogen, Google's most cost-effective model."
+            image: /ai/images/2026/gemini-4-neon-ai-mode.jpg
+            image_alt: "Gemini 4 Neon in Google Search AI Mode"
+
+      - label: Tools
+        pill: Tools
+        items:
+          - title: "Microsoft expands Copilot Code preview, which builds apps on your PC from plain-language requests"
+            source: Windows Insider Blog
+            url: https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/
+            date: 2026-12-04
+            summary: "Copilot Code in the Copilot app on Windows lets people describe a tool, such as a tracker, dashboard, or script, and builds it with a live preview, no coding required. It is now available to Windows Insiders in the U.S. and Canada with a Microsoft 365 Premium or Pro subscription."
+            image: /ai/images/2026/copilot-code-windows.jpg
+            image_alt: "Windows 11 logo"
+
+          - title: "Grok Build adds a project template and security agents for post-quantum cryptography migrations"
+            source: xAI
+            url: https://grok.com/news/post-quantum-migration-with-grok-build
+            date: 2026-12-04
+            summary: "Following an NSA call to speed up the move to post-quantum cryptography, a new Grok Build project template coordinates agents to inventory cryptography use, plan a migration, and open upgrade pull requests. Security review agents now flag changes that weaken post-quantum protections, and eligible paid Teams and Enterprise organizations get a one-time $1,000 usage credit."
+            image: /ai/images/2026/grok-build-pqc.jpg
+            image_alt: "Grok Build post-quantum migration cover image"
+
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "Justice Department issues guidance on corporate AI use but says it won't be a general AI regulator"
+            source: The Record
+            url: https://therecord.media/artificial-intelligence-doj-regulation
+            date: 2026-12-04
+            summary: "A nine-page DOJ memo says the department will enforce existing laws against AI misconduct without creating a new legal regime. Companies should be ready to explain to prosecutors how they track and mitigate AI risks, what their AI is authorized to do, and how they respond to incidents."
+            image: /ai/images/2026/doj-ai-guidance.jpg
+            image_alt: "U.S. Department of Justice seal"
+
+          - title: "Bipartisan House draft SAFE AI Act would set safety requirements for frontier AI developers"
+            source: Nextgov/FCW
+            url: https://www.nextgov.com/artificial-intelligence/2026/12/bipartisan-house-proposal-looks-create-frontier-ai-safety-requirements/417586/
+            date: 2026-12-04
+            summary: "Reps. Don Beyer, Sara Jacobs, and Celeste Maloy circulated a discussion draft that would require safety frameworks and disclosures, independent evaluation of frontier models with government oversight, and enforcement against firms that fail to mitigate known risks. They aim to formally introduce it in the next Congress."
+            image: /ai/images/2026/safe-ai-act-draft.jpg
+            image_alt: "Rep. Don Beyer speaking outdoors in Washington"
+
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "OpenAI signs statewide agreement to bring its AI tools to California's public servants"
+            source: OpenAI
+            url: https://openai.com/index/expanding-ai-access-california-government
+            date: 2026-12-04
+            summary: "OpenAI for Government's new partnership with California makes its tools available to state and local government employees, aimed at cutting administrative work such as document review and budgeting so agencies can deliver faster services."
+            image: /ai/images/2026/openai-california.jpg
+            image_alt: "OpenAI image for its California public servants announcement"
+
+          - title: "Nvidia says it will miss its quarterly filing deadline amid internal investigations"
+            source: CNBC
+            url: https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html
+            date: 2026-12-04
+            summary: "Nvidia told the SEC it could not file its quarterly report on time while its board's investigations continue, including a review of possible export-control violations. CNBC says it is the first time since 2006 that the chipmaker has missed the deadline."
+            image: /ai/images/2026/nvidia-10q-delay.jpg
+            image_alt: "Nvidia CEO Jensen Huang leaving a Senate hearing"
+    stocks:
+      as_of: "2026-12-04"
+      as_of_label: "Prices as of market close Fri Dec 4, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 138.81
+          change: -11.76
+          change_pct: -7.81
+        - ticker: MSFT
+          name: Microsoft
+          price: 450.00
+          change: -17.11
+          change_pct: -3.66
+        - ticker: GOOGL
+          name: Alphabet
+          price: 285.39
+          change: -6.32
+          change_pct: -2.17
+        - ticker: META
+          name: Meta
+          price: 625.70
+          change: -1.81
+          change_pct: -0.29
+        - ticker: AMZN
+          name: Amazon
+          price: 254.52
+          change: -4.26
+          change_pct: -1.65
+        - ticker: AAPL
+          name: Apple
+          price: 345.87
+          change: -0.98
+          change_pct: -0.28
+        - ticker: AMD
+          name: AMD
+          price: 451.14
+          change: -39.29
+          change_pct: -8.01
+        - ticker: TSM
+          name: TSMC
+          price: 358.41
+          change: -17.64
+          change_pct: -4.69
+        - ticker: AVGO
+          name: Broadcom
+          price: 317.18
+          change: -26.90
+          change_pct: -7.82
+        - ticker: PLTR
+          name: Palantir
+          price: 177.92
+          change: -3.85
+          change_pct: -2.12
+        - ticker: ANT
+          name: Anthropic
+          price: 126.00
+          change: 4.96
+          change_pct: 4.10
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 132.01
+          change: -6.73
+          change_pct: -4.85
+
   - id: 2026-12-04
     heading: "Friday, Dec 4, 2026"
     summary: >
