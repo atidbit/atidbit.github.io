@@ -2,8 +2,9 @@
 layout: null
 ---
 {%- comment -%}
-  Generated at build time. New AI News days (site.data.ai_news.days)
-  and cat memes (site.cat_memes) are included automatically.
+  Generated at build time. New cat memes (site.cat_memes) are included
+  automatically. AI News is a single page (/ai/); old AI News day and
+  archive URLs only redirect there and are not listed.
   Pages with sitemap: false, draft, or a robots noindex meta are omitted.
   Do not hand-edit URL lists here.
 {%- endcomment -%}
@@ -67,20 +68,6 @@ layout: null
 <changefreq>daily</changefreq>
 <priority>0.6</priority>
 </url>
-<url>
-<loc>https://atidbit.io/ai/archive/</loc>
-<lastmod>{{ latest_day.id | date: "%Y-%m-%d" }}</lastmod>
-<changefreq>daily</changefreq>
-<priority>0.5</priority>
-</url>
-{%- for day in site.data.ai_news.days %}
-<url>
-<loc>https://atidbit.io/ai/{{ day.id | date: "%Y/%m/%d" }}/</loc>
-<lastmod>{{ day.id | date: "%Y-%m-%d" }}</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.5</priority>
-</url>
-{%- endfor -%}
 {%- assign memes = site.cat_memes | where_exp: "m", "m.date <= site.time" | where_exp: "m", "m.sitemap != false" | sort: "date" | reverse -%}
 <url>
 <loc>https://atidbit.io/cats/</loc>

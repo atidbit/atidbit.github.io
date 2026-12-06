@@ -1,0 +1,70 @@
+{%- comment -%}
+  AI Stocks strip for one AI News day. Usage:
+    {% include ai-news-stocks.html day=day heading_tag="h2" %}
+  Renders nothing when the day has no stocks.quotes. Prices come from
+  _data/ai_news.yml; never invent them.
+{%- endcomment -%}
+{%- assign stocks = include.day.stocks -%}
+{%- assign htag = include.heading_tag | default: "h2" -%}
+{%- if stocks.quotes and stocks.quotes.size > 0 -%}
+{%- assign hid = "stocks-" | append: include.day.id -%}
+<section class="stocks" aria-labelledby="{{ hid }}">
+  <{{ htag }} class="stocks-heading" id="{{ hid }}">AI Stocks</{{ htag }}>
+  <ul class="stocks-grid">
+{%- for q in stocks.quotes -%}
+{%- if q.price != nil -%}
+{%- assign cents = q.price | times: 100 | round -%}
+{%- assign cents_rem = cents | modulo: 100 -%}
+{%- assign price_text = cents | divided_by: 100 | append: "." -%}
+{%- if cents_rem < 10 -%}{%- assign price_text = price_text | append: "0" -%}{%- endif -%}
+{%- assign price_text = price_text | append: cents_rem | prepend: "$" -%}
+{%- if q.change == nil or q.change_pct == nil -%}
+{%- assign kind = "flat" -%}{%- assign arrow = "–" -%}
+{%- assign pct_text = "—" -%}{%- assign dollar_text = "—" -%}
+{%- assign chg_label = "Change unavailable" -%}{%- assign dollar_label = "Daily change unavailable" -%}
+{%- else -%}
+{%- if q.change > 0 -%}{%- assign kind = "up" -%}{%- assign arrow = "▲" -%}{%- assign verb = "Up" -%}
+{%- elsif q.change < 0 -%}{%- assign kind = "down" -%}{%- assign arrow = "▼" -%}{%- assign verb = "Down" -%}
+{%- else -%}{%- assign kind = "flat" -%}{%- assign arrow = "–" -%}{%- assign verb = "Unchanged" -%}{%- endif -%}
+{%- assign pc = q.change_pct | abs | times: 100 | round -%}
+{%- assign pc_rem = pc | modulo: 100 -%}
+{%- assign pct_text = pc | divided_by: 100 | append: "." -%}
+{%- if pc_rem < 10 -%}{%- assign pct_text = pct_text | append: "0" -%}{%- endif -%}
+{%- assign pct_text = pct_text | append: pc_rem | append: "%" -%}
+{%- assign dc = q.change | abs | times: 100 | round -%}
+{%- assign dc_rem = dc | modulo: 100 -%}
+{%- assign dc_num = dc | divided_by: 100 | append: "." -%}
+{%- if dc_rem < 10 -%}{%- assign dc_num = dc_num | append: "0" -%}{%- endif -%}
+{%- assign dc_num = dc_num | append: dc_rem -%}
+{%- if kind == "flat" -%}
+{%- assign chg_label = "Unchanged, 0.00 percent" -%}{%- assign dollar_label = "Unchanged, 0.00 dollars" -%}{%- assign dollar_text = "$0.00" -%}
+{%- else -%}
+{%- assign chg_label = verb | append: " " | append: pct_text -%}
+{%- assign dollar_label = verb | append: " " | append: dc_num | append: " dollars" -%}
+{%- if kind == "up" -%}{%- assign dollar_text = dc_num | prepend: "+$" -%}{%- else -%}{%- assign dollar_text = dc_num | prepend: "−$" -%}{%- endif -%}
+{%- endif -%}
+{%- endif %}
+    <li class="stock">
+      <div class="stock-top">
+        <span class="stock-ticker">{{ q.ticker | escape }}</span>
+        <span class="stock-chg stock-chg--{{ kind }}" aria-label="{{ chg_label | escape }}">
+          <span aria-hidden="true">{{ arrow }} {{ pct_text }}</span>
+        </span>
+      </div>
+      <p class="stock-name">{{ q.name | escape }}</p>
+      <p class="stock-price">{{ price_text }}</p>
+      <p class="stock-dollar stock-chg--{{ kind }}" aria-label="{{ dollar_label | escape }}">
+        <span aria-hidden="true">{{ dollar_text }}</span>
+      </p>
+    </li>
+{%- endif -%}
+{%- endfor %}
+  </ul>
+  <p class="stocks-note">
+{%- if stocks.as_of_label and stocks.as_of_label != "" %}{{ stocks.as_of_label | strip | escape }} · {% endif -%}
+Not investment advice
+{%- if stocks.source and stocks.source != "" %} · Source: {{ stocks.source | strip | escape }}{% endif -%}
+{%- if stocks.missing and stocks.missing.size > 0 %} · No close for {{ stocks.missing | join: ", " | escape }}{% endif -%}
+</p>
+</section>
+{%- endif -%}
