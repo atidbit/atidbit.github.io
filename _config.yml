@@ -1,5 +1,10 @@
 permalink: pretty
 
+# jekyll-redirect-from is on GitHub Pages' allowlist. It writes the redirect
+# stubs for the retired AI News day pages and /ai/archive/ (see ai/index.html).
+plugins:
+  - jekyll-redirect-from
+
 # Daily Cat Memes (/cats/). Everything below is scoped to the cats section.
 # Future-dated posts are not built (GitHub Pages' gem defaults to future: true).
 future: false

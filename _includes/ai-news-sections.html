@@ -1,0 +1,37 @@
+{%- comment -%}
+  Category sections and story cards for one AI News day. Usage:
+    {% include ai-news-sections.html day=day cat_tag="h3" card_tag="h4" lazy=true %}
+{%- endcomment -%}
+{%- assign cat_tag = include.cat_tag | default: "h3" -%}
+{%- assign card_tag = include.card_tag | default: "h4" -%}
+{%- for section in include.day.sections %}
+{%- assign slug = "cat-" | append: include.day.id | append: "-" | append: forloop.index0 %}
+<section class="category" aria-labelledby="{{ slug }}">
+  <{{ cat_tag }} class="cat-label" id="{{ slug }}">{{ section.label | default: "Stories" | escape }}</{{ cat_tag }}>
+  <ul class="cards">
+{%- for item in section.items -%}
+{%- assign pill = item.pill | default: section.pill | default: section.label %}
+    <li>
+      <a class="card" href="{{ item.url | escape }}" target="_blank" rel="noopener noreferrer">
+{%- if item.image and item.image != "" %}
+        <img class="thumb" src="{{ item.image | escape }}" alt="{{ item.image_alt | default: item.title | escape }}" width="188" height="110"{% if include.lazy %} loading="lazy" decoding="async"{% endif %}>
+{%- else %}
+        <div class="thumb thumb--placeholder" aria-hidden="true">
+          <span class="ph-cat">{{ pill | escape }}</span>
+          <span class="ph-brand">AI News</span>
+        </div>
+{%- endif %}
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="pill">{{ pill | escape }}</span>
+            <span class="source">{{ item.source | escape }}</span>
+          </div>
+          <{{ card_tag }} class="card-title">{{ item.title | escape }}</{{ card_tag }}>
+          <p class="card-summary">{{ item.summary | escape }}</p>
+        </div>
+      </a>
+    </li>
+{%- endfor %}
+  </ul>
+</section>
+{%- endfor -%}

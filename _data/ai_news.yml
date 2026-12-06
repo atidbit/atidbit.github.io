@@ -1,8 +1,10 @@
 # AI News daily roundup data.
-# /ai/ shows only the newest day. Older days stay in this file and are
-# published as /ai/YYYY/MM/DD/ permalinks and listed on /ai/archive/.
+# /ai/ is a single page: it shows the newest day in full, then the 7 days
+# before it (collapsed). Older days stay in this file but drop off the page
+# automatically. There are NO per-day pages and NO archive page any more;
+# old /ai/YYYY/MM/DD/ and /ai/archive/ URLs redirect to /ai/.
 #
-# Daily run (see also DAILY-RUNBOOK.md in the work folder):
+# Daily run:
 #   1. Find 5–10 real AI stories from the past ~24 hours. Skip any URL already
 #      in this file. Use each article’s official publish date, not the time of
 #      the run. Do not invent stories, quotes, or numbers.
@@ -12,13 +14,15 @@
 #      maroon “AI NEWS” placeholder.
 #   4. Prepend a new day object under `days:` (newest first) with a heading
 #      like “Wednesday, Nov 25, 2026”, a short summary, and category sections.
-#   5. Run:  python3 /workspace/webdesign-work/atidbit-ai-2026-11-25/generate.py
+#   5. Run fetch_stocks.py --day YYYY-MM-DD to fill that day's `stocks:`.
+#      Do NOT run generate.py: /ai/ is rendered by Jekyll from this file, so
+#      nothing else needs generating or editing.
 #   6. Run the sensitive-info check (no secrets, keys, or personal details).
-#   7. Follow DAILY-RUNBOOK.md to commit, export a patch, and publish.
+#   7. Commit only `_data/ai_news.yml` and the new files in `ai/images/`.
 #
 # Each day may include a `stocks:` snapshot (as_of, as_of_label,
-# source, quotes) so archive pages keep that session's prices.
-# Filled by fetch_stocks.py from Yahoo Finance. Do not invent quotes.
+# source, quotes). Filled by fetch_stocks.py from Yahoo Finance. Do not
+# invent quotes. Days that fall off the page keep their snapshot in this file.
 #
 # Headlines and summaries are short paraphrases; every item.url must be a
 # verified original-article link.

@@ -38,3 +38,18 @@
     });
   } catch (e) {}
 })();
+
+// Open a past-day edition when it is linked by hash (e.g. /ai/#day-2026-12-05).
+(function () {
+  function openFromHash() {
+    var id = decodeURIComponent((location.hash || "").slice(1));
+    if (!id) return;
+    var el = document.getElementById(id);
+    if (el && el.tagName === "DETAILS" && !el.open) {
+      el.open = true;
+      el.scrollIntoView();
+    }
+  }
+  openFromHash();
+  window.addEventListener("hashchange", openFromHash);
+})();
