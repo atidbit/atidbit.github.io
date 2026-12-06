@@ -121,6 +121,13 @@ a { color: inherit; }
   gap: 16px;
 }
 
+.site-title {
+  margin: 0;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+}
+
 .site-logo {
   font-family: var(--font-serif);
   font-size: 24px;
@@ -169,19 +176,10 @@ html[data-theme="dark"] .icon-moon { display: none; }
 html[data-theme="light"] .icon-sun { display: none; }
 
 /* Main intro */
-main.wrap { padding: 40px 0 64px; }
-
-.page-title {
-  margin: 0 0 12px;
-  font-family: var(--font-serif);
-  font-size: 36px;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  line-height: 1.15;
-}
+main.wrap { padding: 32px 0 64px; }
 
 .lede {
-  margin: 0 0 40px;
+  margin: 0 0 32px;
   max-width: 520px;
   font-size: 17px;
   line-height: 1.5;
@@ -393,9 +391,8 @@ main.wrap { padding: 40px 0 64px; }
 @media (max-width: 640px) {
   .tagline { display: none; }
   .header-inner { min-height: 56px; }
-  main.wrap { padding: 28px 0 48px; }
-  .page-title { font-size: 30px; }
-  .lede { margin-bottom: 32px; font-size: 16px; }
+  main.wrap { padding: 24px 0 48px; }
+  .lede { margin-bottom: 28px; font-size: 16px; }
   .day-heading,
 .week-heading { font-size: 20px; }
   .card {
@@ -420,7 +417,6 @@ main.wrap { padding: 40px 0 64px; }
 
 @media (max-width: 400px) {
   .wrap { width: calc(100% - 32px); }
-  .page-title { font-size: 28px; }
 }
 
 /* Today block spacing (the stocks strip follows it) */
