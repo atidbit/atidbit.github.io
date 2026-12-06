@@ -31,6 +31,161 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2026-12-06
+    heading: "Sunday, Dec 6, 2026"
+    summary: >
+      Anthropic and OpenAI said their unreleased models found the cryptography
+      weaknesses behind this week's U.S. warning, transcripts showed Nvidia CEO
+      Jensen Huang repeatedly unable to recall details about Megaspeed, Google
+      DeepMind posted nearly 28,000 AI-generated Lean formalizations of research
+      papers, Berkeley researchers introduced the FantasticML benchmark, Google
+      Antigravity reached 5 million weekly users, Pebble's $75 Index 01 ring got
+      a hands-on review, YouTube moved to exclude fully AI music from
+      subscription payouts, and bitcoin fell to its lowest level since January
+      2024 on AI encryption fears.
+    sections:
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "Anthropic and OpenAI say their unreleased models found weaknesses in internet cryptography"
+            source: Anthropic
+            url: https://www.anthropic.com/news/joint-statement-cryptography
+            date: 2026-12-05
+            summary: "In a joint statement, the labs said researchers testing unreleased models separately found long-standing mathematical weaknesses in some widely used cryptography, reported them to the U.S. government, and that NIST's post-quantum standards are unaffected. Both are moving their own migrations to post-quantum cryptography up to the first half of 2027 and have restricted access to the findings."
+            image: /ai/images/2026/ai-crypto-joint-statement.jpg
+            image_alt: "Anthropic wordmark"
+
+          - title: "Transcript shows Nvidia's Jensen Huang couldn't recall key details about Megaspeed"
+            source: CNBC
+            url: https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html
+            date: 2026-12-05
+            summary: "The 253-page transcript of Huang's closed-door testimony to two House committees shows he said \"I do not recall\" nearly 140 times and \"I don't know\" more than 120 times. Lawmakers pressed him on Singapore-based customer Megaspeed and whether Nvidia AI chips were diverted to China in violation of export controls."
+            image: /ai/images/2026/huang-megaspeed-transcript.jpg
+            image_alt: "Nvidia CEO Jensen Huang testifying at a congressional hearing"
+
+      - label: Research
+        pill: Research
+        items:
+          - title: "Google DeepMind posts nearly 28,000 AI-generated Lean formalizations of research papers"
+            source: OfficeChai
+            url: https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/
+            date: 2026-12-05
+            summary: "The Formal Papers project on GitHub pairs a shared Lean 4 library, PaperLib, with 42 companion repositories holding roughly 27,940 math and computer science works, each translated into machine-checked Lean by AI. Formalization notes flag gaps found along the way, and DeepMind warns users to expect mistakes rather than read the notes as errors in the source papers."
+            image: /ai/images/2026/deepmind-formal-papers.jpg
+            image_alt: "Google DeepMind logo over a colorful data landscape"
+
+          - title: "Berkeley's FantasticML benchmark tests AI agents on 48 frontier ML research tasks"
+            source: BAIR Blog
+            url: https://bair.berkeley.edu/blog/2026/12/05/fantasticml/
+            date: 2026-12-05
+            summary: "Each expert-verified task reproduces competing methods up to the current state of the art. Frontier agents beat the human state of the art on nearly every task, but reviewers found most gains reuse existing techniques without diagnosing why current methods fall short, and every task leaves ample headroom."
+            image: /ai/images/2026/bair-fantasticml.jpg
+            image_alt: "Grid of FantasticML benchmark task categories"
+
+      - label: Tools
+        pill: Tools
+        items:
+          - title: "Google Antigravity hits 5 million weekly users and upgrades remote agents"
+            source: 9to5Google
+            url: https://9to5google.com/2026/12/05/google-antigravity-5-million-users/
+            date: 2026-12-05
+            summary: "Google said Antigravity has reached 5 million weekly active users and reset the Gemini quota for everyone to mark it. Recent updates make remote agents more capable and add a search settings field and a winter theme."
+            image: /ai/images/2026/antigravity-5m-users.jpg
+            image_alt: "Google Antigravity app window with a winter theme"
+
+          - title: "Pebble's $75 Index 01 ring offers button-press AI notes and reminders"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/
+            date: 2026-12-05
+            summary: "TechCrunch's review finds the roughly 5-gram ring does a few things well: press and hold to dictate notes, reminders, or calendar events that sync to apps like Notion or Obsidian. It has no charging, with 12 to 15 hours of total recording, and can store up to five minutes offline."
+            image: /ai/images/2026/pebble-index-01-ring.jpg
+            image_alt: "Pebble Index 01 ring on a wooden table"
+
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "YouTube will exclude fully AI-generated music from subscription payouts"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/
+            date: 2026-12-05
+            summary: "YouTube stopped short of removing AI music, but said subscription revenue should go to the people who make music. It is also adding a tool for artists to find and request removal of songs that appear to simulate their voices, and will keep prioritizing human-made music in recommendations."
+            image: /ai/images/2026/youtube-fully-ai-tracks.jpg
+            image_alt: "Hand holding a phone in front of the YouTube Music logo"
+
+          - title: "Bitcoin falls to its lowest level since January 2024 amid AI encryption fears"
+            source: CNBC
+            url: https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html
+            date: 2026-12-05
+            summary: "Bitcoin dropped below $41,000 early Saturday, about 50% below its level a month earlier, after the NSA warned that frontier AI models can solve hard math problems relevant to encryption. Standard Chartered halved its 2027 bitcoin forecast to $100,000, citing how hard it is to coordinate upgrades to the network."
+            image: /ai/images/2026/bitcoin-ai-encryption.jpg
+            image_alt: "Speaker on stage in front of a large bitcoin logo"
+    stocks:
+      as_of: "2026-12-04"
+      as_of_label: "Prices as of market close Fri Dec 4, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 138.81
+          change: -11.76
+          change_pct: -7.81
+        - ticker: MSFT
+          name: Microsoft
+          price: 450.00
+          change: -17.11
+          change_pct: -3.66
+        - ticker: GOOGL
+          name: Alphabet
+          price: 285.39
+          change: -6.32
+          change_pct: -2.17
+        - ticker: META
+          name: Meta
+          price: 625.70
+          change: -1.81
+          change_pct: -0.29
+        - ticker: AMZN
+          name: Amazon
+          price: 254.52
+          change: -4.26
+          change_pct: -1.65
+        - ticker: AAPL
+          name: Apple
+          price: 345.87
+          change: -0.98
+          change_pct: -0.28
+        - ticker: AMD
+          name: AMD
+          price: 451.14
+          change: -39.29
+          change_pct: -8.01
+        - ticker: TSM
+          name: TSMC
+          price: 358.41
+          change: -17.64
+          change_pct: -4.69
+        - ticker: AVGO
+          name: Broadcom
+          price: 317.18
+          change: -26.90
+          change_pct: -7.82
+        - ticker: PLTR
+          name: Palantir
+          price: 177.92
+          change: -3.85
+          change_pct: -2.12
+        - ticker: ANT
+          name: Anthropic
+          price: 126.00
+          change: 4.96
+          change_pct: 4.10
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 132.01
+          change: -6.73
+          change_pct: -4.85
+
   - id: 2026-12-05
     heading: "Saturday, Dec 5, 2026"
     summary: >
