@@ -60,7 +60,9 @@ redirect_from:
     <div class="accent-bar" aria-hidden="true"></div>
     <header class="site-header">
       <div class="wrap header-inner">
-        <a class="site-logo" href="/ai/">{{ news.site_name | default: "AI News" | escape }}</a>
+        <h1 class="site-title">
+          <a class="site-logo" href="/ai/">{{ news.site_name | default: "AI News" | escape }}</a>
+        </h1>
         <div class="header-tools">
           <p class="tagline">{{ news.tagline | default: "DAILY ROUNDUP OF AI NEWS" | escape }}</p>
           <button type="button" class="theme-toggle" aria-label="Switch to light theme" aria-pressed="true">
@@ -76,7 +78,6 @@ redirect_from:
       </div>
     </header>
     <main id="main" class="wrap">
-      <h1 class="page-title">{{ news.site_name | default: "AI News" | escape }}</h1>
       <p class="lede">{{ news.lede | strip | escape }}</p>
       {%- comment %} Today: the newest edition in full. {% endcomment %}
       <section class="day day--solo" aria-labelledby="day-{{ today.id }}">
