@@ -35,6 +35,179 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2026-12-07
+    heading: "Monday, Dec 7, 2026"
+    summary: >
+      Reuters reported the NSA is weighing sweeping limits on AI-powered
+      cryptography research after Google, OpenAI, and Anthropic paused such work,
+      Attorney General Todd Blanche said he has seen no evidence Nvidia broke
+      criminal laws, mathematicians began checking OpenAI's claimed disproof of
+      the smooth 4D Poincaré conjecture, Cohere released open-weight Transcribe 2
+      speech models, Black Forest Labs shipped its first language model, FLUNG 8B,
+      DatologyAI raised $100 million at a $1 billion valuation, vibe-coding startup
+      Anything shut down its app builder, Vietnam's AI Hay raised a new round, Apple
+      was reported to be discussing an App Store for AI agents, and Pangram's CEO
+      said its AI detector is not infallible.
+    sections:
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "NSA weighs sweeping restrictions on AI-powered cryptography research, Reuters reports"
+            source: Reuters (via The Spokesman-Review)
+            url: https://www.spokesman.com/stories/2026/dec/06/exclusive-us-nsa-weighing-restrictions-on-ai-power/
+            date: 2026-12-06
+            summary: "According to two sources, ideas under consideration include requiring government security clearances for sensitive cryptography work in the AI industry, limiting commercial users' ability to find weaknesses in cryptographic algorithms, and giving the NSA a first look at significant AI code-breaking findings. Google, OpenAI, and Anthropic have already paused AI-powered cryptography research at the agency's request."
+            image: /ai/images/2026/nsa-ai-crypto-restrictions.jpg
+            image_alt: "Aerial view of the NSA campus at Fort Meade, Maryland"
+
+          - title: "Attorney General Todd Blanche says he has seen no evidence Nvidia committed crimes"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/
+            date: 2026-12-06
+            summary: "On Sunday news shows, Blanche called Nvidia a good corporate citizen and said that, based on watching this week's hearings, he did not believe Nvidia or CEO Jensen Huang broke any laws. He said the Justice Department is running multiple investigations into how servers are reaching China."
+            image: /ai/images/2026/blanche-nvidia-no-crimes.jpg
+            image_alt: "Todd Blanche raising his right hand to be sworn in at a Senate hearing"
+
+      - label: Research
+        pill: Research
+        items:
+          - title: "Mathematicians start checking OpenAI's claimed disproof of the smooth 4D Poincaré conjecture"
+            source: The Next Web
+            url: https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof
+            date: 2026-12-07
+            summary: "OpenAI says an internal model constructed infinitely many exotic four-spheres, posting six manuscripts and a Lean formalization. Outside mathematicians have only begun reviewing them, and the Lean proof covers just the existence of one exotic sphere. OpenAI itself calls the manuscripts raw research data rather than polished papers."
+            image: /ai/images/2026/openai-poincare-disproof.jpg
+            image_alt: "OpenAI logo beside the silhouette of a hand holding a phone"
+
+      - label: Models & Releases
+        pill: Models
+        items:
+          - title: "Cohere releases open-weight Transcribe 2 and Transcribe 2 Nano speech recognition models"
+            source: Cohere
+            url: https://docs.cohere.com/changelog/transcribe-2
+            date: 2026-12-07
+            summary: "The 2B-parameter Transcribe 2 has 30% fewer English errors than the original Cohere Transcribe, and the 450M-parameter Nano is a quarter of its size. Both cover 14 languages and add word-level timestamps, automatic language detection, and verbatim or clean transcript modes."
+
+          - title: "Black Forest Labs releases FLUNG 8B, its first language model"
+            source: Hugging Face
+            url: https://huggingface.co/black-forest-labs/flung-8b
+            date: 2026-12-06
+            summary: "The FLUX image-model maker brings flow models to text: FLUNG drafts 128 tokens at once as noise and refines them in parallel, decoding up to 6.5 tokens per forward pass. The 7.9B-parameter model runs on a single GPU and is released as a non-commercial research artifact under CC BY-NC 4.0."
+            image: /ai/images/2026/bfl-flung-8b.jpg
+            image_alt: "Hugging Face model card graphic for black-forest-labs/flung-8b"
+
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "DatologyAI raises $100 million Series B at a $1 billion valuation"
+            source: PR Newswire
+            url: https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html
+            date: 2026-12-07
+            summary: "Bain Capital Ventures and NEA co-led the round for the data-curation startup, which says it helps businesses train specialized models with up to 100-fold savings in training compute. DatologyAI says revenue grew tenfold over the past year and it will expand research, engineering, and go-to-market teams."
+            image: /ai/images/2026/datologyai-series-b.jpg
+            image_alt: "DatologyAI logo"
+
+          - title: "Vibe-coding startup Anything shuts down its AI app builder"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/
+            date: 2026-12-06
+            summary: "A little over a year after raising money at a $100 million valuation, Anything will disable its app editor on December 11 and end hosting on January 4, 2027, recommending users migrate to Replit. It is also winding down its Skydive agent platform and says it is taking the company in a new direction."
+            image: /ai/images/2026/anything-shuts-down.jpg
+            image_alt: "Anything app builder home page over a field of flowers"
+
+          - title: "Vietnam's AI Hay raises a new round led by Gentree, bringing total funding past $26 million"
+            source: TNGlobal
+            url: https://technode.global/2026/12/07/vietnams-ai-company-ai-hay-raises-new-round-led-by-gentree-funding-totaling-26m/
+            date: 2026-12-07
+            summary: "The consumer AI startup, which began with a Vietnamese-language Q&A and knowledge search service, did not disclose the round's size. It says users have nearly tripled since its Series A and plans to build AI agents and expand to other Asian markets."
+            image: /ai/images/2026/ai-hay-funding.jpg
+            image_alt: "AI Hay graphic over a map of Southeast Asia reading Total Funding Hits $26M"
+
+      - label: Tools
+        pill: Tools
+        items:
+          - title: "Apple has discussed an App Store for AI agents, Bloomberg reports"
+            source: 9to5Mac
+            url: https://9to5mac.com/2026/12/07/apple-has-discussed-creating-an-app-store-for-ai-agents-per-new-report/
+            date: 2026-12-07
+            summary: "According to Mark Gurman's Power On newsletter, one idea under internal discussion would automatically install an app's AI agent when a user downloads the iPhone app, much like iMessage extensions today. Apple has not announced any such plan."
+            image: /ai/images/2026/apple-ai-agent-app-store.jpg
+            image_alt: "App Store icon on a blue background"
+
+          - title: "Pangram's CEO says its AI detector should not be treated as infallible"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/
+            date: 2026-12-06
+            summary: "Responding to Eric S. Raymond calling the tool a scam, Max Spero said Pangram is highly confident in scoring fully human writing as human, but that mixed human and AI text is its biggest area for improvement. The detector is increasingly used as a default AI-writing test, including through a Substack integration."
+            image: /ai/images/2026/pangram-ceo-detector.jpg
+            image_alt: "Pangram CEO Max Spero"
+    stocks:
+      as_of: "2026-12-04"
+      as_of_label: "Prices as of market close Fri Dec 4, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 138.81
+          change: -11.76
+          change_pct: -7.81
+        - ticker: MSFT
+          name: Microsoft
+          price: 450.00
+          change: -17.11
+          change_pct: -3.66
+        - ticker: GOOGL
+          name: Alphabet
+          price: 285.39
+          change: -6.32
+          change_pct: -2.17
+        - ticker: META
+          name: Meta
+          price: 625.70
+          change: -1.81
+          change_pct: -0.29
+        - ticker: AMZN
+          name: Amazon
+          price: 254.52
+          change: -4.26
+          change_pct: -1.65
+        - ticker: AAPL
+          name: Apple
+          price: 345.87
+          change: -0.98
+          change_pct: -0.28
+        - ticker: AMD
+          name: AMD
+          price: 451.14
+          change: -39.29
+          change_pct: -8.01
+        - ticker: TSM
+          name: TSMC
+          price: 358.41
+          change: -17.64
+          change_pct: -4.69
+        - ticker: AVGO
+          name: Broadcom
+          price: 317.18
+          change: -26.90
+          change_pct: -7.82
+        - ticker: PLTR
+          name: Palantir
+          price: 177.92
+          change: -3.85
+          change_pct: -2.12
+        - ticker: ANT
+          name: Anthropic
+          price: 126.00
+          change: 4.96
+          change_pct: 4.10
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 132.01
+          change: -6.73
+          change_pct: -4.85
+
   - id: 2026-12-06
     heading: "Sunday, Dec 6, 2026"
     summary: >
