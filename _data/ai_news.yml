@@ -35,6 +35,166 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2026-12-08
+    heading: "Tuesday, Dec 8, 2026"
+    summary: >
+      Microsoft asked Congress for bipartisan AI safety legislation that would let
+      the government halt dangerous frontier model releases, The New York Times sued
+      SpaceXAI over training Grok on its journalism, OpenAI's motions to dismiss the
+      Tumbler Ridge shooting lawsuits were unsealed, new scrutiny fell on Nvidia's
+      nonpublic Mellanox deal with Chinese regulators, OpenAI, Nvidia, Microsoft, and
+      Notion pledged to support interoperable context standards for AI agents, Roblox
+      brought its AI game creator Build to the US, Nothing launched $199 notetaking
+      earbuds, Opmed raised a $30 million Series B, and Tidal said it will remove an
+      estimated 29 million fully AI-generated tracks.
+    sections:
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "Microsoft asks Congress for AI safety laws, including power to halt dangerous frontier models"
+            source: Microsoft
+            url: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
+            date: 2026-12-08
+            summary: "In a post and white paper titled AI Safety Can't Wait, Brad Smith proposed five steps: legal limits on the most dangerous capabilities, government testing of frontier models before release, know-your-customer rules for cloud providers, stronger incident response, and international cooperation. He urged bipartisan legislation in the first half of 2027."
+            image: /ai/images/2026/microsoft-ai-safety-cant-wait.jpg
+            image_alt: "Abstract blue gradient banner for Microsoft's AI Safety Can't Wait post"
+
+          - title: "The New York Times sues SpaceXAI, alleging Grok was trained on its copyrighted work"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/
+            date: 2026-12-08
+            summary: "The lawsuit, filed Monday evening, argues that Grok's news-like services depend on copying original human journalism. The Times has already brought similar suits against OpenAI, Microsoft, and Perplexity. SpaceXAI had not yet responded."
+            image: /ai/images/2026/nyt-sues-spacexai-grok.jpg
+            image_alt: "The New York Times building in Manhattan at night"
+
+          - title: "OpenAI's bid to dismiss Tumbler Ridge shooting lawsuits is made public"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/
+            date: 2026-12-07
+            summary: "Newly unredacted filings show OpenAI arguing it had no legal duty to alert police about the shooter's ChatGPT conversations. The filings follow a federal judge's ruling that the shooter's ChatGPT logs in the suits can be made public with limited redactions."
+            image: /ai/images/2026/openai-tumbler-ridge-dismiss.jpg
+            image_alt: "OpenAI logo on a phone screen"
+
+          - title: "Nvidia's nonpublic Mellanox deal with Chinese regulators draws new scrutiny"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/
+            date: 2026-12-07
+            summary: "To win Chinese antitrust approval for its $6.9 billion Mellanox purchase, Nvidia agreed to provisions meant to keep the networking tech available to Chinese companies. TechCrunch looks at how that mattered to labs such as DeepSeek amid questions about possible export-control violations."
+            image: /ai/images/2026/nvidia-mellanox-china-deal.jpg
+            image_alt: "Nvidia CEO Jensen Huang holding up a chip"
+
+      - label: Tools
+        pill: Tools
+        items:
+          - title: "OpenAI, Nvidia, Microsoft, and Notion back interoperable context standards for AI agents"
+            source: The Verge
+            url: https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect
+            date: 2026-12-07
+            summary: "The companies committed to adopting and extending standards that let agents share skills, plugins, and instructions across platforms, so users can switch agents without re-teaching them. They describe existing efforts such as the Model Context Protocol and AGENTS.md as just the start."
+            image: /ai/images/2026/interoperable-context-agents.jpg
+            image_alt: "An illustration of a robotic face inside a computer"
+
+          - title: "Roblox brings its AI game creation tool Build to the US"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/
+            date: 2026-12-08
+            summary: "Build turns text prompts into basic mobile games with no programming needed. Roblox says more than 1.3 million players have used it to make over 300,000 games in its earlier markets, and it plans a global release next year."
+            image: /ai/images/2026/roblox-build-us.jpg
+            image_alt: "Roblox logo on a phone screen"
+
+          - title: "Nothing launches Ear (note), $199 earbuds that record and transcribe meetings"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/
+            date: 2026-12-08
+            summary: "The company's first AI device puts meeting notetaking into a familiar earbud form factor, with a boxy aluminum case styled like a retro tape recorder and buttons for talking and recording. CEO Carl Pei pitched it as a contextual product for prosumers."
+            image: /ai/images/2026/nothing-ear-note.jpg
+            image_alt: "Nothing Ear (note) earbuds above their aluminum case"
+
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "Opmed raises $30 million to put AI agents to work on hospital scheduling"
+            source: The Next Web
+            url: https://thenextweb.com/news/opmed-30m-series-b-hospital-ai-agents
+            date: 2026-12-08
+            summary: "Viola Growth led the Series B, bringing the Boston company's total funding to $45 million. Its agents turn forecasts into staffing and scheduling plans that hospital teams review before they are written back into the hospital's own systems."
+            image: /ai/images/2026/opmed-series-b.jpg
+            image_alt: "Opmed's three co-founders in company T-shirts"
+
+          - title: "Tidal will remove an estimated 29 million fully AI-generated songs"
+            source: Ars Technica
+            url: https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/
+            date: 2026-12-07
+            summary: "Starting December 9, the streaming service will scrub tracks it deems likely 100 percent AI-generated, a process expected to take a couple of weeks. Tidal says roughly 43 percent of tracks submitted in the prior three months were flagged as wholly AI-made."
+            image: /ai/images/2026/tidal-removes-ai-music.jpg
+            image_alt: "Phone showing Tidal logo"
+    stocks:
+      as_of: "2026-12-07"
+      as_of_label: "Prices as of market close Mon Dec 7, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 130.87
+          change: -7.94
+          change_pct: -5.72
+        - ticker: MSFT
+          name: Microsoft
+          price: 458.57
+          change: 8.57
+          change_pct: 1.90
+        - ticker: GOOGL
+          name: Alphabet
+          price: 287.75
+          change: 2.36
+          change_pct: 0.83
+        - ticker: META
+          name: Meta
+          price: 650.60
+          change: 24.90
+          change_pct: 3.98
+        - ticker: AMZN
+          name: Amazon
+          price: 255.26
+          change: 0.74
+          change_pct: 0.29
+        - ticker: AAPL
+          name: Apple
+          price: 349.46
+          change: 3.59
+          change_pct: 1.04
+        - ticker: AMD
+          name: AMD
+          price: 428.69
+          change: -22.45
+          change_pct: -4.98
+        - ticker: TSM
+          name: TSMC
+          price: 340.80
+          change: -17.61
+          change_pct: -4.91
+        - ticker: AVGO
+          name: Broadcom
+          price: 310.22
+          change: -6.96
+          change_pct: -2.19
+        - ticker: PLTR
+          name: Palantir
+          price: 177.56
+          change: -0.36
+          change_pct: -0.20
+        - ticker: ANT
+          name: Anthropic
+          price: 115.68
+          change: -10.32
+          change_pct: -8.19
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 128.20
+          change: -3.81
+          change_pct: -2.89
+
   - id: 2026-12-07
     heading: "Monday, Dec 7, 2026"
     summary: >
