@@ -35,6 +35,176 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2026-12-09
+    heading: "Wednesday, Dec 9, 2026"
+    summary: >
+      Google began rolling out its Gemini agent for Workspace along with custom Minis
+      agents, Nano Banana 3 arrived in Google Search, Anthropic barred Claude from
+      research aimed at breaking widely used cryptography, federal prosecutors tied
+      Megaspeed to an alleged Nvidia GPU smuggling scheme, leaked drafts showed an EU
+      plan to ban AI analysis of workers' brain data, Canva launched its Cora agent,
+      Reflection Robotics unveiled its RM-1 factory model, Claude helped surface a
+      possible dwarf planet in NASA TESS images, Niantic Spatial introduced its Vega
+      world-mapping model, and AgentPhone raised $4.5 million to give AI agents phone
+      numbers.
+    sections:
+      - label: Models & Releases
+        pill: Models
+        items:
+          - title: "Google rolls out its Gemini agent for work, plus custom Minis agents"
+            source: The Verge
+            url: https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis
+            date: 2026-12-09
+            summary: "The cloud-based Gemini agent can pull from email, documents, and calendar to complete tasks across Workspace and connected services like Slack. Users can also create Minis, specialized agents that can be tagged in Chat or Docs. Google says the agent is built for its new Gemini 4 Neon model and also supports Claude Opus 5.5 and Sonnet 5.5."
+            image: /ai/images/2026/gemini-minis-workspace.jpg
+            image_alt: "Gemini logo on a dark blue circle"
+
+          - title: "Nano Banana 3 image model rolls out globally in Google Search"
+            source: Google
+            url: https://blog.google/products-and-platforms/products/search/nano-banana-3-search/
+            date: 2026-12-08
+            summary: "Google calls Nano Banana 3 its most precise image model yet, with better instruction following, character consistency, and real-world knowledge, plus support for transparent backgrounds. Signed-in users 18 and older can create and edit images in Search, AI Mode, and Google Lens."
+            image: /ai/images/2026/nano-banana-3-search.jpg
+            image_alt: "Search demo editing a photo of two people and a dog into Christmas sweaters"
+
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "Anthropic blocks Claude from research aimed at breaking widely used cryptography"
+            source: The Verge
+            url: https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research
+            date: 2026-12-08
+            summary: "New safeguards in Opus 5.5, Fable 5.2, and Mythos 5.2 stop users from developing new attacks on standard algorithms, their post-quantum replacements, or secure protocol designs. Adding encryption to apps or finding bugs in crypto code is still allowed, though Anthropic warns some legitimate work may be blocked."
+            image: /ai/images/2026/anthropic-claude-crypto-ban.jpg
+            image_alt: "Anthropic logo on an orange background"
+
+          - title: "DOJ ties Megaspeed to alleged scheme to divert Nvidia chips to China"
+            source: The Verge
+            url: https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj
+            date: 2026-12-08
+            summary: "An updated indictment alleges executive Shuwei Shao helped Singapore-based Megaspeed procure servers with Nvidia GPUs and coordinate their shipment to China. It builds on an existing export-control case against others, including Super Micro cofounder Yih-Shyan Liaw."
+            image: /ai/images/2026/megaspeed-nvidia-indictment.jpg
+            image_alt: "Megaspeed International sign in an office lobby"
+
+          - title: "Draft EU law would ban AI analysis of workers' brain data"
+            source: The Next Web
+            url: https://thenextweb.com/news/eu-quality-jobs-act-ai-brain-data-workers
+            date: 2026-12-09
+            summary: "Leaked drafts of the European Commission's Quality Jobs Act, due December 15, would bar employers from using AI on brain data to assess workers' cognitive abilities or state. Some drafts add safety exemptions that could still allow fatigue monitoring, and the text may change before adoption."
+            image: /ai/images/2026/eu-quality-jobs-act-brain-data.jpg
+            image_alt: "European Commission sign and EU flag on a building wall"
+
+      - label: Tools
+        pill: Tools
+        items:
+          - title: "Canva launches Cora, a single AI agent that designs across its platform"
+            source: The Verge
+            url: https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch
+            date: 2026-12-08
+            summary: "Cora replaces the assistant Canva launched in April and then paused over cost and server load. It can generate presentations, docs, sheets, websites, social posts, and videos, and Canva says it costs more than 90 percent less to run than the earlier assistant."
+            image: /ai/images/2026/canva-cora.jpg
+            image_alt: "Grid of Canva design templates with the Cora prompt box"
+
+      - label: Research
+        pill: Research
+        items:
+          - title: "Reflection Robotics unveils RM-1, a model for precise factory robot tasks"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/
+            date: 2026-12-09
+            summary: "The startup, which raised a $12 million seed round in July, says its transformer-based foundation model can learn tasks like sorting and fastening from a brief demonstration and is meant to work with millions of existing factory robot arms."
+
+          - title: "Claude helps surface a possible dwarf planet in NASA TESS images"
+            source: The Next Web
+            url: https://thenextweb.com/news/claude-dwarf-planet-candidate-tess-anthropic
+            date: 2026-12-09
+            summary: "A University of Toronto PhD student asked Claude Fable 5.2 to hunt for Planet Nine; in under five hours it flagged a bright candidate in 2019 TESS images and found it again in 2022 and 2023 frames. Anthropic estimates the object at 700 to 900 kilometers across, and an MIT team found it independently."
+            image: /ai/images/2026/claude-dwarf-planet-tess.jpg
+            image_alt: "Collage of archival star-field telescope images"
+
+          - title: "Niantic Spatial's Vega model builds a constantly updating 3D map of the real world"
+            source: MIT Technology Review
+            url: https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/
+            date: 2026-12-08
+            summary: "The Pokémon Go creator's spinout says Vega turns photos, drone footage, and sensor data into accurate neural maps much faster than before, grounding machines in real-world data rather than predicted video frames, which could help robots navigate."
+            image: /ai/images/2026/niantic-spatial-vega.jpg
+            image_alt: "3D neural map reconstruction of a building complex"
+
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "AgentPhone raises $4.5 million to give AI agents their own phone numbers"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/
+            date: 2026-12-09
+            summary: "The startup's infrastructure lets agents reach people by phone, SMS, RCS, iMessage, and WhatsApp without a human setting them up. Launched in April, it says agents now make more than a million calls and texts a day on its service."
+    stocks:
+      as_of: "2026-12-08"
+      as_of_label: "Prices as of market close Tue Dec 8, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 129.86
+          change: -1.01
+          change_pct: -0.77
+        - ticker: MSFT
+          name: Microsoft
+          price: 476.88
+          change: 18.31
+          change_pct: 3.99
+        - ticker: GOOGL
+          name: Alphabet
+          price: 284.55
+          change: -3.20
+          change_pct: -1.11
+        - ticker: META
+          name: Meta
+          price: 660.62
+          change: 10.02
+          change_pct: 1.54
+        - ticker: AMZN
+          name: Amazon
+          price: 259.43
+          change: 4.17
+          change_pct: 1.63
+        - ticker: AAPL
+          name: Apple
+          price: 354.05
+          change: 4.59
+          change_pct: 1.31
+        - ticker: AMD
+          name: AMD
+          price: 418.96
+          change: -9.73
+          change_pct: -2.27
+        - ticker: TSM
+          name: TSMC
+          price: 337.64
+          change: -3.16
+          change_pct: -0.93
+        - ticker: AVGO
+          name: Broadcom
+          price: 312.04
+          change: 1.82
+          change_pct: 0.59
+        - ticker: PLTR
+          name: Palantir
+          price: 184.42
+          change: 6.86
+          change_pct: 3.86
+        - ticker: ANT
+          name: Anthropic
+          price: 116.80
+          change: 1.12
+          change_pct: 0.97
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 135.13
+          change: 6.93
+          change_pct: 5.41
+
   - id: 2026-12-08
     heading: "Tuesday, Dec 8, 2026"
     summary: >
