@@ -35,6 +35,172 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2026-12-10
+    heading: "Thursday, Dec 10, 2026"
+    summary: >
+      Nscale paused work on its West Virginia data center campus meant to serve
+      Anthropic as it hunts for financing, Nvidia's delayed quarterly filing laid out
+      a long list of business risks, Conduct and Valkai hit unicorn valuations, OpenAI
+      added new ChatGPT interventions for conversations involving a risk of violence,
+      Senator Josh Hawley proposed a federal AI data center moratorium, Meta began
+      testing Muse in its business plans, Claude got an Explore page for shared
+      artifacts, ChatGPT Health added Quest and Labcorp, and World Mechanics launched
+      to bring interpretability research to robot AI.
+    sections:
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "Nscale pauses its Anthropic-linked West Virginia data center as it seeks financing"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/
+            date: 2026-12-10
+            summary: "Nscale says it is ramping down work at the Monarch Compute Campus while it addresses project financing, a pause that now looks likely to run into 2027. Nscale was slated to provide about a third of Monarch's initial 1.38 gigawatts to Anthropic. The halt comes as Nvidia rethinks its role backstopping data center deals."
+            image: /ai/images/2026/nscale-monarch-pause.jpg
+            image_alt: "Aerial view of a large construction site behind a row of houses, with power plant stacks in the distance"
+
+          - title: "Nvidia's delayed 10-Q lists a slew of new business risks"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/
+            date: 2026-12-09
+            summary: "The filing includes 11 risk factor warnings, up from three last quarter, covering weak internal financial controls, possibly material export-compliance fines, trouble matching supply with demand, and neocloud partners struggling to raise capital. Nvidia also says it has agreed to buy committed capacity that neoclouds fail to sell."
+            image: /ai/images/2026/nvidia-10q-warnings.jpg
+            image_alt: "Jensen Huang speaking at a hearing table"
+
+          - title: "Conduct reaches a $1.35 billion valuation for AI that maps enterprise software changes"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/
+            date: 2026-12-10
+            summary: "The London startup, founded by three former Palantir executives, raised $100 million in a round led by Iconiq, a 4.5-fold jump from its $300 million valuation less than six months ago. Conduct connects to systems like SAP, Oracle, and Salesforce and uses AI to work out what needs to change before code is written."
+            image: /ai/images/2026/conduct-1-35b.jpg
+            image_alt: "Conduct's three co-founders seated on a red bench"
+
+          - title: "AI drug development startup Valkai is valued at $1.5 billion"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/
+            date: 2026-12-09
+            summary: "Valkai announced a Series B led by Index Ventures, with Sequoia and Andreessen Horowitz also backing it, and says it has now raised more than $250 million. Its AI pulls data from siloed internal systems to help design trials, document evidence, and prepare regulatory filings for drugmakers."
+            image: /ai/images/2026/valkai-1-5b.jpg
+            image_alt: "Illustration of a vaccine vial with a dollar sign next to a syringe"
+
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "OpenAI adds ChatGPT interventions for conversations involving a risk of violence"
+            source: The Verge
+            url: https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations
+            date: 2026-12-09
+            summary: "When a user appears fixated on violence, ChatGPT can now show in-chat warnings, end conversations, and pause account access. OpenAI says accounts with the protections in testing sent 43 percent fewer messages flagged as indicating potential harm to others. The change follows new filings in lawsuits over the Tumbler Ridge shooting in Canada."
+            image: /ai/images/2026/chatgpt-violence-interventions.jpg
+            image_alt: "Promotional screenshots of violence intervention messages in ChatGPT"
+
+          - title: "Sen. Josh Hawley proposes a one-year federal moratorium on AI data centers"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/
+            date: 2026-12-09
+            summary: "The Moratorium on AI Data Centers Act would pause construction and upgrades unless a facility meets five conditions, including covering all utility costs, disclosing incentives, allowing community input, and avoiding NDAs. His office says he is the first Republican senator to call for such a moratorium."
+            image: /ai/images/2026/hawley-data-center-moratorium.jpg
+            image_alt: "Senator Josh Hawley holding a gavel at a hearing"
+
+      - label: Tools
+        pill: Tools
+        items:
+          - title: "Meta starts testing Muse in its business subscriptions"
+            source: The Verge
+            url: https://www.theverge.com/tech/1053380/meta-is-testing-muse-in-its-business-plans
+            date: 2026-12-10
+            summary: "Eligible Meta One professional plans will get more Muse usage, a dedicated work space, and access for up to 20 teammates, depending on the plan. Meta also now lets Muse connect to more business apps, including Adobe apps and Airtable."
+
+          - title: "Claude's new Explore page surfaces artifacts made by your colleagues"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/
+            date: 2026-12-09
+            summary: "Team and Enterprise users can discover and remix documents, dashboards, and small apps that coworkers have built with Claude, and Anthropic also launched a public page of example artifacts. The beta is on web and desktop worldwide except in the EU and the U.K."
+            image: /ai/images/2026/claude-explore-page.jpg
+            image_alt: "Claude Explore page showing team, creative, and personal tool artifacts"
+
+          - title: "ChatGPT Health can now connect to Quest Diagnostics and Labcorp"
+            source: The Verge
+            url: https://www.theverge.com/ai-artificial-intelligence/1053340/chatgpt-health-can-now-connect-to-your-quest-diagnostics-or-labcorp-results
+            date: 2026-12-09
+            summary: "ChatGPT Health, which could already connect to Function, can now help users book appointments with participating providers and find openings for lab tests with Labcorp or Quest."
+
+      - label: Research
+        pill: Research
+        items:
+          - title: "World Mechanics launches with $30 million to bring interpretability to robot AI"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/
+            date: 2026-12-09
+            summary: "The San Francisco research company, founded by former Meta and Anthropic researchers, wants to look inside the neural networks that control robots and other machines to see what they are reacting to. Its pre-seed round was led by a16z, and it is building white-box debugging tools with design partners in security, healthcare, and aerospace."
+            image: /ai/images/2026/world-mechanics-30m.jpg
+            image_alt: "Surgical robot arms on display at an exhibition"
+    stocks:
+      as_of: "2026-12-09"
+      as_of_label: "Prices as of market close Wed Dec 9, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 132.82
+          change: 2.96
+          change_pct: 2.28
+        - ticker: MSFT
+          name: Microsoft
+          price: 457.89
+          change: -18.99
+          change_pct: -3.98
+        - ticker: GOOGL
+          name: Alphabet
+          price: 282.54
+          change: -2.01
+          change_pct: -0.71
+        - ticker: META
+          name: Meta
+          price: 651.17
+          change: -9.45
+          change_pct: -1.43
+        - ticker: AMZN
+          name: Amazon
+          price: 257.55
+          change: -1.88
+          change_pct: -0.72
+        - ticker: AAPL
+          name: Apple
+          price: 352.27
+          change: -1.78
+          change_pct: -0.50
+        - ticker: AMD
+          name: AMD
+          price: 437.85
+          change: 18.89
+          change_pct: 4.51
+        - ticker: TSM
+          name: TSMC
+          price: 341.43
+          change: 3.79
+          change_pct: 1.12
+        - ticker: AVGO
+          name: Broadcom
+          price: 316.37
+          change: 4.33
+          change_pct: 1.39
+        - ticker: PLTR
+          name: Palantir
+          price: 188.41
+          change: 3.99
+          change_pct: 2.16
+        - ticker: ANT
+          name: Anthropic
+          price: 118.47
+          change: 1.67
+          change_pct: 1.43
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 137.98
+          change: 2.85
+          change_pct: 2.11
+
   - id: 2026-12-09
     heading: "Wednesday, Dec 9, 2026"
     summary: >
