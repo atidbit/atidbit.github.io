@@ -35,6 +35,178 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2026-12-11
+    heading: "Friday, Dec 11, 2026"
+    summary: >
+      Jensen Huang told the House Intelligence Committee that Nvidia will keep
+      ownership of the AI systems it supplies to cloud providers to stop chip
+      diversion, a 14-year Google engineer resigned over AI safety, Rogo, Runlayer,
+      and Karman Industries raised big rounds, Google launched Gemini Transcribe
+      models, added C2PA checks to SynthID Detector, and let Gemini in Chrome apply
+      saved skills automatically, OpenAI introduced a cryo-EM benchmark for GPT-6.2
+      Astra, and Chamberlain walked back AI training terms for its myQ devices.
+    sections:
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "Huang says Nvidia will keep ownership of the AI systems it supplies to clouds to stop chip diversion"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/
+            date: 2026-12-10
+            summary: "In a closed-door briefing with the House Intelligence Committee, Huang described an end-to-end compliance model: Nvidia will supply complete systems rather than parts, retain ownership of them, require cloud providers to disclose all end users, and physically inspect the machines. Non-U.S. neoclouds must also run its Fleet monitoring software."
+            image: /ai/images/2026/nvidia-end-to-end-compliance.jpg
+            image_alt: "Jensen Huang walking through a crowd of reporters and Capitol Police officers"
+
+          - title: "Google engineer resigns over the 'reckless pace' of AI development"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/
+            date: 2026-12-10
+            summary: "Jeff Klingner, a Google engineer for 14 years, publicly resigned, saying the company broke its promise not to develop AI for autonomous weapons and that he is alarmed by the race toward self-improving AI at Google and other frontier labs. He joins a growing list of lab workers who have left this year over safety concerns."
+            image: /ai/images/2026/google-engineer-resigns.jpg
+            image_alt: "Illuminated Google sign on the side of an office building at night"
+
+          - title: "After outcry, Chamberlain makes AI training on myQ videos opt-in"
+            source: The Verge
+            url: https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property
+            date: 2026-12-11
+            summary: "Chamberlain revised the myQ Terms of Service taking effect January 6 to say users keep ownership of their content and that training AI on their videos will be opt-in. Much of the earlier perpetual, irrevocable license language is gone, though the company still claims a broad license to process data its devices collect."
+            image: /ai/images/2026/chamberlain-myq-tos.jpg
+            image_alt: "Close-up of a Chamberlain myQ garage door opener with a light"
+
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "AI fintech Rogo raises $400 million at a $3.75 billion valuation"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/
+            date: 2026-12-10
+            summary: "Rogo, which makes AI financial analysis tools for investment banks and money managers, raised a Series E co-led by Bessemer Venture Partners and General Catalyst. The company says it has passed $100 million in annual recurring revenue, up nearly 6x since January, and counts more than 500 firms as customers."
+            image: /ai/images/2026/rogo-3-75b.jpg
+            image_alt: "Illustration of a person on a ladder beside rising dollar-sign arrows"
+
+          - title: "Agent security startup Runlayer raises $90 million at an $850 million valuation"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/
+            date: 2026-12-10
+            summary: "Iconiq led the Series B, with angels including Microsoft CEO Satya Nadella and AI chief Mustafa Suleyman. Runlayer adds security and governance to MCP servers, giving AI agents their own identities and limited permissions, logging their actions, and finding shadow agents. The round brings its total funding to $132 million."
+            image: /ai/images/2026/runlayer-90m.jpg
+            image_alt: "Illustration of a computer labeled AI surrounded by a crowd of colorful human figures"
+
+          - title: "Karman Industries raises $320 million to cool data centers with CO2 heat pumps"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/
+            date: 2026-12-11
+            summary: "The heat pump startup, now valued at $1.6 billion, pivoted from industrial heat to data center cooling. Its rocket-style turbomachinery system moves 10 megawatts of heat without water, and Karman claims it can replace five conventional chillers with 10% less power. Google and Microsoft took part in the Series B."
+            image: /ai/images/2026/karman-320m.jpg
+            image_alt: "Two large metal Karman heat processing units on a concrete pad"
+
+      - label: Models & Releases
+        pill: Models
+        items:
+          - title: "Google launches Gemini Transcribe models, built into the Gemini app"
+            source: The Verge
+            url: https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model
+            date: 2026-12-10
+            summary: "Gemini Transcribe 1 handles recordings up to eight hours long, while Gemini Transcribe Live 1 targets real-time voice agents and phone calls. Google says both deliver higher accuracy and let users add up to 1,000 custom terms."
+            image: /ai/images/2026/gemini-transcribe-1.jpg
+            image_alt: "Vector illustration of the Gemini logo"
+
+      - label: Tools
+        pill: Tools
+        items:
+          - title: "SynthID Detector now checks C2PA Content Credentials"
+            source: Google
+            url: https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/
+            date: 2026-12-10
+            summary: "Google's detector now checks uploaded images, video, and audio for C2PA Content Credentials alongside SynthID watermarks from Google and partners such as OpenAI, NVIDIA, Apple, and new partner HeyGen. Google Cloud also made its Verify AI API generally available for images."
+            image: /ai/images/2026/synthid-detector-c2pa.jpg
+            image_alt: "SynthID Detector screen showing Content Credentials detected on an uploaded image"
+
+          - title: "Gemini in Chrome can now apply saved skills automatically"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/
+            date: 2026-12-10
+            summary: "Chrome can now use a saved skill, a reusable set of instructions, whenever it's relevant to the page and task. Users can also create skills by chatting with Gemini and attach reference files, and automatic use can be turned on or off per skill. The update is rolling out to Chrome desktop."
+            image: /ai/images/2026/gemini-chrome-skills.jpg
+            image_alt: "Hand holding a phone in front of a large Chrome logo"
+
+      - label: Research
+        pill: Research
+        items:
+          - title: "OpenAI's CryoAnalysisBench tests GPT-6.2 Astra on cryo-EM structure work"
+            source: OpenAI
+            url: https://openai.com/index/reconstructing-molecular-structures-with-ai/
+            date: 2026-12-10
+            summary: "The new benchmark looks at whether AI agents can carry out cryo-electron microscopy analysis on their own. OpenAI says GPT-6.2 Astra reconstructed density maps from raw microscope movies and built atomic models, approaching or matching expert results without specialized tools like RELION or Coot."
+            image: /ai/images/2026/openai-cryoanalysisbench.jpg
+            image_alt: "Reconstructing molecular structures with AI, in white text on a blue and purple background"
+    stocks:
+      as_of: "2026-12-10"
+      as_of_label: "Prices as of market close Thu Dec 10, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 125.57
+          change: -7.25
+          change_pct: -5.46
+        - ticker: MSFT
+          name: Microsoft
+          price: 441.60
+          change: -16.29
+          change_pct: -3.56
+        - ticker: GOOGL
+          name: Alphabet
+          price: 271.98
+          change: -10.56
+          change_pct: -3.74
+        - ticker: META
+          name: Meta
+          price: 649.34
+          change: -1.83
+          change_pct: -0.28
+        - ticker: AMZN
+          name: Amazon
+          price: 249.89
+          change: -7.66
+          change_pct: -2.97
+        - ticker: AAPL
+          name: Apple
+          price: 341.43
+          change: -10.84
+          change_pct: -3.08
+        - ticker: AMD
+          name: AMD
+          price: 407.45
+          change: -30.40
+          change_pct: -6.94
+        - ticker: TSM
+          name: TSMC
+          price: 324.26
+          change: -17.17
+          change_pct: -5.03
+        - ticker: AVGO
+          name: Broadcom
+          price: 322.66
+          change: 6.29
+          change_pct: 1.99
+        - ticker: PLTR
+          name: Palantir
+          price: 180.87
+          change: -7.54
+          change_pct: -4.00
+        - ticker: ANT
+          name: Anthropic
+          price: 116.20
+          change: -2.27
+          change_pct: -1.92
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 139.22
+          change: 1.24
+          change_pct: 0.90
+
   - id: 2026-12-10
     heading: "Thursday, Dec 10, 2026"
     summary: >
