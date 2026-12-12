@@ -35,6 +35,160 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2026-12-12
+    heading: "Saturday, Dec 12, 2026"
+    summary: >
+      OpenAI launched GPT-6.3 Astra with native audio and video understanding and
+      a new persistent mode for long-running work, Governor Newsom ordered
+      California agencies to prepare for an emergency AI shutoff and caps on
+      recursive self-improvement, Google DeepMind and Meta published new grid and
+      personal-agent research, Anthropic co-founder Tom Brown pledged Anthropic
+      stock to millions of children's Trump Accounts, Delightful AI raised a seed
+      round, and Mozilla reported finding 146 Firefox bugs with GPT-6 Cyber.
+    sections:
+      - label: Models & Releases
+        pill: Models
+        items:
+          - title: "OpenAI launches GPT-6.3 Astra, its first Astra model to understand audio and video directly"
+            source: OpenAI
+            url: https://openai.com/index/introducing-gpt-6-3-astra/
+            date: 2026-12-11
+            summary: "OpenAI's new flagship model processes sound and video natively instead of relying on transcripts or still frames. OpenAI says it leads on most of its reported coding and professional-work benchmarks, and it adds a persistent mode in Codex and the Responses API that can work on a single request for hours, sometimes more than a day."
+            image: /ai/images/2026/openai-gpt-6-3-astra.jpg
+            image_alt: "An arc of blue and white stars between GPT-6.3 and Astra on a dark blue sky"
+
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "Newsom orders California agencies to prepare an emergency AI shutoff and caps on self-improving AI"
+            source: Governor of California
+            url: https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/
+            date: 2026-12-11
+            summary: "A new executive order directs state agencies to get ready for pending AI safety legislation, including the ability to enforce limits on recursive self-improvement, risk-containment protocols for shutting down dangerous models in an emergency, independent oversight of powerful models, and stronger state encryption standards."
+            image: /ai/images/2026/newsom-ai-executive-order.jpg
+            image_alt: "Blue Governor of California graphic announcing the executive order on an emergency shutoff, caps on RSI, and stronger encryption"
+
+          - title: "Talk of nationalizing frontier AI runs into a security-clearance problem"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/
+            date: 2026-12-11
+            summary: "Citing Axios, TechCrunch reports that U.S. officials and top AI companies have discussed ways to bring frontier research under tighter federal control, possibly treating it as a national security secret. A key obstacle is that many leading researchers are foreign-born or otherwise unlikely to qualify for standard security clearances."
+
+      - label: Research
+        pill: Research
+        items:
+          - title: "Google DeepMind unveils models that relieve power grid congestion in milliseconds"
+            source: Google DeepMind
+            url: https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
+            date: 2026-12-11
+            summary: "CANOS-PST and CANOS-Switch are machine learning models that find ways to reroute electricity around overloaded transmission lines. In simulations on realistic networks, they found routing options orders of magnitude faster than conventional methods, without relying on costly changes to power plant output."
+            image: /ai/images/2026/deepmind-canos-grid.jpg
+            image_alt: "Google DeepMind graphic titled Easing power grid congestion beside a model city, transmission tower, and lines of colored balls"
+
+          - title: "Meta introduces PSIVal, a long-horizon benchmark for personal AI agents"
+            source: Meta AI
+            url: https://research.meta.ai/blog/psival
+            date: 2026-12-11
+            summary: "Meta Superintelligence Labs' new benchmark drops agents into a simulated life and scores whether they achieve a person's goals over weeks or months. Across its 37 scenarios, Meta says even its strongest model passes barely one run in four."
+            image: /ai/images/2026/meta-psival.jpg
+            image_alt: "Abstract line illustration of looping blue wireframe orbits spiraling around an open center"
+
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "Anthropic co-founder Tom Brown gives Anthropic stock to nearly 20 million kids via Trump Accounts"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/
+            date: 2026-12-11
+            summary: "Brown and his wife, Michelle, plan to give a share to every U.S. child born from 2022 through 2026 through the tax-advantaged accounts. TechCrunch puts the gift at about $2.4 billion at Friday's price, roughly 8% of the shares he held after Anthropic's IPO."
+            image: /ai/images/2026/tom-brown-trump-accounts.jpg
+            image_alt: "Portrait of Anthropic co-founder Tom Brown"
+
+          - title: "Delightful AI raises $12.5M to turn failed experiments into AI training data"
+            source: Tech Startups
+            url: https://techstartups.com/2026/12/11/delightful-ai-emerges-from-stealth-with-12-5m-to-turn-failed-scientific-experiments-into-ai-training-data/
+            date: 2026-12-11
+            summary: "The San Francisco startup emerged from stealth with seed funding from investors including Nava Ventures and a16z speedrun. It converts unpublished scientific and clinical records, including failed experiments, into training data and simulated labs and clinics for frontier AI models, and says it already works with more than 50 research and healthcare organizations."
+            image: /ai/images/2026/delightful-ai-seed.jpg
+            image_alt: "Delightful AI's two co-founders seated at a white table in front of a brick wall"
+
+      - label: Tools
+        pill: Tools
+        items:
+          - title: "Mozilla used OpenAI's GPT-6 Cyber to find 146 Firefox bugs in about three weeks"
+            source: OpenAI
+            url: https://openai.com/business/customer-stories/mozilla-firefox-security/
+            date: 2026-12-11
+            summary: "Mozilla built an agentic workflow that inspects Firefox code, tests suspected vulnerabilities with its fuzzing tools, and proposes fixes for engineers to review. In about three weeks of testing it surfaced 146 bugs, 17 of them high-severity."
+            image: /ai/images/2026/mozilla-gpt-6-cyber.jpg
+            image_alt: "OpenAI and Mozilla wordmarks beside an orange textured panel"
+    stocks:
+      as_of: "2026-12-11"
+      as_of_label: "Prices as of market close Fri Dec 11, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 127.53
+          change: 1.96
+          change_pct: 1.56
+        - ticker: MSFT
+          name: Microsoft
+          price: 439.91
+          change: -1.69
+          change_pct: -0.38
+        - ticker: GOOGL
+          name: Alphabet
+          price: 268.85
+          change: -3.13
+          change_pct: -1.15
+        - ticker: META
+          name: Meta
+          price: 687.34
+          change: 38.00
+          change_pct: 5.85
+        - ticker: AMZN
+          name: Amazon
+          price: 252.39
+          change: 2.50
+          change_pct: 1.00
+        - ticker: AAPL
+          name: Apple
+          price: 338.65
+          change: -2.78
+          change_pct: -0.81
+        - ticker: AMD
+          name: AMD
+          price: 420.28
+          change: 12.83
+          change_pct: 3.15
+        - ticker: TSM
+          name: TSMC
+          price: 330.97
+          change: 6.71
+          change_pct: 2.07
+        - ticker: AVGO
+          name: Broadcom
+          price: 350.80
+          change: 28.14
+          change_pct: 8.72
+        - ticker: PLTR
+          name: Palantir
+          price: 179.83
+          change: -1.04
+          change_pct: -0.57
+        - ticker: ANT
+          name: Anthropic
+          price: 121.64
+          change: 5.44
+          change_pct: 4.68
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 144.76
+          change: 5.54
+          change_pct: 3.98
+
   - id: 2026-12-11
     heading: "Friday, Dec 11, 2026"
     summary: >
