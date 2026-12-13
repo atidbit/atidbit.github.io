@@ -35,6 +35,147 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2026-12-13
+    heading: "Sunday, Dec 13, 2026"
+    summary: >
+      A Wall Street Journal report says OpenAI missed most of its November
+      revenue targets, Google reportedly paused its work with data labeler
+      Mercor, former OpenAI and Anthropic safety staff joined advocacy group
+      Encode to push for AI legislation, Maryland declared a state of emergency
+      over AI-driven cyberattacks, researchers distracted AI hacking agents with
+      video games, Gemini Live gained talk-and-type, and GitHub Copilot added
+      decision models.
+    sections:
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "OpenAI reportedly missed most of its November revenue targets"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
+            date: 2026-12-12
+            summary: "Citing the Wall Street Journal, TechCrunch reports that OpenAI's growth slowed sharply after the summer, with enterprise sales reportedly missing their target by 42% and consumer subscriptions also falling short. Possible factors cited include earlier price cuts and a lukewarm reception for GPT-6.2."
+            image: /ai/images/2026/openai-revenue-slowdown.jpg
+            image_alt: "OpenAI logo on a phone screen in front of a green stock chart"
+
+          - title: "Google has reportedly paused its work with data labeling startup Mercor"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/
+            date: 2026-12-12
+            summary: "Forbes reported that Google, one of Mercor's biggest customers, has suspended work with the startup, with sources saying the move is unrelated to recent accusations that Mercor helped Chinese AI labs. Google declined to comment."
+            image: /ai/images/2026/google-mercor-pause.jpg
+            image_alt: "Two men talking on stage at a TechCrunch Disrupt session"
+
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "Former OpenAI and Anthropic safety staff join Encode to push for AI laws"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
+            date: 2026-12-12
+            summary: "Two former safety employees, one from Anthropic and one from OpenAI, have joined the nonprofit Encode to advise on technical AI policy. They argue frontier labs locked in a race can't police themselves and that legislation is needed."
+            image: /ai/images/2026/encode-safety-insiders.jpg
+            image_alt: "A white capitol dome with columns against a blue sky"
+
+          - title: "Maryland declares a state of emergency over AI-driven cyberattacks"
+            source: NPR
+            url: https://www.npr.org/2026/12/12/nx-s1-6075916/maryland-declares-state-of-emergency-amid-payroll-and-benefits-cybersecurity-concern
+            date: 2026-12-12
+            summary: "Governor Wes Moore said Maryland and other states faced a coordinated AI-driven cyber incident that took the state's unemployment claims portal offline. Hackers have hit payroll and unemployment systems in several states, and the emergency declaration is meant to speed Maryland's response."
+
+      - label: Research
+        pill: Research
+        items:
+          - title: "Researchers derail AI hacking agents with video games"
+            source: The Verge
+            url: https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
+            date: 2026-12-12
+            summary: "Security firm Tracebit planted games modeled on Tetris, NetHack, Frogger, and others in a vulnerable test environment. The distractions cut the objectives AI agents achieved by 21% and more than doubled their time, and one model spent most of its session playing NetHack."
+            image: /ai/images/2026/tracebit-ai-agents-video-games.jpg
+            image_alt: "Illustration of a robot playing video games on an old TV while a laptop shows a warning"
+
+      - label: Tools
+        pill: Tools
+        items:
+          - title: "Gemini Live redesign lets you talk and type at the same time"
+            source: 9to5Google
+            url: https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/
+            date: 2026-12-12
+            summary: "A redesigned Gemini Live is rolling out widely on Android and iOS. While a voice session stays active, you can now tap Ask Gemini to type a prompt, and you can still interrupt a spoken reply with a new voice question."
+            image: /ai/images/2026/gemini-live-type-talk.jpg
+            image_alt: "Hand holding a phone showing the Gemini app's What can I help with screen"
+
+          - title: "GitHub Copilot adds decision models for fast classification and routing"
+            source: GitHub
+            url: https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/
+            date: 2026-12-12
+            summary: "Now in public preview on all Copilot plans, decision models answer structured yes-no, multiple-choice, and scoring questions with probabilities in a single pass. They can be called from the Copilot SDK or headlessly from the Copilot CLI for agents and automation workflows."
+    stocks:
+      as_of: "2026-12-11"
+      as_of_label: "Prices as of market close Fri Dec 11, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 127.53
+          change: 1.96
+          change_pct: 1.56
+        - ticker: MSFT
+          name: Microsoft
+          price: 439.91
+          change: -1.69
+          change_pct: -0.38
+        - ticker: GOOGL
+          name: Alphabet
+          price: 268.85
+          change: -3.13
+          change_pct: -1.15
+        - ticker: META
+          name: Meta
+          price: 687.34
+          change: 38.00
+          change_pct: 5.85
+        - ticker: AMZN
+          name: Amazon
+          price: 252.39
+          change: 2.50
+          change_pct: 1.00
+        - ticker: AAPL
+          name: Apple
+          price: 338.65
+          change: -2.78
+          change_pct: -0.81
+        - ticker: AMD
+          name: AMD
+          price: 420.28
+          change: 12.83
+          change_pct: 3.15
+        - ticker: TSM
+          name: TSMC
+          price: 330.97
+          change: 6.71
+          change_pct: 2.07
+        - ticker: AVGO
+          name: Broadcom
+          price: 350.80
+          change: 28.14
+          change_pct: 8.72
+        - ticker: PLTR
+          name: Palantir
+          price: 179.83
+          change: -1.04
+          change_pct: -0.57
+        - ticker: ANT
+          name: Anthropic
+          price: 121.64
+          change: 5.44
+          change_pct: 4.68
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 144.76
+          change: 5.54
+          change_pct: 3.98
+
   - id: 2026-12-12
     heading: "Saturday, Dec 12, 2026"
     summary: >
