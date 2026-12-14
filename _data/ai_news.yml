@@ -35,6 +35,143 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2026-12-14
+    heading: "Monday, Dec 14, 2026"
+    summary: >
+      DeepSeek says its newest open-weight model was trained on both Huawei and
+      Nvidia chips, publishers say Meta planned to buy and scan millions of
+      books to train its AI, Australia's prime minister pressed AI chiefs for
+      help against a wave of cyberattacks, deleted GitHub posts suggest Baidu
+      trained an ERNIE model on banned Nvidia B300s, Anthropic shared what
+      nearly half a million Claude users want, and Samsung is pulling its HBM4E
+      launch forward.
+    sections:
+      - label: Models & Releases
+        pill: Models
+        items:
+          - title: "DeepSeek says its newest model was trained on Huawei and Nvidia chips"
+            source: South China Morning Post
+            url: https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips
+            date: 2026-12-14
+            summary: "DeepSeek revealed that its newest open-weight model was trained using advanced chips from both Huawei and Nvidia, a further step in its work with China's leading chipmaker. The company also disclosed for the first time that it is working toward self-improving AI."
+            image: /ai/images/2026/deepseek-huawei-nvidia-chips.jpg
+            image_alt: "DeepSeek whale logo over a backlit keyboard"
+
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "Publishers say Meta planned to scan millions of books to train its AI"
+            source: The Verge
+            url: https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning
+            date: 2026-12-14
+            summary: "Citing Politico, The Verge reports that internal documents from copyright lawsuits describe Meta's \"Project Vellum,\" which at one point planned to buy and scan up to 20 million physical books within months to train its Muse Spark models. It's unclear whether the books were destroyed, though documents show Meta considered it."
+            image: /ai/images/2026/meta-project-vellum-books.jpg
+            image_alt: "White Meta logo on a red and blue abstract background"
+
+          - title: "Albanese presses AI chiefs for help as cyberattacks hit Australia"
+            source: Al Jazeera
+            url: https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate
+            date: 2026-12-14
+            summary: "At the G20 summit in Florida, Australian Prime Minister Anthony Albanese met Sam Altman, Dario Amodei, and Sundar Pichai, urging human oversight of AI and closer cooperation with Australia's security agencies after a wave of attacks on companies and government departments. He also raised Australia's need for access to frontier models."
+            image: /ai/images/2026/albanese-ai-ceos-cyber.jpg
+            image_alt: "Anthony Albanese shaking hands with Dario Amodei in front of flags"
+
+          - title: "Deleted GitHub posts suggest Baidu trained ERNIE on banned Nvidia B300s"
+            source: Tom's Hardware
+            url: https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3
+            date: 2026-12-13
+            summary: "A Baidu developer's public bug reports briefly mentioned 768 nodes of \"B30Z\" chips before the line was deleted. Clues point to Nvidia's export-restricted B300, an estimated 6,144 GPUs, though where the chips are located is not known."
+            image: /ai/images/2026/baidu-b300-ernie.jpg
+            image_alt: "Nvidia DGX B300 server chassis with a gold front panel"
+
+      - label: Research
+        pill: Research
+        items:
+          - title: "Claude users' top request to Anthropic is safer AI"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/
+            date: 2026-12-13
+            summary: "Anthropic surveyed 490,074 Claude and Claude Code users in 180 countries. The most common ask was developing AI more safely (32%), followed by better access (27%), with safety favored more in wealthier countries. Anthropic notes the opt-in sample isn't representative of the public."
+            image: /ai/images/2026/claude-user-survey-safety.jpg
+            image_alt: "Claude logo on a phone screen in front of a dark background"
+
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "Samsung pulls its HBM4E launch forward by three months"
+            source: Seoul Economic Daily
+            url: https://en.sedaily.com/business/2026/12/14/samsung-pulls-hbm4e-launch-forward-by-three-months-to
+            date: 2026-12-14
+            summary: "Industry sources say Samsung has begun loading wafers for HBM4E core dies, targeting mass production in March for Nvidia's next-generation Vera Rubin Ultra accelerator. The move aims to win back the lead in high-bandwidth memory from SK hynix."
+            image: /ai/images/2026/samsung-hbm4e-early.jpg
+            image_alt: "Gloved hand holding two Samsung memory chips in a clean room"
+    stocks:
+      as_of: "2026-12-11"
+      as_of_label: "Prices as of market close Fri Dec 11, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 127.53
+          change: 1.96
+          change_pct: 1.56
+        - ticker: MSFT
+          name: Microsoft
+          price: 439.91
+          change: -1.69
+          change_pct: -0.38
+        - ticker: GOOGL
+          name: Alphabet
+          price: 268.85
+          change: -3.13
+          change_pct: -1.15
+        - ticker: META
+          name: Meta
+          price: 687.34
+          change: 38.00
+          change_pct: 5.85
+        - ticker: AMZN
+          name: Amazon
+          price: 252.39
+          change: 2.50
+          change_pct: 1.00
+        - ticker: AAPL
+          name: Apple
+          price: 338.65
+          change: -2.78
+          change_pct: -0.81
+        - ticker: AMD
+          name: AMD
+          price: 420.28
+          change: 12.83
+          change_pct: 3.15
+        - ticker: TSM
+          name: TSMC
+          price: 330.97
+          change: 6.71
+          change_pct: 2.07
+        - ticker: AVGO
+          name: Broadcom
+          price: 350.80
+          change: 28.14
+          change_pct: 8.72
+        - ticker: PLTR
+          name: Palantir
+          price: 179.83
+          change: -1.04
+          change_pct: -0.57
+        - ticker: ANT
+          name: Anthropic
+          price: 121.64
+          change: 5.44
+          change_pct: 4.68
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 144.76
+          change: 5.54
+          change_pct: 3.98
+
   - id: 2026-12-13
     heading: "Sunday, Dec 13, 2026"
     summary: >
