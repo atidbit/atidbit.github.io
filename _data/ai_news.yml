@@ -35,6 +35,172 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2026-12-15
+    heading: "Tuesday, Dec 15, 2026"
+    summary: >
+      OpenAI launched Skydive, a fast voice-and-text interface that operates a
+      Mac, Google rolled out a proactive Gemini agent, DeepSeek shipped
+      V4.1-Flash-1214 and Nvidia released its first decision model. OpenAI's
+      leaders took a proposal for a new federal AI agency to Washington, AI-aided
+      hackers breached NASA and dozens of other agencies, Nvidia reportedly
+      paused some China chip shipments and gave Amazon a year to pay, and The New
+      York Times signed an AI licensing deal with Google.
+    sections:
+      - label: Models & Releases
+        pill: Models
+        items:
+          - title: "OpenAI launches Skydive, a voice-driven way to operate your Mac"
+            source: OpenAI
+            url: https://openai.com/index/meet-skydive
+            date: 2026-12-14
+            summary: "Skydive turns spoken or typed instructions into clicks, typing and navigation across desktop apps, which OpenAI says runs more than 10x faster than ChatGPT's earlier computer use. It is rolling out in the ChatGPT macOS app to Pro users outside the EEA, UK and Switzerland and to Business Premium users globally, with Windows to follow."
+            image: /ai/images/2026/openai-skydive.jpg
+            image_alt: "Meet Skydive announcement graphic from OpenAI"
+
+          - title: "Google introduces a proactive Gemini agent in one continuous conversation"
+            source: Google
+            url: https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/
+            date: 2026-12-14
+            summary: "The new Gemini agent can surface inbox updates, organize your calendar, compare prices and call businesses in the background, all in a single ongoing thread. It is free and starts in the U.S., Canada, Australia and South Korea, while new agentic Gemini Live features roll out globally in 70+ languages."
+            image: /ai/images/2026/gemini-agent-dec14.jpg
+            image_alt: "Google Gemini announcement graphic"
+
+          - title: "DeepSeek ships V4.1-Flash-1214 with faster agents and computer use"
+            source: DeepSeek
+            url: https://api-docs.deepseek.com/news/news261214/
+            date: 2026-12-14
+            summary: "The update is live across DeepSeek's web, app and API with unchanged API calls. DeepSeek says parallel tool calls cut end-to-end task time and that the model now rivals much larger open models, though a gap remains with leading proprietary ones. It also improves long-horizon computer use."
+            image: /ai/images/2026/deepseek-v41-flash-1214.jpg
+            image_alt: "DeepSeek social card"
+
+          - title: "Nvidia releases Nemotron 3.5 Decision, an open model for agent judgment calls"
+            source: NVIDIA
+            url: https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/
+            date: 2026-12-15
+            summary: "The open 8B model picks from a set of options you define and returns probabilities, so agents can quickly route tools, run safety checks or escalate low-confidence calls to a larger model or a person. It is Nvidia's first decision model."
+            image: /ai/images/2026/nemotron-35-decision.jpg
+            image_alt: "NVIDIA Nemotron 3.5 Decision agentic AI graphic"
+
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "OpenAI pitches a new federal AI agency and a companion international body"
+            source: OpenAI Global Affairs
+            url: https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control
+            date: 2026-12-15
+            summary: "After raising the idea with world leaders at the G20 in Florida, Sam Altman and Greg Brockman are in Washington to present a governance proposal to Congress and the Trump administration. OpenAI says the aim is for AI to advance only as fast as people's ability to keep it under control."
+            image: /ai/images/2026/openai-federal-ai-agency.jpg
+            image_alt: "Advancing at the Pace of Human Control header image"
+
+          - title: "AI-aided hackers breached NASA and dozens of other government servers"
+            source: The Verge
+            url: https://www.theverge.com/ai-artificial-intelligence/1055632/hackers-using-ai-managed-to-breach-dozens-of-government-servers-within-hours-of-microsoft-patching-a-newly-discovered-vulnerability
+            date: 2026-12-14
+            summary: "Citing Reuters and security firm SocRadar, The Verge reports that attackers used AI to exploit the NemesIIS flaw in Microsoft's IIS software, hitting NASA, the Department of Energy and almost 80 other agencies within hours of Microsoft's fix."
+            image: /ai/images/2026/ai-hacks-nasa-agencies.jpg
+            image_alt: "SocRadar timeline of the NemesIIS government agency attacks"
+
+          - title: "South Korea launches a free, government-backed AI service"
+            source: Taipei Times (Reuters)
+            url: https://www.taipeitimes.com/News/biz/archives/2026/12/15/2003869465
+            date: 2026-12-15
+            summary: "The 'AI for All' services, built with SK Telecom, KT and Kakao on domestically developed models, are pitched as a homegrown alternative to foreign assistants like ChatGPT. They are offered through apps and websites, and some by phone, text, messenger and TV."
+            image: /ai/images/2026/korea-ai-for-all.jpg
+            image_alt: "South Korea's science minister speaking at the AI for All launch in Seoul"
+
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "Nvidia reportedly halts China shipments of several export-compliant AI chips"
+            source: CNBC (Reuters)
+            url: https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html
+            date: 2026-12-15
+            summary: "Two people familiar with the matter say Nvidia told Chinese customers it is suspending four products it is allowed to sell there, including the L20, RTX Pro 5000 and RTX Pro 6000D. The move comes amid bipartisan U.S. scrutiny over alleged diversion of powerful chips to China."
+            image: /ai/images/2026/nvidia-china-shipments-halt.jpg
+            image_alt: "Nvidia logo"
+
+          - title: "Nvidia gave Amazon up to a year to pay for AI chips, FT reports"
+            source: The Next Web
+            url: https://thenextweb.com/news/nvidia-amazon-year-payment-terms
+            date: 2026-12-15
+            summary: "According to the Financial Times, a contract signed earlier this year gives Amazon 364 days to pay for tens of billions of dollars of Nvidia's most advanced GPUs, while Meta secured 90-day terms. Both are building their own chips as investors question AI spending."
+            image: /ai/images/2026/nvidia-amazon-payment-terms.jpg
+            image_alt: "Nvidia's Voyager building at its Santa Clara headquarters"
+
+          - title: "The New York Times signs an AI content licensing deal with Google"
+            source: TheWrap
+            url: https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/
+            date: 2026-12-15
+            summary: "The multiyear agreement expands the companies' partnership and lets Google show real-time summaries and short excerpts of Times content in its AI products. Financial terms were not disclosed."
+            image: /ai/images/2026/nyt-google-ai-deal.jpg
+            image_alt: "Illustration of The New York Times and Google logos"
+    stocks:
+      as_of: "2026-12-14"
+      as_of_label: "Prices as of market close Mon Dec 14, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 123.62
+          change: -3.91
+          change_pct: -3.07
+        - ticker: MSFT
+          name: Microsoft
+          price: 428.19
+          change: -11.72
+          change_pct: -2.66
+        - ticker: GOOGL
+          name: Alphabet
+          price: 266.59
+          change: -2.26
+          change_pct: -0.84
+        - ticker: META
+          name: Meta
+          price: 659.14
+          change: -28.20
+          change_pct: -4.10
+        - ticker: AMZN
+          name: Amazon
+          price: 253.28
+          change: 0.89
+          change_pct: 0.35
+        - ticker: AAPL
+          name: Apple
+          price: 332.67
+          change: -5.98
+          change_pct: -1.77
+        - ticker: AMD
+          name: AMD
+          price: 408.50
+          change: -11.78
+          change_pct: -2.80
+        - ticker: TSM
+          name: TSMC
+          price: 323.20
+          change: -7.77
+          change_pct: -2.35
+        - ticker: AVGO
+          name: Broadcom
+          price: 348.12
+          change: -2.68
+          change_pct: -0.76
+        - ticker: PLTR
+          name: Palantir
+          price: 175.89
+          change: -3.94
+          change_pct: -2.19
+        - ticker: ANT
+          name: Anthropic
+          price: 123.21
+          change: 1.57
+          change_pct: 1.29
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 146.95
+          change: 2.19
+          change_pct: 1.51
+
   - id: 2026-12-14
     heading: "Monday, Dec 14, 2026"
     summary: >
