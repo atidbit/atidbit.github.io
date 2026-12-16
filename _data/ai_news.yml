@@ -35,6 +35,175 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2026-12-16
+    heading: "Wednesday, Dec 16, 2026"
+    summary: >
+      Google unveiled Gemini Titanium, a tightly governed cyber-defense model,
+      plus Gemini Decision 2 and the Lyria 4 music model. Anthropic urged laws
+      requiring embedded independent evaluators at frontier labs, and the UK
+      previewed a Plan for Britain that treats AI as foundational. AI safety and
+      testing startups Goodfire and Irregular each raised $200 million, while
+      Anthropic, Arm and Databricks pushed agent tooling forward.
+    sections:
+      - label: Models & Releases
+        pill: Models
+        items:
+          - title: "Google introduces Gemini Titanium, a frontier model for cyber defense"
+            source: Google
+            url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+            date: 2026-12-16
+            summary: "Titanium is offered only to vetted partners such as critical infrastructure operators, allied governments and authorized red teams through a new, more tightly governed Fairwind Beacon tier. Google says that in Chrome testing it found 140 previously unknown vulnerabilities."
+            image: /ai/images/2026/gemini-titanium.jpg
+            image_alt: "Gemini Titanium blog cover from Google"
+
+          - title: "Gemini Decision 2 scores text, images, audio and video in milliseconds"
+            source: Google DeepMind
+            url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
+            date: 2026-12-15
+            summary: "Google's new decision model is faster and more accurate than its predecessor, adds native multimodal and PDF support, and keeps the same $0.10 per 1M input tokens with no output-token fees. It is available in Google AI Studio and in public preview for Gemini for business."
+            image: /ai/images/2026/gemini-decision-2.jpg
+            image_alt: "Gemini Decision 2 key art"
+
+          - title: "Lyria 4 turns Google's music model into a studio co-producer"
+            source: Google DeepMind
+            url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/
+            date: 2026-12-15
+            summary: "Lyria 4 can build songs around your own recordings, rewrite specific sections and swap instrument stems without starting over. It is available in Google Flow Music, Google AI Studio, the Gemini API and the Gemini app."
+            image: /ai/images/2026/lyria-4.jpg
+            image_alt: "Lyria 4 social share graphic"
+
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "Anthropic calls for laws requiring embedded independent AI evaluators"
+            source: Anthropic
+            url: https://www.anthropic.com/news/policy-principles-embedded-evaluators
+            date: 2026-12-15
+            summary: "Anthropic, which already hosts an embedded team from METR, set out policy principles for placing outside evaluators inside frontier AI companies with access similar to internal safety staff, and urged policymakers to make this mandatory in 2027."
+            image: /ai/images/2026/anthropic-embedded-evaluators.jpg
+            image_alt: "Anthropic policy post illustration"
+
+          - title: "UK's Plan for Britain will treat AI as foundational to the economy"
+            source: GOV.UK
+            url: https://www.gov.uk/government/news/prime-minister-plan-for-britain-will-treat-ai-as-foundational-to-the-economy
+            date: 2026-12-15
+            summary: "The plan, due Thursday, sets four guardrails for trusted AI (human control, transparency, independent verification and keeping AI from those who would do harm) and aims to build an AI cluster in every nation of the UK, with mayors leading growth in England."
+
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "Goodfire, an AI interpretability startup, raises $200M at a $2.1B valuation"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/
+            date: 2026-12-15
+            summary: "The NEA-led Series C backs a company that embeds inside AI labs to audit model behavior and explain why systems act as they do. TechCrunch notes Goodfire is one of OpenAI's safety auditors."
+            image: /ai/images/2026/goodfire-series-c.jpg
+            image_alt: "Stock image used by TechCrunch for the Goodfire story"
+
+          - title: "AI testing startup Irregular raises $200M at a $1.5B valuation"
+            source: CNBC
+            url: https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html
+            date: 2026-12-15
+            summary: "The Tel Aviv firm hosted the testing environment linked to this summer's rogue-agent breaches involving OpenAI, Anthropic and Meta models. It plans to grow its roughly 60-person team and improve its testing and training infrastructure."
+            image: /ai/images/2026/irregular-200m.jpg
+            image_alt: "Irregular founders Omer Nevo and Dan Lahav"
+
+      - label: Tools
+        pill: Tools
+        items:
+          - title: "Anthropic and Arm expand the Model Hardware Standard for AI-run devices"
+            source: Anthropic
+            url: https://www.anthropic.com/news/model-hardware-standard-arm
+            date: 2026-12-16
+            summary: "The research-preview standard, developed with HHMI Janelia and Arm, lets AI agents control equipment from sensors to robots through one interface with per-device safety limits. Arm helped build its networking features and is working with partners as they adopt it."
+            image: /ai/images/2026/anthropic-arm-mhs.jpg
+            image_alt: "Collage of a technical drawing of a nut and bolt, a C-clamp, a wrench, an Ethernet cable and a circuit board X-ray"
+
+          - title: "Databricks launches Unity Ontology, an open context layer for enterprise agents"
+            source: Databricks
+            url: https://www.databricks.com/company/newsroom/press-releases/databricks-introduces-unity-ontology-open-governed-context-every
+            date: 2026-12-16
+            summary: "Built into Unity Catalog, it gives every agent a shared, governed understanding of how a company works across data, documents, agents and people. It works with any AI through a managed MCP server and API and is open source as part of Unity Catalog OSS."
+            image: /ai/images/2026/databricks-unity-ontology.jpg
+            image_alt: "Databricks Unity Ontology announcement graphic"
+
+      - label: Research
+        pill: Research
+        items:
+          - title: "OpenAI report finds the gap between typical and frontier AI adopters is widening"
+            source: OpenAI
+            url: https://openai.com/index/enterprise-ai-in-2027/
+            date: 2026-12-15
+            summary: "Typical firms more than doubled their AI usage in 2026, but the gap with top-10% frontier firms grew from 4.9x in May to 8.1x in November. Regular use of agents that operate software was 7x as common at frontier firms."
+            image: /ai/images/2026/openai-enterprise-ai-2027.jpg
+            image_alt: "AI use is accelerating graphic from OpenAI"
+    stocks:
+      as_of: "2026-12-15"
+      as_of_label: "Prices as of market close Tue Dec 15, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 119.22
+          change: -4.40
+          change_pct: -3.56
+        - ticker: MSFT
+          name: Microsoft
+          price: 422.28
+          change: -5.91
+          change_pct: -1.38
+        - ticker: GOOGL
+          name: Alphabet
+          price: 262.57
+          change: -4.02
+          change_pct: -1.51
+        - ticker: META
+          name: Meta
+          price: 657.72
+          change: -1.42
+          change_pct: -0.22
+        - ticker: AMZN
+          name: Amazon
+          price: 250.87
+          change: -2.41
+          change_pct: -0.95
+        - ticker: AAPL
+          name: Apple
+          price: 327.68
+          change: -4.99
+          change_pct: -1.50
+        - ticker: AMD
+          name: AMD
+          price: 415.79
+          change: 7.29
+          change_pct: 1.78
+        - ticker: TSM
+          name: TSMC
+          price: 317.41
+          change: -5.79
+          change_pct: -1.79
+        - ticker: AVGO
+          name: Broadcom
+          price: 349.95
+          change: 1.83
+          change_pct: 0.53
+        - ticker: PLTR
+          name: Palantir
+          price: 177.96
+          change: 2.07
+          change_pct: 1.18
+        - ticker: ANT
+          name: Anthropic
+          price: 129.22
+          change: 6.01
+          change_pct: 4.88
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 149.25
+          change: 2.30
+          change_pct: 1.57
+
   - id: 2026-12-15
     heading: "Tuesday, Dec 15, 2026"
     summary: >
