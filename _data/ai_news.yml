@@ -35,6 +35,146 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2026-12-17
+    heading: "Thursday, Dec 17, 2026"
+    summary: >
+      Google DeepMind launched Gemini Live 1 and the full-duplex Gemini Live
+      Duplex 1 for real-time voice and video conversation, and Meta released
+      Muse Video 2 and Muse Image 2. Physical Intelligence raised $1.5 billion
+      and unveiled its π1 robot model. In Washington, House Democrats released an
+      AI Bill of Rights backed by Speaker-designate Hakeem Jeffries, alongside
+      an FDA-like AI regulator bill and an updated FRONTIER Act draft.
+    sections:
+      - label: Models & Releases
+        pill: Models
+        items:
+          - title: "Google DeepMind debuts Gemini Live 1 and full-duplex Gemini Live Duplex 1"
+            source: Google DeepMind
+            url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/
+            date: 2026-12-16
+            summary: "Gemini Live Duplex 1 can see, listen and speak at the same time, so users can interrupt and talk naturally, while Gemini Live 1 upgrades Google's production voice-agent model across 70+ languages. Both are available in Google AI Studio, and Gemini Live 1 is in the Gemini app."
+            image: /ai/images/2026/gemini-live-duplex-1.jpg
+            image_alt: "Gemini Live 1 and Gemini Live Duplex 1 key art"
+
+          - title: "Meta releases Muse Video 2 and Muse Image 2"
+            source: Meta
+            url: https://research.meta.ai/blog/muse-video2-and-image2
+            date: 2026-12-16
+            summary: "Meta's new generation models can make clips of up to 30 seconds from a prompt, using images, video or audio as references. They are available in Muse and through an API built for creation agents, priced at $0.08 per second of video and $0.01 per image."
+            image: /ai/images/2026/meta-muse-video-2.jpg
+            image_alt: "Blue lines and arrows form layered geometric planes on a pale blue background"
+
+      - label: Tools
+        pill: Tools
+        items:
+          - title: "Gemini Notebook adds Immersive Audio Overviews"
+            source: Google
+            url: https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/
+            date: 2026-12-16
+            summary: "A new beta format lets users customize Audio Overviews with music, sound effects and multiple speakers, languages and accents, alongside the classic Deep Dive and Brief formats. Google says people have created more than 250 million Audio Overviews; the feature rolls out over the coming weeks."
+            image: /ai/images/2026/gemini-notebook-immersive-audio.jpg
+            image_alt: "Immersive Audio Overviews in Gemini Notebook hero image"
+
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "Physical Intelligence raises $1.5B and unveils its π1 robot model"
+            source: SiliconANGLE
+            url: https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/
+            date: 2026-12-16
+            summary: "The robotics AI startup's round, led by Avenir and Lux Capital, brings its total raised to about $3.5 billion at a $20.6 billion valuation. It also introduced π1, an action-native multimodal model aimed at complex tasks like unloading groceries and cooking."
+            image: /ai/images/2026/physical-intelligence-1-5b.jpg
+            image_alt: "Physical Intelligence announcement screenshot"
+
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "House Democrats unveil an AI Bill of Rights backed by Speaker-designate Jeffries"
+            source: U.S. House
+            url: https://foushee.house.gov/media/press-releases/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights
+            date: 2026-12-16
+            summary: "The House Democratic Commission on AI and the Innovation Economy released a framework to drive AI legislation in the 120th Congress, focused on AI safety, shielding Americans from data center disruptions and protecting jobs. The House will vote on it early next session."
+
+          - title: "FAIR Act would create an FDA-like federal AI regulator"
+            source: CNBC
+            url: https://www.cnbc.com/2026/12/16/ai-commission-greg-landsman.html
+            date: 2026-12-16
+            summary: "Rep. Greg Landsman's bill would set up a five-member, Senate-confirmed commission that could license general-purpose AI models, revoke licenses, levy civil penalties of up to $10 million and make criminal referrals."
+            image: /ai/images/2026/fair-act-landsman.jpg
+            image_alt: "Rep. Greg Landsman at a House hearing"
+
+          - title: "Rep. Trahan releases FRONTIER Act 2.0 discussion draft"
+            source: U.S. House
+            url: https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3886
+            date: 2026-12-16
+            summary: "The updated frontier AI oversight draft would embed independent inspectors inside the largest AI labs, add guardrails on risks such as recursive self-improvement, and preserve states' right to go further."
+    stocks:
+      as_of: "2026-12-16"
+      as_of_label: "Prices as of market close Wed Dec 16, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 123.28
+          change: 4.06
+          change_pct: 3.41
+        - ticker: MSFT
+          name: Microsoft
+          price: 422.29
+          change: 0.01
+          change_pct: 0.00
+        - ticker: GOOGL
+          name: Alphabet
+          price: 266.00
+          change: 3.43
+          change_pct: 1.31
+        - ticker: META
+          name: Meta
+          price: 677.91
+          change: 20.19
+          change_pct: 3.07
+        - ticker: AMZN
+          name: Amazon
+          price: 250.29
+          change: -0.58
+          change_pct: -0.23
+        - ticker: AAPL
+          name: Apple
+          price: 326.57
+          change: -1.11
+          change_pct: -0.34
+        - ticker: AMD
+          name: AMD
+          price: 454.45
+          change: 38.66
+          change_pct: 9.30
+        - ticker: TSM
+          name: TSMC
+          price: 333.40
+          change: 15.99
+          change_pct: 5.04
+        - ticker: AVGO
+          name: Broadcom
+          price: 360.68
+          change: 10.73
+          change_pct: 3.07
+        - ticker: PLTR
+          name: Palantir
+          price: 182.96
+          change: 5.00
+          change_pct: 2.81
+        - ticker: ANT
+          name: Anthropic
+          price: 131.40
+          change: 2.18
+          change_pct: 1.69
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 147.21
+          change: -2.04
+          change_pct: -1.37
+
   - id: 2026-12-16
     heading: "Wednesday, Dec 16, 2026"
     summary: >
