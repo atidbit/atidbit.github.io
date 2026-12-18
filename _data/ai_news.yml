@@ -35,6 +35,170 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2026-12-18
+    heading: "Friday, Dec 18, 2026"
+    summary: >
+      Real-time voice and video models dominated the past 24 hours: OpenAI
+      launched GPT-Live-1.2 with full-duplex video in ChatGPT, Thinking
+      Machines Lab opened a preview of Inkling Interaction, and Meta brought
+      Muse Realtime Voice to developers. Mistral AI debuted open-weight
+      Mistral 5 Nano and Flash models with NVIDIA, while Anthropic launched
+      Claude Conjectures with up to $100 million in biology research grants
+      and is reportedly in talks for a $17 billion Nvidia chip financing deal.
+    sections:
+      - label: Models & Releases
+        pill: Models
+        items:
+          - title: "OpenAI launches GPT-Live-1.2 with full-duplex video in ChatGPT"
+            source: OpenAI
+            url: https://openai.com/index/introducing-gpt-live-1-2/
+            date: 2026-12-18
+            summary: "Native full-duplex video lets ChatGPT listen, speak, and see at the same time, including live camera and phone screen sharing on iOS and Android. It is now the default voice model for Plus, Pro, Business, and Enterprise plans, while GPT-Live-1.2 Quip becomes the default for Free and Go users alongside 15 new voices."
+            image: /ai/images/2026/gpt-live-1-2.jpg
+            image_alt: "OpenAI GPT-Live-1.2 announcement image"
+
+          - title: "Mistral AI unveils open-weight Mistral 5 Nano and Flash models"
+            source: Mistral AI
+            url: https://mistral.ai/news/mistral-5/
+            date: 2026-12-17
+            summary: "Developed with NVIDIA and the Nemotron Coalition, Mistral 5 Nano (95B total, 7B active parameters) can run on a single NVIDIA Hopper GPU, while Mistral 5 Flash (422B total, 24B active) targets frontier open-model performance. Previews are available under an open-weight license."
+            image: /ai/images/2026/mistral-5-nano-flash.jpg
+            image_alt: "Mistral 5 Nano and Flash preview artwork"
+
+          - title: "Thinking Machines Lab opens preview of Inkling Interaction"
+            source: Thinking Machines Lab
+            url: https://thinkingmachines.ai/news/inkling-interaction/
+            date: 2026-12-17
+            summary: "The always-on, full-duplex model follows voice, video, and screen context in real time so it can anticipate, interject, or stay quiet. It can also fork parallel branches for agentic tasks like searching or building while staying engaged in the live conversation."
+            image: /ai/images/2026/inkling-interaction.jpg
+            image_alt: "Thinking Machines Lab Inkling Interaction preview cover"
+
+          - title: "Meta opens Muse Realtime Voice speech-to-speech model on its API"
+            source: Meta
+            url: https://research.meta.ai/blog/muse-realtime-voice
+            date: 2026-12-17
+            summary: "Now available via the Meta Model API, Muse Realtime Voice handles live speech-to-speech conversations while delegating background reasoning and tool calls asynchronously to a Muse text model or a developer's own agent. Meta lists input audio pricing at $1.41 per hour."
+            image: /ai/images/2026/meta-muse-realtime-voice.jpg
+            image_alt: "Meta Muse Realtime Voice announcement graphic"
+
+      - label: Research
+        pill: Research
+        items:
+          - title: "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants"
+            source: Anthropic
+            url: https://www.anthropic.com/conjectures
+            date: 2026-12-17
+            summary: "Anthropic published an open catalog of several hundred candidate biological discoveries surfaced by Claude agents scanning public genomics data, including potential eight-letter genetic codes and an overlooked brain-active gene. Researchers can apply for up to $100 million in total grants to test the leads experimentally."
+            image: /ai/images/2026/anthropic-claude-conjectures.jpg
+            image_alt: "Anthropic Claude Conjectures cover illustration"
+
+          - title: "Google DeepMind releases EmbeddingGemma for Biomedicine"
+            source: Google DeepMind
+            url: https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/
+            date: 2026-12-17
+            summary: "The lightweight, open multimodal embedding model maps medical images, clinical text, and single-cell gene expression data into a shared space for private, on-device or on-premises search and classification. Paired with models like MedGemma 2, it supports local retrieval workflows without sensitive records leaving an organization."
+            image: /ai/images/2026/embeddinggemma-biomed.jpg
+            image_alt: "EmbeddingGemma for Biomedicine hero graphic"
+
+      - label: Tools
+        pill: Tools
+        items:
+          - title: "Anthropic adds voice-triggered tasks, dictation, and Quick Write to Claude"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/
+            date: 2026-12-17
+            summary: "An update to Claude's voice mode lets users assign tasks like drafting documents or updating spreadsheets while continuing to talk, alongside live conversation translation across 60 languages. Desktop users on Mac, Windows, and Linux also get voice dictation and Quick Write for drafting and refining messages by voice."
+            image: /ai/images/2026/claude-quick-write-voice.jpg
+            image_alt: "Claude voice tasks and Quick Write illustration"
+
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "Anthropic in talks to borrow $17B from Wall Street lenders for Nvidia chips"
+            source: Semafor
+            url: https://www.semafor.com/article/12/17/2026/anthropics-17b-chip-deal-takes-shape
+            date: 2026-12-17
+            summary: "Blackstone, Apollo, and Goldman Sachs are leading discussions on a $17 billion financing package for Anthropic to buy Nvidia chips, the first deal under Nvidia's $500 billion financing framework. Nvidia would backstop about 25% of the deal by supporting the chips' future value."
+            image: /ai/images/2026/anthropic-17b-nvidia-chips.jpg
+            image_alt: "Anthropic $17 billion Nvidia chip financing report photo"
+
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "South Korea unveils proposed AI Basic Act revisions on disclosure and safety"
+            source: ChosunBiz
+            url: https://biz.chosun.com/en/en-it/2026/12/18/74H3A674QRHG7FHEXUGWXVPAI4/
+            date: 2026-12-18
+            summary: "At a Seoul public hearing, South Korea's Ministry of Science and ICT presented working-group proposals requiring hospitals, banks, and employers to disclose the use of high-impact AI in areas like medical diagnoses, lending, and hiring, while dividing legal responsibilities by company role."
+            image: /ai/images/2026/korea-ai-law-revisions.jpg
+            image_alt: "South Korea Ministry of Science and ICT AI Basic Act public hearing photo"
+    stocks:
+      as_of: "2026-12-17"
+      as_of_label: "Prices as of market close Thu Dec 17, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 137.77
+          change: 14.49
+          change_pct: 11.75
+        - ticker: MSFT
+          name: Microsoft
+          price: 439.20
+          change: 16.91
+          change_pct: 4.00
+        - ticker: GOOGL
+          name: Alphabet
+          price: 279.92
+          change: 13.92
+          change_pct: 5.23
+        - ticker: META
+          name: Meta
+          price: 703.80
+          change: 25.89
+          change_pct: 3.82
+        - ticker: AMZN
+          name: Amazon
+          price: 259.43
+          change: 9.14
+          change_pct: 3.65
+        - ticker: AAPL
+          name: Apple
+          price: 328.73
+          change: 2.16
+          change_pct: 0.66
+        - ticker: AMD
+          name: AMD
+          price: 507.18
+          change: 52.73
+          change_pct: 11.60
+        - ticker: TSM
+          name: TSMC
+          price: 357.07
+          change: 23.67
+          change_pct: 7.10
+        - ticker: AVGO
+          name: Broadcom
+          price: 389.05
+          change: 28.37
+          change_pct: 7.87
+        - ticker: PLTR
+          name: Palantir
+          price: 194.80
+          change: 11.84
+          change_pct: 6.47
+        - ticker: ANT
+          name: Anthropic
+          price: 137.50
+          change: 6.10
+          change_pct: 4.64
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 152.41
+          change: 5.20
+          change_pct: 3.53
+
   - id: 2026-12-17
     heading: "Thursday, Dec 17, 2026"
     summary: >
