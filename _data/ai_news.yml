@@ -35,6 +35,159 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2026-12-19
+    heading: "Saturday, Dec 19, 2026"
+    summary: >
+      Fast, efficient, and local models led the day: Google DeepMind launched
+      Gemini Helium for high-volume workloads, Meta released its 30B local
+      agentic model Muse Glimmer 1.5, and Prime Intellect debuted the 284B MoE
+      recursive model INTELLECT-4. On safety and policy, Anthropic announced it
+      will block LLM pretraining research starting with its next Opus model,
+      OpenAI measured how often researchers catch Codex agent decisions, and
+      the DOJ and FTC warned that reverse acquihires require antitrust review.
+    sections:
+      - label: Models & Releases
+        pill: Models
+        items:
+          - title: "Google DeepMind launches Gemini Helium for high-volume workloads"
+            source: Google DeepMind
+            url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+            date: 2026-12-18
+            summary: "Built for speed, lower latency, and cost-efficient multi-step workflows, Gemini Helium uses over 40% fewer output tokens than Gemini Hydrogen and cuts live coding costs by up to 30%. It is available now in the Gemini API, Google AI Studio, the Gemini app, and Google Search."
+            image: /ai/images/2026/gemini-helium.jpg
+            image_alt: "Google DeepMind Gemini Helium announcement graphic"
+
+          - title: "Meta releases Muse Glimmer 1.5, a 30B local agentic model"
+            source: Meta
+            url: https://research.meta.ai/blog/muse-glimmer-1-5
+            date: 2026-12-18
+            summary: "The 30-billion-parameter dense multimodal model is designed for agentic and coding tasks on a Mac or PC with a single consumer GPU, with or without an internet connection. Meta published full-precision and quantized weights on dev.meta.ai and Hugging Face alongside the open-source muse-inference runtime on GitHub."
+            image: /ai/images/2026/meta-muse-glimmer-1-5.jpg
+            image_alt: "Meta Muse Glimmer 1.5 social graphic"
+
+          - title: "Prime Intellect releases INTELLECT-4, a 284B MoE recursive language model"
+            source: Prime Intellect
+            url: https://www.primeintellect.ai/blog/intellect-4
+            date: 2026-12-18
+            summary: "Post-trained from DeepSeek-V4-Flash, INTELLECT-4 is a 284B-parameter Mixture-of-Experts model with 13B active parameters and a 1M-token context window, co-designed for long-horizon agentic work in Prime Agent. Its weights and open-source stack—prime-rl, verifiers, and Prime Agent—are available on Hugging Face."
+            image: /ai/images/2026/prime-intellect-4.jpg
+            image_alt: "Prime Intellect INTELLECT-4 cover graphic"
+
+      - label: Research
+        pill: Research
+        items:
+          - title: "OpenAI measures human oversight of agent-mediated AI research"
+            source: OpenAI
+            url: https://openai.com/index/human-oversight-of-ai-research/
+            date: 2026-12-18
+            summary: "An internal OpenAI study found that Codex research design decisions grew 16× from April to November versus an 8× rise in traffic. When quizzed on the decisions they rated most important to get right, researchers correctly identified what their agent had done 51% of the time, compared with a 33% random baseline."
+            image: /ai/images/2026/openai-human-oversight-research.jpg
+            image_alt: "OpenAI human oversight of agent-mediated AI research illustration"
+
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "Anthropic to block LLM pretraining research starting with its next Opus model"
+            source: Anthropic
+            url: https://www.anthropic.com/news/expanding-safeguards-ai-research
+            date: 2026-12-18
+            summary: "Responsible Scaling Officer Sam McCandlish announced Anthropic will block LLM pretraining research on its next Opus model and has adjusted training since Claude Fable 5.2 to slow LLM R&D gains beyond Claude Opus 5.5. Non-LLM machine-learning work is not targeted, and users hit by a block can continue on an earlier Claude model."
+            image: /ai/images/2026/anthropic-safeguards-ai-research.jpg
+            image_alt: "Anthropic expanding safeguards on AI research cover graphic"
+
+          - title: "DOJ and FTC say reverse acquihires are subject to HSR antitrust review"
+            source: U.S. Department of Justice
+            url: https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability
+            date: 2026-12-17
+            summary: "In a joint policy statement, the Justice Department's Antitrust Division and the FTC affirmed that reverse acquihire deals—hiring key talent while licensing a startup's technology—are still subject to the Clayton Act and pre-merger Hart-Scott-Rodino filing requirements."
+            image: /ai/images/2026/doj-ftc-reverse-acquihires.jpg
+            image_alt: "U.S. Department of Justice press release emblem"
+
+      - label: Tools
+        pill: Tools
+        items:
+          - title: "OpenAI brings ChatGPT's Skydive voice control to Windows and Plus users"
+            source: The Verge
+            url: https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
+            date: 2026-12-18
+            summary: "Following its macOS launch earlier in the week, OpenAI rolled out its Skydive voice computer-control mode to the ChatGPT desktop app for Windows. Through January 2, ChatGPT Plus ($20/month) and Business Standard subscribers can also try Skydive free for one hour per week."
+            image: /ai/images/2026/openai-skydive-windows.jpg
+            image_alt: "ChatGPT Skydive voice control on Windows photo"
+
+          - title: "EFF urges Google to let everyone turn off AI in Search, launches opt-out extension"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/
+            date: 2026-12-18
+            summary: "After Google agreed in a $1 billion FTC settlement to let schools disable AI features in Search, the Electronic Frontier Foundation called on Google to extend the option to all users. In the meantime, the nonprofit released a browser extension that removes AI overviews from Google Search results."
+            image: /ai/images/2026/eff-google-search-ai-optout.jpg
+            image_alt: "Google Search app photo"
+    stocks:
+      as_of: "2026-12-18"
+      as_of_label: "Prices as of market close Fri Dec 18, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 141.22
+          change: 3.45
+          change_pct: 2.50
+        - ticker: MSFT
+          name: Microsoft
+          price: 452.15
+          change: 12.95
+          change_pct: 2.95
+        - ticker: GOOGL
+          name: Alphabet
+          price: 282.49
+          change: 2.57
+          change_pct: 0.92
+        - ticker: META
+          name: Meta
+          price: 712.46
+          change: 8.66
+          change_pct: 1.23
+        - ticker: AMZN
+          name: Amazon
+          price: 264.38
+          change: 4.95
+          change_pct: 1.91
+        - ticker: AAPL
+          name: Apple
+          price: 337.76
+          change: 9.03
+          change_pct: 2.75
+        - ticker: AMD
+          name: AMD
+          price: 512.84
+          change: 5.66
+          change_pct: 1.12
+        - ticker: TSM
+          name: TSMC
+          price: 355.06
+          change: -2.01
+          change_pct: -0.56
+        - ticker: AVGO
+          name: Broadcom
+          price: 391.05
+          change: 2.00
+          change_pct: 0.51
+        - ticker: PLTR
+          name: Palantir
+          price: 204.26
+          change: 9.46
+          change_pct: 4.86
+        - ticker: ANT
+          name: Anthropic
+          price: 155.07
+          change: 17.57
+          change_pct: 12.78
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 154.00
+          change: 1.59
+          change_pct: 1.04
+
   - id: 2026-12-18
     heading: "Friday, Dec 18, 2026"
     summary: >
