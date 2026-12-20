@@ -89,4 +89,10 @@ layout: null
 <changefreq>always</changefreq>
 <priority>0.5</priority>
 </url>
+<url>
+<loc>https://atidbit.io/aijamz/</loc>
+<lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
+<changefreq>always</changefreq>
+<priority>0.5</priority>
+</url>
 </urlset>
