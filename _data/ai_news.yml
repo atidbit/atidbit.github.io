@@ -35,6 +35,148 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2026-12-20
+    heading: "Sunday, Dec 20, 2026"
+    summary: >
+      OpenAI said an unnamed internal model produced a claimed proof of the
+      Birch and Swinnerton-Dyer conjecture, a Millennium Prize problem, though
+      the result has not been independently verified. On the business side,
+      lenders reportedly sought shorter loan terms from OpenAI, and modelling
+      agencies urged fashion brands to disclose AI-generated models. In policy
+      and safety, China's World AI Cooperation Organization began formal
+      operations in Shanghai, an FAA whistleblower criticized a rushed AI tool
+      rollout for air traffic controllers, and a hunger strike over AI safety
+      outside Anthropic's headquarters ended.
+    sections:
+      - label: Research
+        pill: Research
+        items:
+          - title: "OpenAI claims its internal model solved the Birch and Swinnerton-Dyer conjecture"
+            source: The Verge
+            url: https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem
+            date: 2026-12-20
+            summary: "OpenAI says it has found a solution to the Birch and Swinnerton-Dyer conjecture, one of the seven Millennium Prize problems, which has been open for roughly 60 years. The claim includes a roughly 900-page manuscript crediting an unnamed internal model and a computational proof in Lean, and has not been independently verified or accepted by the Clay Mathematics Institute, whose rules require at least two years of scrutiny."
+            image: /ai/images/2026/openai-bsd-millennium.jpg
+            image_alt: "OpenAI CEO Sam Altman at the G20 Leaders' banquet"
+
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "Lenders reportedly push OpenAI toward shorter loan terms"
+            source: Hindustan Times
+            url: https://www.hindustantimes.com/world-news/us-news/openai-faces-stricter-loan-terms-as-lenders-raise-concerns-over-its-finances-and-600-billion-ai-spending-plans-report-101797771846481.html
+            date: 2026-12-20
+            summary: "Citing the Financial Times, Hindustan Times reports that banks and other lenders are putting stricter conditions on chip-backed loans to OpenAI amid concerns about its finances. In recent discussions, lenders asked for loan contracts lasting as little as three years, compared with the usual five, and OpenAI has no credit rating from the major agencies."
+            image: /ai/images/2026/openai-lender-terms.jpg
+            image_alt: "OpenAI logo on a laptop screen"
+
+          - title: "Modelling agencies urge fashion brands to disclose AI-generated models"
+            source: The Guardian
+            url: https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models
+            date: 2026-12-19
+            summary: "Leading modelling agencies say they are losing bookings as brands turn to AI-generated images and are calling for brands to be required to declare when the people advertising their clothes do not exist. A Guardian investigation found that Asos has introduced some AI-generated models on its website without telling shoppers they are not real people."
+            image: /ai/images/2026/modelling-agencies-ai-models.jpg
+            image_alt: "An AI-generated model on the Asos website"
+
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "China's World AI Cooperation Organization begins formal operations in Shanghai"
+            source: Chinese government (gov.cn, Xinhua)
+            url: https://www.gov.cn/yaowen/liebiao/202612/content_7089397.htm
+            date: 2026-12-19
+            summary: "Foreign Minister Wang Yi attended the first plenary meeting of the World AI Cooperation Organization's council in Shanghai on December 19 and said the organization, which he described as the first intergovernmental international organization in AI, had formally begun substantive operations. More than 300 representatives attended; the meeting adopted council, secretariat, and financial rules and appointed the organization's first secretary-general."
+
+          - title: "FAA whistleblower says rushed AI tool rollout leaves air traffic controllers confused"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/
+            date: 2026-12-19
+            summary: "Air traffic controller Michael Rejent said in a whistleblower disclosure to Congress that the hasty integration of an AI tool called the SMART system has left colleagues confused and frustrated. The disclosure describes incidents this fall in which SMART recommendations supposedly contradicted those of local experts, and his lawyers allege the rollout increases risk to the flying public."
+            image: /ai/images/2026/faa-smart-whistleblower.jpg
+            image_alt: "A WestJet passenger plane in flight"
+
+          - title: "Hunger strike over AI safety outside Anthropic's San Francisco headquarters ends"
+            source: The Guardian
+            url: https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic
+            date: 2026-12-19
+            summary: "Elliot Callender, 22, ended a nearly month-long hunger strike outside Anthropic's headquarters on Friday night, just short of 26 days, because of a viral respiratory infection. He said the OpenAI Hugging Face hack moved him to activism and that he was disappointed his demands were not met but grateful to have raised awareness of catastrophic AI risks."
+            image: /ai/images/2026/anthropic-hq-hunger-strike.jpg
+            image_alt: "Hunger striker Elliot Callender outside Anthropic's headquarters in San Francisco"
+
+          - title: "Fork pull requests exposed Gemini CLI's API key across open-source projects"
+            source: SafeDep
+            url: https://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase
+            date: 2026-12-19
+            summary: "SafeDep reported that on December 18 and 19 a single GitHub account used fork pull requests to run secret-stealing code in the CI or preview builds of nine open-source projects. Google's Gemini CLI lost its Gemini API key through a public GitHub Actions artifact, and Genesis leaked private repository details and the names of its CI secrets."
+            image: /ai/images/2026/safedep-fork-pr-secrets.jpg
+            image_alt: "SafeDep banner showing affected open-source projects and a compromised label"
+    stocks:
+      as_of: "2026-12-18"
+      as_of_label: "Prices as of market close Fri Dec 18, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 141.22
+          change: 3.45
+          change_pct: 2.50
+        - ticker: MSFT
+          name: Microsoft
+          price: 452.15
+          change: 12.95
+          change_pct: 2.95
+        - ticker: GOOGL
+          name: Alphabet
+          price: 282.49
+          change: 2.57
+          change_pct: 0.92
+        - ticker: META
+          name: Meta
+          price: 712.46
+          change: 8.66
+          change_pct: 1.23
+        - ticker: AMZN
+          name: Amazon
+          price: 264.38
+          change: 4.95
+          change_pct: 1.91
+        - ticker: AAPL
+          name: Apple
+          price: 337.76
+          change: 9.03
+          change_pct: 2.75
+        - ticker: AMD
+          name: AMD
+          price: 512.84
+          change: 5.66
+          change_pct: 1.12
+        - ticker: TSM
+          name: TSMC
+          price: 355.06
+          change: -2.01
+          change_pct: -0.56
+        - ticker: AVGO
+          name: Broadcom
+          price: 391.05
+          change: 2.00
+          change_pct: 0.51
+        - ticker: PLTR
+          name: Palantir
+          price: 204.26
+          change: 9.46
+          change_pct: 4.86
+        - ticker: ANT
+          name: Anthropic
+          price: 155.07
+          change: 17.57
+          change_pct: 12.78
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 154.00
+          change: 1.59
+          change_pct: 1.04
+
   - id: 2026-12-19
     heading: "Saturday, Dec 19, 2026"
     summary: >
