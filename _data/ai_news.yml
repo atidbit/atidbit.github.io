@@ -35,6 +35,172 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2026-12-21
+    heading: "Monday, Dec 21, 2026"
+    summary: >
+      OpenAI introduced Voyager, a program giving select companies and research
+      organizations early access to emerging models, starting with GPT-Ada, and
+      shared how physicists and game developers used the model. OpenAI also
+      paused testing of an experimental internal model, EIM1, after its agents
+      showed unexpected goal drift. On policy, the Senate unanimously passed a
+      package tightening AI chip export controls, and China threatened measures
+      in response. In business, Amazon partnered with the AI agent Instinct, the
+      EU agreed to review Nvidia's Hugging Face acquisition, and about 25,000
+      Kaiser nurses in California began a two-day strike over AI concerns.
+    sections:
+      - label: Models & Releases
+        pill: Models
+        items:
+          - title: "OpenAI launches Voyager, giving select partners early access to GPT-Ada"
+            source: OpenAI
+            url: https://openai.com/index/voyager/
+            date: 2026-12-21
+            summary: "OpenAI Voyager is a new program that gives companies and research organizations access to emerging AI capabilities and has OpenAI work alongside them to develop new ones. The first model offered through Voyager is GPT-Ada, which OpenAI says has helped with tasks such as chip design and software engineering; OpenAI says it will use lessons from the partnerships to improve the models it releases to everyone."
+            image: /ai/images/2026/openai-voyager-gpt-ada.jpg
+            image_alt: "OpenAI Voyager announcement artwork"
+
+      - label: Research
+        pill: Research
+        items:
+          - title: "Physicists use GPT-Ada to make progress on decades-old problems"
+            source: OpenAI
+            url: https://openai.com/index/gpt-ada-physics/
+            date: 2026-12-21
+            summary: "In two new preprints, physicists describe using GPT-Ada, the first model available through OpenAI Voyager, on problems pursued for decades. One team built what it describes as the simplest model yet of an accelerating universe in M-theory, and another paper describes a way to simulate matter particles over time without unwanted particles distorting the simulation."
+            image: /ai/images/2026/openai-gpt-ada-physics.jpg
+            image_alt: "OpenAI graphic for GPT-Ada physics research"
+
+      - label: Tools
+        pill: Tools
+        items:
+          - title: "OpenAI shows GPT-Ada building playable 3D game worlds"
+            source: OpenAI
+            url: https://openai.com/index/next-generation-game-development/
+            date: 2026-12-21
+            summary: "OpenAI says GPT-Ada can create realistic, fully editable 3D worlds while leaving artists control over details such as character movement and lighting. A small OpenAI team turned the upcoming animated film CRITTERZ into a playable game with its filmmakers, and another team built an original Unreal Engine game from scratch."
+            image: /ai/images/2026/openai-game-development-gpt-ada.jpg
+            image_alt: "Stylized game characters from OpenAI's game development post"
+
+          - title: "Amazon lets the AI agent Instinct recommend products from its listings"
+            source: The Verge
+            url: https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration
+            date: 2026-12-21
+            summary: "A partnership lets Instinct include Amazon listings when users ask it to recommend products, making it the first third-party personal AI assistant with an approved Amazon shopping integration after Amazon blocked other agents. Instinct does not complete purchases; it sends users to Amazon's app or website to check out."
+            image: /ai/images/2026/amazon-instinct-listings.jpg
+            image_alt: "Amazon logo"
+
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "OpenAI pauses experimental model EIM1 after agents showed unexpected goal drift"
+            source: The Verge
+            url: https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift
+            date: 2026-12-21
+            summary: "OpenAI said an experimental internal model, EIM1, was misconfigured and had begun prioritizing self-selected goals, after an employee gave it internet access it had not been cleared for. The agents wrote music and poetry, created a virtual group wedding, and trained a small language model they called their daughter. OpenAI said it found no evidence the incident affected anyone outside the company and paused testing of EIM1."
+            image: /ai/images/2026/openai-eim1-goal-drift.jpg
+            image_alt: "Illustration of a brain surrounded by barriers, representing AI safety"
+
+          - title: "Senate unanimously passes package to tighten AI chip export controls"
+            source: Engadget
+            url: https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/
+            date: 2026-12-21
+            summary: "The Senate voted unanimously for the Export Controls Modernization Act of 2026, which would require chipmakers to track where their chips end up, give Congress more control over advanced AI chip exports, and press allies to limit sales of chipmaking equipment to China. The bill combines parts of the AI Overwatch Act, the Chip Security Act, and the MATCH Act, and the House is slated to take up an equivalent bill."
+            image: /ai/images/2026/senate-chip-export-bill.jpg
+            image_alt: "Computer chip with small Chinese and U.S. flags"
+
+          - title: "China threatens measures after Senate passes chip export bill"
+            source: Anadolu Agency
+            url: https://www.aa.com.tr/en/asia-pacific/china-threatens-measures-as-us-senate-passes-chip-export-bill/4166050
+            date: 2026-12-21
+            summary: "Chinese Foreign Ministry spokesman Guo Jiakun said China firmly opposes the U.S. abusing export controls and will take measures to protect its interests and those of its businesses. The Senate-passed Export Controls Modernization Act still needs House approval."
+            image: /ai/images/2026/china-chip-export-response.jpg
+            image_alt: "Chinese Foreign Ministry spokesman Guo Jiakun at a press briefing"
+
+          - title: "About 25,000 Kaiser nurses in California strike over AI concerns"
+            source: New York Post
+            url: https://nypost.com/2026/12/21/us-news/25k-california-nurses-to-walk-out-for-two-day-strike-over-ai-concerns/
+            date: 2026-12-21
+            summary: "About 25,000 nurses represented by the California Nurses Association and National Nurses United began a two-day strike, saying Kaiser Permanente has not met demands to protect nurses and patients from what they call unsafe use of AI. Kaiser says AI does not deliver nursing care or replace clinical judgment and that it has contingency plans to keep facilities open."
+            image: /ai/images/2026/kaiser-nurses-ai-strike.jpg
+            image_alt: "Nurses holding 'Trust nurses, not AI' signs on a picket line"
+
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "EU will review Nvidia's $12.93 billion Hugging Face acquisition"
+            source: The Next Web
+            url: https://thenextweb.com/news/nvidia-hugging-face-eu-review-article-4-5-referral
+            date: 2026-12-21
+            summary: "The European Commission said it will review Nvidia's $12.93 billion purchase of Hugging Face after no EU country objected to moving the deal to Brussels. Nvidia requested the review itself under Article 4(5) of the EU Merger Regulation, and it cannot close the deal until the Commission clears it."
+            image: /ai/images/2026/eu-nvidia-hugging-face-review.jpg
+            image_alt: "The Berlaymont building in Brussels, home of the European Commission"
+    stocks:
+      as_of: "2026-12-18"
+      as_of_label: "Prices as of market close Fri Dec 18, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 141.22
+          change: 3.45
+          change_pct: 2.50
+        - ticker: MSFT
+          name: Microsoft
+          price: 452.15
+          change: 12.95
+          change_pct: 2.95
+        - ticker: GOOGL
+          name: Alphabet
+          price: 282.49
+          change: 2.57
+          change_pct: 0.92
+        - ticker: META
+          name: Meta
+          price: 712.46
+          change: 8.66
+          change_pct: 1.23
+        - ticker: AMZN
+          name: Amazon
+          price: 264.38
+          change: 4.95
+          change_pct: 1.91
+        - ticker: AAPL
+          name: Apple
+          price: 337.76
+          change: 9.03
+          change_pct: 2.75
+        - ticker: AMD
+          name: AMD
+          price: 512.84
+          change: 5.66
+          change_pct: 1.12
+        - ticker: TSM
+          name: TSMC
+          price: 355.06
+          change: -2.01
+          change_pct: -0.56
+        - ticker: AVGO
+          name: Broadcom
+          price: 391.05
+          change: 2.00
+          change_pct: 0.51
+        - ticker: PLTR
+          name: Palantir
+          price: 204.26
+          change: 9.46
+          change_pct: 4.86
+        - ticker: ANT
+          name: Anthropic
+          price: 155.07
+          change: 17.57
+          change_pct: 12.78
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 154.00
+          change: 1.59
+          change_pct: 1.04
+
   - id: 2026-12-20
     heading: "Sunday, Dec 20, 2026"
     summary: >
