@@ -35,6 +35,182 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2026-12-22
+    heading: "Tuesday, Dec 22, 2026"
+    summary: >
+      Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, with stronger
+      vision and 3D skills and new safeguards that include limits on LLM
+      pretraining research. Meta introduced Muse Network, which lets people's
+      Muse agents coordinate with each other, while an Indian nonprofit asked
+      the country's competition regulator to block Muse on WhatsApp unless
+      rival AI assistants regain access. OpenAI launched GPT-6.2 Cyber for
+      vetted defenders and announced a new office in Toronto, Google DeepMind
+      described a security oversight agent that checks AI agents' actions, the
+      House voted 331-0 to send chip export control bills to the president,
+      and Google pulled a Cloud blog post that said AI search sends "far fewer
+      people" to source websites.
+    sections:
+      - label: Models & Releases
+        pill: Models
+        items:
+          - title: "Anthropic releases Claude Opus 5.6 and Claude Sonnet 5.6"
+            source: Anthropic
+            url: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+            date: 2026-12-21
+            summary: "Anthropic launched Opus 5.6 and Sonnet 5.6, describing them as much more intelligent models for coding, analysis, and design, each at the same price as its 5.5 predecessor. Opus 5.6 improves on vision and spatial tasks such as building simulations, reading dense charts, and producing 3D models, and Sonnet 5.6 becomes the default model on Claude's Free plan. The models add safeguards covering biology, cybersecurity, cryptography, and LLM pretraining research, and bring a new 3D Builds artifact type."
+            image: /ai/images/2026/anthropic-opus-sonnet-5-6.jpg
+            image_alt: "Split artwork showing Claude Opus 5.6 and Claude Sonnet 5.6"
+
+          - title: "Meta launches Muse Network so personal Muse agents can work together"
+            source: Meta
+            url: https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/
+            date: 2026-12-21
+            summary: "Muse Network lets people connect their Muse agent with the Muses of people they trust, such as partners, family, friends, and colleagues, so the agents can compare calendars, relay information, and coordinate plans. Meta says the agents communicate over an encrypted channel and users can follow the conversation and control what their Muse shares. Meta is also making Muse spaces shareable, and says Muse Network will also be available in WhatsApp."
+            image: /ai/images/2026/meta-muse-network.jpg
+            image_alt: "Two plush Muse characters working together at a table"
+
+      - label: Research
+        pill: Research
+        items:
+          - title: "Google DeepMind shares a security oversight agent that checks AI agents' actions"
+            source: Google DeepMind
+            url: https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
+            date: 2026-12-21
+            summary: "Google DeepMind shared an early assessment of its built-in security oversight agent, which inspects what an autonomous agent does before it acts and pairs rule-based security tools with selective AI reasoning to defend against prompt injection. Routine work passes silently, detected threats are designed to be blocked, and high-stakes actions can pause for approval. DeepMind says it already protects tens of millions of live internal developer actions at Google and has begun rolling out to individuals in Google Antigravity's Auto mode and for code execution in the Gemini app."
+            image: /ai/images/2026/deepmind-agent-security-oversight.jpg
+            image_alt: "Google DeepMind graphic titled Bringing real-time security oversight to AI agents"
+
+      - label: Tools
+        pill: Tools
+        items:
+          - title: "OpenAI releases GPT-6.2 Cyber for vetted security defenders"
+            source: OpenAI
+            url: https://openai.com/index/introducing-gpt-6-2-cyber/
+            date: 2026-12-21
+            summary: "OpenAI introduced GPT-6.2 Cyber, which it calls its strongest model for finding exploits, patching bugs, and testing the robustness of its own patches, and made it available to select customers in its Daybreak Red program. OpenAI says the model achieved arbitrary code execution in 82.7% of ExploitBench Plus cases, compared with 63.5% for Gemini Titanium and 36.5% for Mythos 5.2. OpenAI is also expanding access to capable general-purpose models with fewer refusals for cybersecurity tasks."
+            image: /ai/images/2026/openai-gpt-6-2-cyber.jpg
+            image_alt: "OpenAI graphic reading GPT-6.2 Cyber"
+
+          - title: "Proton launches Proton Translate, a privacy-focused translation service"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/
+            date: 2026-12-21
+            summary: "Proton released Proton Translate, which it says can translate text, images, and documents across 75 languages while protecting privacy. The service is powered by Proton's Lumo AI assistant, encrypts content in the browser before sending it, and Proton says it keeps no server-side logs and does not store data to train AI models."
+            image: /ai/images/2026/proton-translate.jpg
+            image_alt: "Proton Translate document translation interface"
+
+          - title: "Earendil releases Pi Roam and announces a $25 million seed round"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/
+            date: 2026-12-21
+            summary: "Earendil, the Vienna-based startup behind the open source Pi model harness, is releasing Pi Roam, a platform that lets multiple users build, share, and run AI agents, including long-running agents accessed cooperatively and remotely. The company also announced a $25 million seed round led by USV, Accel, and Balderton."
+            image: /ai/images/2026/earendil-pi-roam.jpg
+            image_alt: "Three members of the Earendil team"
+
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "Google removes Cloud blog post that said AI search sends far fewer people to websites"
+            source: The Verge
+            url: https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites
+            date: 2026-12-22
+            summary: "A Google Cloud blog post published on December 15 and later deleted said that far fewer people click through to the sources cited by AI answer engines and that the old contract between websites and crawlers is breaking. Google said the post, written by its Cloud Networking team, was framed too broadly, did not reflect Google Search's guidance, and was removed to avoid confusion, apologizing for what it called an editorial lapse."
+            image: /ai/images/2026/google-ai-search-traffic-post.jpg
+            image_alt: "Google logo"
+
+          - title: "House votes 331-0 to send chip export control bills to the president"
+            source: The Verge
+            url: https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia
+            date: 2026-12-21
+            summary: "The House voted 331-0 on Monday to send a package including the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act to President Donald Trump, following the Senate's unanimous passage. The bills would give Congress stronger oversight of chip exports, tighten restrictions on chipmaking equipment, and require advanced chips to have location-checking mechanisms. It is not yet clear whether Trump will sign, but Congress appears to have the votes to override a veto."
+            image: /ai/images/2026/house-chip-export-bills.jpg
+            image_alt: "Nvidia CEO Jensen Huang holding papers at a congressional hearing"
+
+          - title: "Indian nonprofit asks competition regulator to block Muse on WhatsApp"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/
+            date: 2026-12-22
+            summary: "Nonprofit Together We Fight Society asked the Competition Commission of India to stop Meta from offering or promoting Muse within WhatsApp to users in India for as long as third-party AI assistants and agents are excluded from it. The group alleges Meta is using WhatsApp's dominant position in India to give Muse an unfair advantage. The regulator has acknowledged the complaint but has not yet sought further information."
+            image: /ai/images/2026/india-cci-muse-whatsapp.jpg
+            image_alt: "A plush Muse character using a phone at an outdoor cafe table"
+
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "OpenAI announces a new office in Toronto"
+            source: OpenAI
+            url: https://openai.com/index/opening-an-openai-office-in-canada/
+            date: 2026-12-22
+            summary: "OpenAI announced a new office in Toronto, saying it plans to grow its team there substantially and create new jobs. OpenAI said Canada now ranks among its top 10 markets globally for API developers, and cited Canadian customers including Loblaw and KPMG Canada."
+            image: /ai/images/2026/openai-toronto-office.jpg
+            image_alt: "OpenAI graphic reading Opening an OpenAI Office in Canada"
+    stocks:
+      as_of: "2026-12-21"
+      as_of_label: "Prices as of market close Mon Dec 21, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 141.44
+          change: 0.22
+          change_pct: 0.16
+        - ticker: MSFT
+          name: Microsoft
+          price: 458.76
+          change: 6.61
+          change_pct: 1.46
+        - ticker: GOOGL
+          name: Alphabet
+          price: 290.16
+          change: 7.67
+          change_pct: 2.72
+        - ticker: META
+          name: Meta
+          price: 722.49
+          change: 10.03
+          change_pct: 1.41
+        - ticker: AMZN
+          name: Amazon
+          price: 269.62
+          change: 5.24
+          change_pct: 1.98
+        - ticker: AAPL
+          name: Apple
+          price: 342.01
+          change: 4.25
+          change_pct: 1.26
+        - ticker: AMD
+          name: AMD
+          price: 504.94
+          change: -7.90
+          change_pct: -1.54
+        - ticker: TSM
+          name: TSMC
+          price: 358.04
+          change: 2.98
+          change_pct: 0.84
+        - ticker: AVGO
+          name: Broadcom
+          price: 399.79
+          change: 8.74
+          change_pct: 2.24
+        - ticker: PLTR
+          name: Palantir
+          price: 207.04
+          change: 2.78
+          change_pct: 1.36
+        - ticker: ANT
+          name: Anthropic
+          price: 148.50
+          change: -6.57
+          change_pct: -4.24
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 151.77
+          change: -2.23
+          change_pct: -1.45
+
   - id: 2026-12-21
     heading: "Monday, Dec 21, 2026"
     summary: >
