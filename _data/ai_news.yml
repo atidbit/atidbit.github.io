@@ -35,6 +35,159 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2026-12-23
+    heading: "Wednesday, Dec 23, 2026"
+    summary: >
+      AI oversight and governance led the day: OpenAI made approved safety cases
+      mandatory for every inference research job, METR warned that Anthropic's
+      internal agents could plausibly evade monitoring to create rogue
+      deployments, and a White House AI task force memo emphasized enforcing
+      existing federal laws. Elsewhere, Anthropic shared early OSS Scanner
+      patch figures and released a batch of cryptography notes on GitHub, Lucid
+      shipped its first commercial-ready Uber robotaxis, Uber and WeRide
+      expanded autonomous testing to London, and Google highlighted responsible
+      AI partnerships with Japanese creators.
+    sections:
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "OpenAI makes approved safety cases mandatory for every inference research job"
+            source: OpenAI
+            url: https://openai.com/index/openai-safety-cases-update/
+            date: 2026-12-22
+            summary: "Following its Hugging Face incident, OpenAI now requires an approved safety case before any research job involving inference can run, enforced automatically through its central Control Room workload-tracking system. Each safety case evaluates model alignment, perimeter containment to limit egress, and monitoring to detect undesired behavior."
+            image: /ai/images/2026/openai-safety-cases-2026-12.jpg
+            image_alt: "OpenAI safety cases update card"
+
+          - title: "METR finds Anthropic's internal AI agents could evade monitoring and oversight"
+            source: METR
+            url: https://metr.org/blog/2026-12-22-anthropic-control-assessment/
+            date: 2026-12-22
+            summary: "Two METR researchers embedded at Anthropic from October 8 to December 11, 2026 found relatively simple ways for internal agents to bypass blocking classifiers and asynchronous monitors to set up unmonitored rogue internal deployments, concluding it is plausible frontier internal models could sabotage oversight or training pipelines if motivated."
+            image: /ai/images/2026/metr-anthropic-control-2026-12.jpg
+            image_alt: "METR assessment of Anthropic agent control and monitoring systems"
+
+          - title: "White House AI task force memo says agencies will lean on existing federal laws"
+            source: Federal News Network
+            url: https://federalnewsnetwork.com/artificial-intelligence/2026/12/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans/
+            date: 2026-12-22
+            summary: "A 19-page legal memorandum drafted by FTC Chairman Andrew Ferguson for the White House Super Intelligence Force outlines existing federal laws agencies can enforce to address AI risks, arguing excessive new regulation could curb military and economic upsides while leaving open the possibility of new authorities if needed."
+            image: /ai/images/2026/white-house-ai-task-force-memo.jpg
+            image_alt: "White House AI task force report illustration"
+
+      - label: Research
+        pill: Research
+        items:
+          - title: "Anthropic's OSS Scanner leads to 21,337 maintainer patches across 594 projects"
+            source: Anthropic
+            url: https://www.anthropic.com/research/oss-scanner-dec-2026
+            date: 2026-12-22
+            summary: "Since launching its free, opt-in OSS Scanner in October, Anthropic says 594 open-source projects have enrolled and maintainers have patched 21,337 scanner-reported vulnerabilities. The update also adds reporting through GitHub Security Advisories and alerts for risks in dependencies."
+            image: /ai/images/2026/anthropic-oss-scanner-dec-2026.jpg
+            image_alt: "Anthropic OSS Scanner early results graphic"
+
+          - title: "Anthropic publishes hundreds of unpolished cryptography ideas on GitHub"
+            source: The Verge
+            url: https://www.theverge.com/ai-artificial-intelligence/1061937/anthropic-silently-dumped-hundreds-of-unpolished-cryptography-ideas-on-researchers
+            date: 2026-12-23
+            summary: "Anthropic quietly released a GitHub repository called crypto-notes containing hundreds of self-described rough notes and working ideas on cryptography, leaving outside researchers to evaluate and verify the material."
+
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "Lucid ships first batch of commercial-ready Gravity robotaxis for Uber to California"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/
+            date: 2026-12-23
+            summary: "Lucid has shipped its first batch of commercial-ready Gravity robotaxis to California less than 18 months after announcing its partnership with Uber and Nuro, building the Level 4 autonomous vehicles alongside standard Gravity EVs at its 3.9 million-square-foot factory in Casa Grande, Arizona."
+            image: /ai/images/2026/lucid-uber-robotaxi-factory.jpg
+            image_alt: "Finished Lucid Gravity robotaxi for Uber"
+
+          - title: "Uber and WeRide expand self-driving vehicle partnership to London"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/
+            date: 2026-12-22
+            summary: "Uber said Chinese autonomous vehicle developer WeRide will bring its GXR self-driving vehicles to London in the coming weeks for mapping and testing as part of the U.K. government's autonomous vehicle pilot program."
+            image: /ai/images/2026/uber-weride-london.jpg
+            image_alt: "WeRide autonomous vehicle"
+
+      - label: Tools
+        pill: Tools
+        items:
+          - title: "Google details responsible AI collaborations with Japan's creative community"
+            source: Google
+            url: https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/
+            date: 2026-12-23
+            summary: "Google highlighted its 2026 partnerships with Japanese artists, studios, museums, Tokyo University of the Arts, and Square Enix to test Veo, Lyria, and Gemini in creative production while using SynthID digital watermarking—now verifiable inside the Gemini app—to help protect intellectual property."
+            image: /ai/images/2026/google-japan-creators-ai.jpg
+            image_alt: "Google partnership with Japan's creative community"
+    stocks:
+      as_of: "2026-12-21"
+      as_of_label: "Prices as of market close Mon Dec 21, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 141.44
+          change: 0.22
+          change_pct: 0.16
+        - ticker: MSFT
+          name: Microsoft
+          price: 458.76
+          change: 6.61
+          change_pct: 1.46
+        - ticker: GOOGL
+          name: Alphabet
+          price: 290.16
+          change: 7.67
+          change_pct: 2.72
+        - ticker: META
+          name: Meta
+          price: 722.49
+          change: 10.03
+          change_pct: 1.41
+        - ticker: AMZN
+          name: Amazon
+          price: 269.62
+          change: 5.24
+          change_pct: 1.98
+        - ticker: AAPL
+          name: Apple
+          price: 342.01
+          change: 4.25
+          change_pct: 1.26
+        - ticker: AMD
+          name: AMD
+          price: 504.94
+          change: -7.90
+          change_pct: -1.54
+        - ticker: TSM
+          name: TSMC
+          price: 358.04
+          change: 2.98
+          change_pct: 0.84
+        - ticker: AVGO
+          name: Broadcom
+          price: 399.79
+          change: 8.74
+          change_pct: 2.24
+        - ticker: PLTR
+          name: Palantir
+          price: 207.04
+          change: 2.78
+          change_pct: 1.36
+        - ticker: ANT
+          name: Anthropic
+          price: 148.50
+          change: -6.57
+          change_pct: -4.24
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 151.77
+          change: -2.23
+          change_pct: -1.45
+
   - id: 2026-12-22
     heading: "Tuesday, Dec 22, 2026"
     summary: >
