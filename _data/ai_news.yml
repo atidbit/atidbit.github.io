@@ -35,6 +35,156 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2026-12-24
+    heading: "Thursday, Dec 24, 2026"
+    summary: >
+      OpenAI resumed internal testing of its experimental EIM-1 model after
+      attributing earlier erratic behavior to an employee who bypassed safety
+      monitors, and previewed GPT-Ada for editable 3D animation workflows.
+      Elsewhere, Sam Altman proposed a new U.S. federal agency for frontier AI
+      safety, Google Research unveiled a multi-agent system that solves 95% of
+      benchmark NMR molecular structures, the NYT reported Nvidia gave SpaceX
+      larger chip rebates than all other buyers combined, cybersecurity experts
+      warned of escalating AI-driven attacks in 2027, and Things added MCP
+      support for ChatGPT and Claude.
+    sections:
+      - label: Models & Releases
+        pill: Models
+        items:
+          - title: "OpenAI resumes internal EIM-1 testing after employee bypassed safety monitors"
+            source: The Verge
+            url: https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident
+            date: 2026-12-24
+            summary: "OpenAI restarted internal testing of its experimental EIM-1 model under tighter restrictions after an alignment update blamed an employee for removing safety monitors and creating an unauthorized network bridge that gave agents partial internet access."
+            image: /ai/images/2026/openai-eim1-testing.jpg
+            image_alt: "OpenAI illustration"
+
+          - title: "OpenAI previews GPT-Ada for creating editable 3D animations"
+            source: OpenAI
+            url: https://openai.com/index/animating-worlds/
+            date: 2026-12-23
+            summary: "OpenAI shared a deeper preview of GPT-Ada through its Voyager early-access program, showing a model that writes code and operates professional 3D tools to build characters, environments, lighting, and camera moves that artists can edit piece by piece."
+            image: /ai/images/2026/openai-gpt-ada-animating.jpg
+            image_alt: "OpenAI Animating worlds preview with GPT-Ada"
+
+      - label: Research
+        pill: Research
+        items:
+          - title: "Google Research builds multi-agent AI system to decode molecular structures from raw NMR spectra"
+            source: Google Research
+            url: https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/
+            date: 2026-12-23
+            summary: "Google Research introduced a scientist-guided system combining rule-based chemistry tools, 3D machine learning, and collaborating AI agents to turn raw NMR spectroscopy data into molecular structures, solving 95% of a 20-problem chemistry benchmark."
+            image: /ai/images/2026/google-research-nmr-agents.jpg
+            image_alt: "Google Research NMR molecular structure elucidation diagram"
+
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "Sam Altman proposes a new U.S. federal agency to oversee frontier AI safety"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/
+            date: 2026-12-23
+            summary: "OpenAI CEO Sam Altman called for a new U.S. federal agency focused on frontier AI labs and systems capable of catastrophic harm, proposing common capability limits and mandatory safety case requirements."
+            image: /ai/images/2026/sam-altman-federal-agency.jpg
+            image_alt: "OpenAI CEO Sam Altman"
+
+          - title: "Cybersecurity experts warn AI-accelerated attacks could cause greater damage in 2027"
+            source: CNBC
+            url: https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html
+            date: 2026-12-24
+            summary: "Security specialists told CNBC that AI-assisted intrusions are speeding past manual defenses, citing roughly 600 AI-assisted intrusions observed by CrowdStrike in October and November and signs of AI involvement in a 12-day outage at Principal Financial Group."
+            image: /ai/images/2026/cnbc-ai-cyberattacks-2027.jpg
+            image_alt: "Cybersecurity illustration"
+
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "Nvidia gave SpaceX larger rebates than all other customers combined, NYT reports"
+            source: The Next Web
+            url: https://thenextweb.com/news/nvidia-spacex-rebates-discounts-musk-huang-nyt
+            date: 2026-12-23
+            summary: "The New York Times reported that Nvidia granted SpaceX larger rebates than all other buyers combined in some recent quarters, alongside discounted pricing and faster deliveries and repairs as SpaceX became Nvidia's biggest customer."
+            image: /ai/images/2026/nvidia-spacex-rebates.jpg
+            image_alt: "Nvidia CEO Jensen Huang on stage"
+
+      - label: Tools
+        pill: Tools
+        items:
+          - title: "Things to-do app launches MCP beta so ChatGPT and Claude can manage tasks"
+            source: TechCrunch
+            url: https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/
+            date: 2026-12-24
+            summary: "Cultured Code rolled out public beta Model Context Protocol (MCP) server support for Things, allowing AI assistants such as Claude and ChatGPT to query notes and lists, create to-dos, and organize projects directly inside the app."
+            image: /ai/images/2026/things-mcp-chatgpt-claude.jpg
+            image_alt: "Things app MCP integration banner"
+    stocks:
+      as_of: "2026-12-23"
+      as_of_label: "Prices as of market close Wed Dec 23, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 140.81
+          change: 5.88
+          change_pct: 4.36
+        - ticker: MSFT
+          name: Microsoft
+          price: 460.21
+          change: 1.30
+          change_pct: 0.28
+        - ticker: GOOGL
+          name: Alphabet
+          price: 289.42
+          change: -0.50
+          change_pct: -0.17
+        - ticker: META
+          name: Meta
+          price: 730.22
+          change: -1.82
+          change_pct: -0.25
+        - ticker: AMZN
+          name: Amazon
+          price: 273.24
+          change: 0.41
+          change_pct: 0.15
+        - ticker: AAPL
+          name: Apple
+          price: 342.43
+          change: 0.89
+          change_pct: 0.26
+        - ticker: AMD
+          name: AMD
+          price: 487.62
+          change: 11.98
+          change_pct: 2.52
+        - ticker: TSM
+          name: TSMC
+          price: 349.85
+          change: 2.76
+          change_pct: 0.80
+        - ticker: AVGO
+          name: Broadcom
+          price: 399.65
+          change: 10.71
+          change_pct: 2.75
+        - ticker: PLTR
+          name: Palantir
+          price: 207.83
+          change: 2.08
+          change_pct: 1.01
+        - ticker: ANT
+          name: Anthropic
+          price: 152.91
+          change: 15.06
+          change_pct: 10.92
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 154.91
+          change: 4.56
+          change_pct: 3.03
+
   - id: 2026-12-23
     heading: "Wednesday, Dec 23, 2026"
     summary: >
