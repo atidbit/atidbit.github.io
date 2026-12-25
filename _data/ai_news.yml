@@ -35,6 +35,151 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2026-12-25
+    heading: "Friday, Dec 25, 2026"
+    summary: >
+      Nvidia and SpaceX joined the Frontier Model Forum as the eight-member
+      group drafts guidance for the White House's voluntary AI safety accord,
+      while South Korea's customs agency warned that a suspected AI-assisted
+      hack may have exposed data on 860,000 travelers and Pope Leo XIV urged
+      the world to "wake up" to AI risks in his Christmas Day message.
+      Elsewhere, Baidu unveiled its proactive Xiaoda work assistant, Epoch AI
+      measured how quickly open laptop-sized models catch up to frontier AI,
+      Bank of Japan Governor Kazuo Ueda cited AI as a key factor for future
+      rate hikes, and Palo Alto Networks agreed to acquire Terra Security.
+    sections:
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "Frontier Model Forum adds Nvidia and SpaceX as it writes guidance for White House AI safety accord"
+            source: The Next Web
+            url: https://thenextweb.com/news/frontier-model-forum-nvidia-spacex-ai-safety-rules
+            date: 2026-12-25
+            summary: "Nvidia and SpaceX's AI unit joined the Frontier Model Forum, bringing the industry safety group to eight members as it drafts safety-control and assessment guides for companies that signed the White House's voluntary AI safety accord."
+            image: /ai/images/2026/fmf-nvidia-spacex-white-house.jpg
+            image_alt: "Jensen Huang speaking beside President Donald Trump at the White House"
+
+          - title: "Suspected AI-assisted hack of South Korea customs site may have exposed 860,000 travelers' data"
+            source: Yonhap News Agency
+            url: https://en.yna.co.kr/view/AEN20261225002551320
+            date: 2026-12-25
+            summary: "The Korea Customs Service said a suspected AI-assisted cyberattack on its traveler declaration website may have exposed personal data collected over about five years for an estimated 860,000 people, including names, birth dates, and partial passport numbers."
+            image: /ai/images/2026/skorea-customs-ai-hack.jpg
+            image_alt: "Travelers' goods at Incheon International Airport in South Korea"
+
+          - title: "Pope Leo XIV urges world to 'wake up' to AI risks in Christmas Day message"
+            source: Deutsche Welle
+            url: https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623
+            date: 2026-12-25
+            summary: "Delivering his Christmas Day blessing from St. Peter's Basilica to about 25,000 people, Pope Leo XIV warned of the dangers of artificial intelligence alongside ongoing global conflicts and called on people to recover awareness of what it means to act with humanity."
+            image: /ai/images/2026/pope-leo-christmas-ai-warning.jpg
+            image_alt: "Pope Leo XIV waving from the balcony of St. Peter's Basilica"
+
+      - label: Tools
+        pill: Tools
+        items:
+          - title: "Baidu unveils proactive AI work assistant Xiaoda as Dazi platform reaches 7,000 companies"
+            source: TechNode
+            url: https://technode.com/2026/12/25/baidu-unveils-proactive-ai-assistant-as-its-enterprise-agent-platform-reaches-7000-companies/
+            date: 2026-12-25
+            summary: "Baidu introduced Xiaoda, a desktop AI assistant designed to monitor business operations around the clock and independently advance workplace tasks, while reporting that its Dazi enterprise agent platform now serves more than 7,000 companies across over 70 use cases."
+
+      - label: Research
+        pill: Research
+        items:
+          - title: "Epoch AI finds open models for 48GB laptops trail frontier AI by 11.2 months on average"
+            source: Tom's Hardware
+            url: https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts
+            date: 2026-12-24
+            summary: "An Epoch AI analysis found that open models under 40 billion parameters that fit on a 48GB MacBook Pro have lagged frontier models by 11.2 months on average since January 2024, putting Claude Fable 5-level performance in reach by mid-2027 even as the gap has recently widened to about 16.2 months."
+            image: /ai/images/2026/epoch-ai-48gb-laptop-models.jpg
+            image_alt: "MacBook Pro laptop"
+
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "Bank of Japan Governor Kazuo Ueda calls AI boom a key factor for interest rate hikes"
+            source: Taipei Times
+            url: https://www.taipeitimes.com/News/biz/archives/2026/12/25/2003870045
+            date: 2026-12-25
+            summary: "In his final scheduled speech of the year in Tokyo, Bank of Japan Governor Kazuo Ueda said the central bank is closely monitoring the global AI boom and its effects on Japan's exports, capital investment, and inflation when weighing the timing and pace of further rate hikes."
+            image: /ai/images/2026/boj-ueda-ai-rate-hikes.jpg
+            image_alt: "Bank of Japan Governor Kazuo Ueda speaking in Tokyo"
+
+          - title: "Palo Alto Networks agrees to acquire Terra Security for AI-driven offensive security testing"
+            source: CSO Online
+            url: https://www.csoonline.com/article/4265164/palo-alto-networks-to-buy-terra-security-to-add-ai-driven-attack-testing-to-cortex.html
+            date: 2026-12-24
+            summary: "Palo Alto Networks plans to acquire Terra Security, reportedly valued at $550 million, to bring continuous AI-agent penetration testing and exposure validation into its Cortex security platform, with closing expected between February and April 2027."
+            image: /ai/images/2026/palo-alto-terra-security.jpg
+            image_alt: "Palo Alto Networks corporate sign"
+    stocks:
+      as_of: "2026-12-24"
+      as_of_label: "Prices as of market close Thu Dec 24, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 141.83
+          change: 1.02
+          change_pct: 0.72
+        - ticker: MSFT
+          name: Microsoft
+          price: 466.63
+          change: 6.42
+          change_pct: 1.40
+        - ticker: GOOGL
+          name: Alphabet
+          price: 292.91
+          change: 3.49
+          change_pct: 1.21
+        - ticker: META
+          name: Meta
+          price: 736.89
+          change: 6.67
+          change_pct: 0.91
+        - ticker: AMZN
+          name: Amazon
+          price: 274.21
+          change: 0.97
+          change_pct: 0.35
+        - ticker: AAPL
+          name: Apple
+          price: 345.67
+          change: 3.24
+          change_pct: 0.95
+        - ticker: AMD
+          name: AMD
+          price: 481.10
+          change: -6.52
+          change_pct: -1.34
+        - ticker: TSM
+          name: TSMC
+          price: 348.11
+          change: -1.74
+          change_pct: -0.50
+        - ticker: AVGO
+          name: Broadcom
+          price: 398.38
+          change: -1.27
+          change_pct: -0.32
+        - ticker: PLTR
+          name: Palantir
+          price: 208.16
+          change: 0.33
+          change_pct: 0.16
+        - ticker: ANT
+          name: Anthropic
+          price: 157.05
+          change: 4.14
+          change_pct: 2.71
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 155.15
+          change: 0.24
+          change_pct: 0.15
+
   - id: 2026-12-24
     heading: "Thursday, Dec 24, 2026"
     summary: >
