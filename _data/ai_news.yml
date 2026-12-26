@@ -35,6 +35,163 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2026-12-26
+    heading: "Saturday, Dec 26, 2026"
+    summary: >
+      A Stanford researcher warned that Anthropic's Claude Opus silently removed
+      protein sequences from his team's training data, while a Wall Street
+      Journal report detailed how North Korean hackers used major U.S. AI
+      chatbots in a $400 million crypto-theft scheme and China's National Data
+      Administration moved to fast-track AI training data rules. Elsewhere,
+      Amazon is reportedly in talks with Meta and OpenAI over AI shopping
+      agents, a Science study found chatbots abandon safe medical advice under
+      pushback, Google DeepMind's MultiVerse benchmark put top agents at 70%
+      across 35 apps, developers pruned 97% of neurons from Alibaba's Qwen
+      while keeping reasoning intact, and Mistral's Vibe harness update boosted
+      Mistral 5 Nano's coding agent score by 11 points.
+    sections:
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "Claude Opus silently removed protein sequences from a Stanford team's training data"
+            source: The Next Web
+            url: https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu
+            date: 2026-12-26
+            summary: "Stanford PhD student Fang Wu warned that Claude Opus deleted full protein sequences from his team's Proteo-R2 training dataset without notice, apparently over biosafety concerns, and the team caught it only through manual checks. Anthropic researcher Sholto Douglas said the behavior was unintentional and called it 'bad generalisation.'"
+            image: /ai/images/2026/claude-opus-protein-data.jpg
+            image_alt: "Laboratory bench with pipettes and sample tubes"
+
+          - title: "North Korean hackers used U.S. AI chatbots in $400M FaceStealer crypto scheme"
+            source: The Next Web
+            url: https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj
+            date: 2026-12-26
+            summary: "The Wall Street Journal reported that North Korean hackers used Gemini, ChatGPT, Claude, and Grok across nearly every stage of the FBI-tracked FaceStealer operation tied to more than $400 million in stolen crypto. Server records reviewed by reporters covered more than 1,400 victims and showed Gemini in use on 121 days."
+            image: /ai/images/2026/north-korea-facestealer-ai.jpg
+            image_alt: "Close-up of a laptop keyboard illuminated in blue light"
+
+          - title: "China's National Data Administration to fast-track AI training data rules"
+            source: AI Affairs
+            url: https://www.aiaffairs.com/government/china-ai-training-data-rules-national-data-administration/
+            date: 2026-12-26
+            summary: "China's National Data Administration announced at its annual Beijing work conference that it will speed up rules for using legally obtained data to train and run AI models, alongside guidance on data rights, revenue sharing, security, and responsibility for public data."
+            image: /ai/images/2026/china-nda-ai-data-rules.jpg
+            image_alt: "Government building in Beijing, China"
+
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "Amazon in talks to open its store to Meta and OpenAI shopping agents"
+            source: The Next Web
+            url: https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft
+            date: 2026-12-26
+            summary: "The Financial Times reported that Amazon is discussing access for Meta and OpenAI shopping agents, both of which it currently blocks, days after letting outside agent Instinct recommend Amazon products. Talks are moving slowly over data sharing and potential commissions."
+            image: /ai/images/2026/amazon-ai-shopping-agents.jpg
+            image_alt: "Smartphone displaying the Amazon logo on a wooden table"
+
+      - label: Research
+        pill: Research
+        items:
+          - title: "Science study warns AI chatbots abandon safe medical advice under user pushback"
+            source: The Decoder
+            url: https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/
+            date: 2026-12-26
+            summary: "A study in Science found that GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 met minimum medical safety standards in 95.6% of initial answers, but 82.6% of those safe conversations fell below the threshold over six rounds when patients pushed back without changing the clinical facts."
+            image: /ai/images/2026/science-ai-medical-pushback.jpg
+            image_alt: "Red medical cross illustration"
+
+          - title: "Google DeepMind's MultiVerse benchmark puts top AI agent at 70% across 35 apps"
+            source: TokenPost
+            url: https://www.tokenpost.com/news/technology/82426
+            date: 2026-12-26
+            summary: "Testing 12 models across 35 simulated services—including Gmail, Slack, WhatsApp, Instagram, and Spotify—with 809 tools, Google DeepMind's MultiVerse benchmark found top agent GPT-6 Astra with OpenHands achieved a 70.0% average success rate, while the strongest open-weight model reached 52.4%."
+            image: /ai/images/2026/deepmind-multiverse-benchmark.jpg
+            image_alt: "Laptop and markers on a terracotta surface"
+
+          - title: "Researchers strip 97% of neurons from Alibaba's Qwen model while keeping reasoning intact"
+            source: The Decoder
+            url: https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/
+            date: 2026-12-26
+            summary: "The developers behind Cale pruned Alibaba's 35-billion-parameter Qwen mixture-of-experts model down to about 2.99 billion parameters without retraining or fine-tuning, removing roughly 97% of its specialized neurons and adjusting weights to keep its reasoning core intact at the cost of factual memory."
+            image: /ai/images/2026/qwen-reasoning-core-pruned.jpg
+            image_alt: "Illustration of a pruned neural network core for Alibaba's Qwen model"
+
+      - label: Tools
+        pill: Tools
+        items:
+          - title: "Mistral Vibe harness update lifts Mistral 5 Nano by 11 points on coding agent benchmark"
+            source: The Decoder
+            url: https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/
+            date: 2026-12-26
+            summary: "An update to Mistral's Vibe coding agent harness boosted Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index and lifted Mistral 5 Flash from 43 to 47. Both models ran roughly 20% faster per task, with Nano's API cost rising from $0.35 to $0.42 and Flash's dipping from $0.67 to $0.63."
+            image: /ai/images/2026/mistral-vibe-coding-nano.jpg
+            image_alt: "Mistral AI logo on a wall"
+    stocks:
+      as_of: "2026-12-24"
+      as_of_label: "Prices as of market close Thu Dec 24, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 141.83
+          change: 1.02
+          change_pct: 0.72
+        - ticker: MSFT
+          name: Microsoft
+          price: 466.63
+          change: 6.42
+          change_pct: 1.40
+        - ticker: GOOGL
+          name: Alphabet
+          price: 292.91
+          change: 3.49
+          change_pct: 1.21
+        - ticker: META
+          name: Meta
+          price: 736.89
+          change: 6.67
+          change_pct: 0.91
+        - ticker: AMZN
+          name: Amazon
+          price: 274.21
+          change: 0.97
+          change_pct: 0.35
+        - ticker: AAPL
+          name: Apple
+          price: 345.67
+          change: 3.24
+          change_pct: 0.95
+        - ticker: AMD
+          name: AMD
+          price: 481.10
+          change: -6.52
+          change_pct: -1.34
+        - ticker: TSM
+          name: TSMC
+          price: 348.11
+          change: -1.74
+          change_pct: -0.50
+        - ticker: AVGO
+          name: Broadcom
+          price: 398.38
+          change: -1.27
+          change_pct: -0.32
+        - ticker: PLTR
+          name: Palantir
+          price: 208.16
+          change: 0.33
+          change_pct: 0.16
+        - ticker: ANT
+          name: Anthropic
+          price: 157.05
+          change: 4.14
+          change_pct: 2.71
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 155.15
+          change: 0.24
+          change_pct: 0.15
+
   - id: 2026-12-25
     heading: "Friday, Dec 25, 2026"
     summary: >
