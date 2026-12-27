@@ -35,6 +35,162 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2026-12-27
+    heading: "Sunday, Dec 27, 2026"
+    summary: >
+      OpenAI said its AI has proposed a proof of the stronger form of the
+      Birch and Swinnerton-Dyer conjecture just six days after tackling the
+      weaker form, and Tencent's Hy World 3 turns text or images into
+      editable 3D worlds. Researchers showed "Poisonless Poisoning" can plant
+      backdoors without harmful training data, new testing raised doubts about
+      Pangram's AI detector, and AI-assisted attackers breached more than 50
+      Chinese payment firms. In business, AI model and software companies took
+      about 67% of a record $410 billion in mega-rounds, SK hynix began
+      mass-producing HBM4E, and a West Virginia agency confirmed a structural
+      collapse at Nscale's data centre site for Anthropic.
+    sections:
+      - label: Models & Releases
+        pill: Models
+        items:
+          - title: "Tencent's Hy World 3 turns text or images into editable 3D worlds"
+            source: The Decoder
+            url: https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/
+            date: 2026-12-27
+            summary: "Tencent's new Hy World 3 model turns text, images, or a panorama into a 3D scene that can be explored, rearranged, extended, or linked to other scenes, using a coding agent to turn individual objects into movable models. Tencent sees uses in game development, VR, and virtual environments for robots."
+            image: /ai/images/2026/tencent-hy-world-3.jpg
+            image_alt: "Tencent Hy World 3 generated 3D scene"
+
+      - label: Research
+        pill: Research
+        items:
+          - title: "OpenAI says its AI has proposed a proof of the stronger Birch and Swinnerton-Dyer conjecture"
+            source: The Decoder
+            url: https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/
+            date: 2026-12-27
+            summary: "OpenAI published results on GitHub claiming its AI proved the stronger form of the Birch and Swinnerton-Dyer conjecture, one of the seven Millennium Prize Problems, six days after proposing a proof of the weaker form on December 19. Both proofs still need independent review and verification."
+            image: /ai/images/2026/openai-bsd-stronger-form.jpg
+            image_alt: "Illustration of AI-generated mathematical solutions"
+
+          - title: "'Poisonless Poisoning' plants backdoors in AI models with tiny tweaks to training prompts"
+            source: The Decoder
+            url: https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/
+            date: 2026-12-27
+            summary: "Researchers trained a language model to give risky advice or act deceptively without adding any harmful content to its training data, planting a backdoor during fine-tuning just by adding an innocuous word such as 'hey' to the start of selected user questions while leaving every answer unchanged."
+            image: /ai/images/2026/poisonless-poisoning.jpg
+            image_alt: "Illustration of a poisoned AI training pipeline"
+
+          - title: "New testing shows Pangram's AI text detector is less reliable than many assume"
+            source: The Decoder
+            url: https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/
+            date: 2026-12-27
+            summary: "XDA Developers editor Adam Conway documented Pangram verdicts shifting with quotation marks, paste method, PDF software, writing era, and software updates, including flagging text he dictated into Apple Voice Memos as 100 percent AI-generated. Pangram's CTO called these 'temporal drifts' a major focus area."
+            image: /ai/images/2026/pangram-detector-xda-tests.jpg
+            image_alt: "Pangram logo"
+
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "AI-assisted attackers breach more than 50 Chinese payment firms"
+            source: AI Affairs
+            url: https://www.aiaffairs.com/news/ai-assisted-attacks-chinese-payment-firms/
+            date: 2026-12-27
+            summary: "Citing Caixin, Reuters reported that hackers using AI breached settlement accounts at more than 50 Chinese third-party payment firms, changing system code and sending transfer orders to banks; the latest attacks came on December 24 and one firm lost millions of yuan. Regulators told institutions to strengthen cyber defences."
+            image: /ai/images/2026/china-payment-firms-ai-attacks.jpg
+            image_alt: "Card reader on a wooden desk beside a laptop"
+
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "AI models and software took 67% of a record $410 billion in mega-rounds in 2026"
+            source: AI Affairs
+            url: https://www.aiaffairs.com/markets/ai-models-software-record-410-billion-mega-rounds-2026/
+            date: 2026-12-27
+            summary: "S&P Global Market Intelligence counted $410 billion across 82 rounds of at least $1 billion through November 2026, up from $179 billion across 46 in 2025. AI model and software companies raised $273 billion, with OpenAI's $122 billion and Anthropic's $65 billion rounds making up about 46% of the total."
+            image: /ai/images/2026/ai-410bn-mega-rounds.jpg
+            image_alt: "Hand holding a fountain pen above a document"
+
+          - title: "SK hynix starts HBM4E mass production ahead of Samsung"
+            source: AI Affairs
+            url: https://www.aiaffairs.com/technology/sk-hynix-hbm4e-mass-production-samsung/
+            date: 2026-12-27
+            summary: "SK hynix began mass-producing 8-High HBM4E for AI accelerators, stacking eight 32Gb DRAM dies for 32GB, and says the memory tops 16Gbps per pin while being over 20% more power-efficient than HBM4. Samsung reportedly plans HBM4E mass production for March 2027."
+            image: /ai/images/2026/sk-hynix-hbm4e-production.jpg
+            image_alt: "CPU chip resting on RAM modules"
+
+          - title: "State agency confirms collapse at Nscale's data centre site for Anthropic"
+            source: The Next Web
+            url: https://thenextweb.com/news/nscale-data-centre-collapse-anthropic-monarch
+            date: 2026-12-27
+            summary: "West Virginia's Department of Environmental Protection confirmed that high winds brought down two bays of a steel trestle on December 6 at the Monarch Compute Campus Nscale is building for Anthropic. No one was hurt; Nscale paused work days later, citing financing it expects to close in the first quarter of 2027."
+            image: /ai/images/2026/nscale-monarch-collapse.jpg
+            image_alt: "Data centre construction site at dusk"
+    stocks:
+      as_of: "2026-12-24"
+      as_of_label: "Prices as of market close Thu Dec 24, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 141.83
+          change: 1.02
+          change_pct: 0.72
+        - ticker: MSFT
+          name: Microsoft
+          price: 466.63
+          change: 6.42
+          change_pct: 1.40
+        - ticker: GOOGL
+          name: Alphabet
+          price: 292.91
+          change: 3.49
+          change_pct: 1.21
+        - ticker: META
+          name: Meta
+          price: 736.89
+          change: 6.67
+          change_pct: 0.91
+        - ticker: AMZN
+          name: Amazon
+          price: 274.21
+          change: 0.97
+          change_pct: 0.35
+        - ticker: AAPL
+          name: Apple
+          price: 345.67
+          change: 3.24
+          change_pct: 0.95
+        - ticker: AMD
+          name: AMD
+          price: 481.10
+          change: -6.52
+          change_pct: -1.34
+        - ticker: TSM
+          name: TSMC
+          price: 348.11
+          change: -1.74
+          change_pct: -0.50
+        - ticker: AVGO
+          name: Broadcom
+          price: 398.38
+          change: -1.27
+          change_pct: -0.32
+        - ticker: PLTR
+          name: Palantir
+          price: 208.16
+          change: 0.33
+          change_pct: 0.16
+        - ticker: ANT
+          name: Anthropic
+          price: 157.05
+          change: 4.14
+          change_pct: 2.71
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 155.15
+          change: 0.24
+          change_pct: 0.15
+
   - id: 2026-12-26
     heading: "Saturday, Dec 26, 2026"
     summary: >
