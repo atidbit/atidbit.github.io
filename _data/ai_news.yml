@@ -35,6 +35,163 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2026-12-30
+    heading: "Wednesday, Dec 30, 2026"
+    summary: >
+      ByteDance introduced SeedWorld, a programmable model for interactive 4D
+      worlds, and Alibaba released the Qwen-Image-3.5 image generation and
+      editing model. Anthropic extended 30-day data retention to Claude Opus
+      5.6, while leading tech executives were set to testify before Congress on
+      AI in February. Oracle reportedly arranged up to $15.7 billion from
+      Broadcom to buy OpenAI's chips. Researchers also posted a proposed
+      AI-assisted Langlands proof, and an Oxford-led team developed an AI tool
+      to detect hidden heart inflammation.
+    sections:
+      - label: Models & Releases
+        pill: Models
+        items:
+          - title: "ByteDance introduces SeedWorld for creating interactive 4D worlds"
+            source: The Decoder
+            url: https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/
+            date: 2026-12-30
+            summary: "SeedWorld generates 4D worlds with physics, long-term memory, and sound, and lets users control cameras, objects, and events. ByteDance says early experiments in which robots trained in the simulator improved their success on real-world tasks. The preview is currently limited to invited corporate partners."
+            image: /ai/images/2026/bytedance-seedworld.jpg
+            image_alt: "Rendered kitchen scene with a tiny figure beside a pile of flour"
+          - title: "Alibaba releases Qwen-Image-3.5 for consistent editing across many steps"
+            source: The Decoder
+            url: https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/
+            date: 2026-12-30
+            summary: "Alibaba says its new image generation and editing model preserves pixel-level detail over more than 100 successive edits. It accepts up to 10 reference images per request and can generate images with transparent backgrounds directly."
+            image: /ai/images/2026/alibaba-qwen-image-3-5.jpg
+            image_alt: "Five dogs wearing party hats in a colorful collage"
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "Anthropic extends 30-day data retention to business use of Claude Opus 5.6"
+            source: The Decoder
+            url: https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/
+            date: 2026-12-30
+            summary: "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, including for companies with Zero Data Retention agreements. It says the change helps detect jailbreaks, espionage, and data extortion, and that the stored data is not used to train its models. Opus 5.5 remains exempt."
+            image: /ai/images/2026/anthropic-opus-data-retention.jpg
+            image_alt: "Anthropic starburst logo on a blue background"
+          - title: "Five tech leaders set to testify at February congressional hearing on AI"
+            source: The Guardian
+            url: https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei
+            date: 2026-12-29
+            summary: "Incoming House Energy and Commerce Committee chair Frank Pallone announced a Feb. 9 hearing with Sam Altman, Mark Zuckerberg, Sundar Pichai, Dario Amodei, and Elon Musk. The hearing comes as Democrats prepare a broader push to regulate AI."
+            image: /ai/images/2026/congress-ai-safety-hearing.jpg
+            image_alt: "Elon Musk, Dario Amodei, and Sam Altman"
+          - title: "Meta AI chief calls his reported remarks about humans a thought experiment"
+            source: The Decoder
+            url: https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/
+            date: 2026-12-30
+            summary: "The New York Times reported on a verified recording in which Alexandr Wang told startup founders that AI would surpass people at making money and building businesses. Wang said the private discussion deliberately focused on worst-case scenarios."
+            image: /ai/images/2026/meta-alexandr-wang.jpg
+            image_alt: "Meta logo beside a stylized portrait of Alexandr Wang"
+      - label: Research
+        pill: Research
+        items:
+          - title: "Anonymous GitHub release proposes an AI-assisted proof within the Langlands program"
+            source: The Decoder
+            url: https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/
+            date: 2026-12-29
+            summary: "The proposed proof spans 18 million lines of code and nearly 100 gigabytes of data, and claims to extend the Langlands program's connections between number theory and geometry. MIT mathematician Andrew Sutherland is checking it with AI and has not yet finished his review."
+            image: /ai/images/2026/ai-langlands-math-proof.jpg
+            image_alt: "Colorful wireframe mathematical shape over a curved grid"
+          - title: "Oxford-led team develops AI tool that detects hidden heart inflammation"
+            source: The Guardian
+            url: https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack
+            date: 2026-12-29
+            summary: "The tool measures inflammation using changes in fat around the heart's arteries on low-radiation CT scans that are typically used to measure calcium. Researchers from 27 institutions contributed to the work, which found that more than half of major cardiovascular events occurred in people with mild or no coronary calcification."
+            image: /ai/images/2026/ai-heart-inflammation.jpg
+            image_alt: "View through a medical imaging scanner"
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "Oracle reportedly lines up to $15.7 billion from Broadcom for OpenAI chips"
+            source: CNBC
+            url: https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html
+            date: 2026-12-30
+            summary: "The Information reported that Oracle arranged to borrow up to $15.7 billion from Broadcom to purchase OpenAI's custom Jalapeño inference chips, which Oracle could lease to OpenAI. Oracle and Broadcom disclosed matching terms in separate regulatory filings without naming each other or the chips."
+            image: /ai/images/2026/oracle-broadcom-openai-chips.jpg
+            image_alt: "A speaker holding a microphone in front of an Oracle backdrop"
+      - label: Tools
+        pill: Tools
+        items:
+          - title: "Google to remove AI-powered Camera Coach from Pixel phones"
+            source: The Verge
+            url: https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature
+            date: 2026-12-30
+            summary: "Google told Pixel users that Camera Coach, which launched with the Pixel 10 to help people take better photos, will be removed from Pixel 10 and Pixel 11 devices on Jan. 31, 2027. Google told Android Authority that the feature saw limited use."
+            image: /ai/images/2026/google-pixel-camera-coach.jpg
+            image_alt: "Back of a Google Pixel phone hanging on a display"
+    stocks:
+      as_of: "2026-12-29"
+      as_of_label: "Prices as of market close Tue Dec 29, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 140.11
+          change: -1.74
+          change_pct: -1.23
+        - ticker: MSFT
+          name: Microsoft
+          price: 461.84
+          change: -1.89
+          change_pct: -0.41
+        - ticker: GOOGL
+          name: Alphabet
+          price: 285.55
+          change: -4.61
+          change_pct: -1.59
+        - ticker: META
+          name: Meta
+          price: 722.07
+          change: -7.04
+          change_pct: -0.97
+        - ticker: AMZN
+          name: Amazon
+          price: 273.99
+          change: -0.05
+          change_pct: -0.02
+        - ticker: AAPL
+          name: Apple
+          price: 343.40
+          change: -0.36
+          change_pct: -0.10
+        - ticker: AMD
+          name: AMD
+          price: 476.95
+          change: -7.18
+          change_pct: -1.48
+        - ticker: TSM
+          name: TSMC
+          price: 342.59
+          change: -5.44
+          change_pct: -1.56
+        - ticker: AVGO
+          name: Broadcom
+          price: 397.98
+          change: -6.14
+          change_pct: -1.52
+        - ticker: PLTR
+          name: Palantir
+          price: 208.53
+          change: 1.71
+          change_pct: 0.83
+        - ticker: ANT
+          name: Anthropic
+          price: 150.34
+          change: -3.82
+          change_pct: -2.48
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 154.50
+          change: 0.03
+          change_pct: 0.02
+
   - id: 2026-12-29
     heading: "Tuesday, Dec 29, 2026"
     summary: >
