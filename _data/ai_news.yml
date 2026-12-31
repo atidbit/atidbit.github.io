@@ -35,6 +35,160 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2026-12-31
+    heading: "Thursday, Dec 31, 2026"
+    summary: >
+      The New York Times reported that SpaceX spent more than a year using
+      Anthropic's models to train Grok, while Anthropic CEO Dario Amodei said
+      security will be the company's top priority in the new year. The NSA
+      listed the encryption standards most at risk from AI and urged a faster
+      move to post-quantum cryptography, five governors proposed shared state
+      rules for frontier AI, and South Korea told public agencies they may hang
+      up on AI agent calls. China Telecom released open weights for its
+      285-billion-parameter Xing4.1-Flash model.
+    sections:
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "SpaceX reportedly used Anthropic's Claude models to help train Grok"
+            source: Engadget
+            url: https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/
+            date: 2026-12-30
+            summary: "Citing more than a dozen current and former employees, The New York Times reported that SpaceX's AI division, formerly xAI, spent over a year distilling Anthropic's models to improve Grok and repeatedly found workarounds when Anthropic cut off its access. Anthropic had not publicly commented on the allegations."
+            image: /ai/images/2026/spacex-grok-claude.jpg
+            image_alt: "XChat, X, and Grok app icons on a phone screen"
+          - title: "Dario Amodei says security will be Anthropic's top priority after fending off attackers"
+            source: The Decoder
+            url: https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/
+            date: 2026-12-31
+            summary: "Amodei confirmed on X that attackers failed to break into Anthropic, unlike at Google, but said luck played a part and the company needs much stronger security. Anthropic has been moving some of its best developers into security roles and will step up that effort in January, and Amodei urged the industry to invest more even if it slows model development."
+            image: /ai/images/2026/anthropic-security-priority.jpg
+            image_alt: "Anthropic logo on a wall"
+          - title: "NSA names the encryption standards most at risk from AI and urges a faster switch"
+            source: Engadget
+            url: https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/
+            date: 2026-12-31
+            summary: "Following its early-December warning with CISA, the NSA urged companies to move to post-quantum cryptography with increased urgency and posted a list of the cryptographic standards at highest risk of being cracked by AI. NIST published a timeline for deprecating those standards."
+            image: /ai/images/2026/us-crypto-standards-ai.jpg
+            image_alt: "National Security Agency seal on a phone screen"
+          - title: "Five governors propose shared state rules for frontier AI companies"
+            source: AI Affairs
+            url: https://www.aiaffairs.com/government/five-governors-coordinated-state-ai-rules/
+            date: 2026-12-30
+            summary: "The Democratic governors of New Jersey, Pennsylvania, Delaware, Virginia, and Maryland proposed common principles that would let governments order dangerous AI systems shut down and require developers to pay for independent safety tests before and after release. The plan draws largely on New Jersey Gov. Mikie Sherrill's AI proposal."
+            image: /ai/images/2026/governors-state-ai-rules.jpg
+            image_alt: "New Jersey Gov. Mikie Sherrill outdoors"
+          - title: "South Korea lets public agencies hang up on AI agent calls"
+            source: The Decoder
+            url: https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/
+            date: 2026-12-30
+            summary: "Emergency government guidelines let public employees end calls from AI agents that call repeatedly, tie up lines, insult staff, or fail to identify themselves as AI, without hurting their performance ratings. Requests needing identity checks should come from people themselves, and calls involving risk to life or safety will still be routed immediately."
+            image: /ai/images/2026/south-korea-ai-agent-calls.jpg
+            image_alt: "South Korean flag"
+          - title: "Anthropic faces a federal privacy class action over its Claude Desktop device test"
+            source: AI Affairs
+            url: https://www.aiaffairs.com/government/anthropic-claude-desktop-privacy-class-action/
+            date: 2026-12-31
+            summary: "A proposed class action filed Dec. 30 in the Northern District of California targets the temporary Claude Desktop test that Anthropic said was meant to detect bulk fake accounts and resellers. The complaint contains allegations only; Anthropic said the test reached fewer than 10% of personal accounts."
+            image: /ai/images/2026/claude-desktop-class-action.jpg
+            image_alt: "Illustration for the Claude Desktop class action story"
+      - label: Models & Releases
+        pill: Models
+        items:
+          - title: "China Telecom releases open weights for its 285B-parameter Xing4.1-Flash"
+            source: AI Affairs
+            url: https://www.aiaffairs.com/technology/china-telecom-xing4-1-flash-285b-ascend-open-weights/
+            date: 2026-12-31
+            summary: "The mixture-of-experts model, aimed at agents and coding, activates 17 billion of its 285 billion parameters per token and is available under Apache 2.0. China Telecom says it was trained on 8,192 Huawei Ascend 910C chips."
+            image: /ai/images/2026/china-telecom-xing.jpg
+            image_alt: "China Telecom building behind an entrance sign and trees"
+      - label: Research
+        pill: Research
+        items:
+          - title: "NEJM AI will use AI checks as a standard part of peer review in 2027"
+            source: The Decoder
+            url: https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/
+            date: 2026-12-30
+            summary: "Facing a surge in submissions, the clinical AI journal will cut the minimum number of outside reviewers from two to one and have editors use AI to look for statistical errors and overlooked confounders. Editors may only use licensed enterprise tools whose providers are barred from storing manuscripts or training on them."
+            image: /ai/images/2026/nejm-ai-peer-review.jpg
+            image_alt: "Illustration of a stethoscope dissolving into a network of dots"
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "NRG signs a 15-year deal to supply about 1 GW to an AI hyperscaler from a new Texas plant"
+            source: AI Affairs
+            url: https://www.aiaffairs.com/markets/nrg-1gw-ai-power-deal-texas-gas-plant/
+            date: 2026-12-30
+            summary: "Power for the unnamed cloud and AI customer would come from a planned $3.2 billion, 1.2 GW gas plant near Donie, Texas, with the remaining 200 MW going to the ERCOT grid. NRG expects the first unit to run in late 2029 and full contracted capacity in early 2030."
+            image: /ai/images/2026/nrg-ai-power-texas.jpg
+            image_alt: "Server room with blue-lit network equipment"
+    stocks:
+      as_of: "2026-12-30"
+      as_of_label: "Prices as of market close Wed Dec 30, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 136.67
+          change: -3.44
+          change_pct: -2.46
+        - ticker: MSFT
+          name: Microsoft
+          price: 462.17
+          change: 0.33
+          change_pct: 0.07
+        - ticker: GOOGL
+          name: Alphabet
+          price: 282.05
+          change: -3.50
+          change_pct: -1.23
+        - ticker: META
+          name: Meta
+          price: 705.19
+          change: -16.88
+          change_pct: -2.34
+        - ticker: AMZN
+          name: Amazon
+          price: 271.84
+          change: -2.15
+          change_pct: -0.78
+        - ticker: AAPL
+          name: Apple
+          price: 339.98
+          change: -3.42
+          change_pct: -1.00
+        - ticker: AMD
+          name: AMD
+          price: 473.05
+          change: -3.90
+          change_pct: -0.82
+        - ticker: TSM
+          name: TSMC
+          price: 341.38
+          change: -1.21
+          change_pct: -0.35
+        - ticker: AVGO
+          name: Broadcom
+          price: 393.69
+          change: -4.29
+          change_pct: -1.08
+        - ticker: PLTR
+          name: Palantir
+          price: 212.92
+          change: 4.39
+          change_pct: 2.11
+        - ticker: ANT
+          name: Anthropic
+          price: 153.37
+          change: 3.03
+          change_pct: 2.02
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 151.00
+          change: -3.50
+          change_pct: -2.27
+
   - id: 2026-12-30
     heading: "Wednesday, Dec 30, 2026"
     summary: >
