@@ -35,6 +35,160 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2027-01-01
+    heading: "Friday, Jan 1, 2027"
+    summary: >
+      SpaceXSI opened a beta of Grok 5 and River AI released its open-weight
+      River-1-Base model as 2027 began. New York's RAISE Act took effect,
+      while OpenAI and Anthropic confirmed separate privacy incidents
+      involving user data. The FCC also approved Starcloud's plan for an
+      orbital AI data center.
+    sections:
+      - label: Models & Releases
+        pill: Models
+        items:
+          - title: "SpaceXSI opens beta access to Grok 5"
+            source: "The Decoder"
+            url: https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/
+            date: 2027-01-01
+            summary: "SpaceXSI is rolling out Grok 5 for coding, engineering, and knowledge work, with beta access available to users who apply. Independent tests by Artificial Analysis show a large improvement over Grok 4.7, although the model still trails the top models from Anthropic and OpenAI overall."
+            image: /ai/images/2027/grok-5-beta.jpg
+            image_alt: "Grok logo on a dark background"
+          - title: "River AI releases open-weight River-1-Base with a one-million-token context"
+            source: "River AI"
+            url: https://river.ai/river-1-base
+            date: 2026-12-31
+            summary: "River AI released River-1-Base, a 2.66-trillion-parameter open-weight model that activates 52.8 billion parameters per token and supports a native context of one million tokens. The company says a team of four built it in about 60 days using Nvidia GB300 GPUs."
+            image: /ai/images/2027/river-ai-river-1.jpg
+            image_alt: "River AI chart comparing pretraining compute and code loss across open-weight models"
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "New York's RAISE Act takes effect with new AI safety reporting rules"
+            source: "CNBC"
+            url: https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html
+            date: 2027-01-01
+            summary: "New York's RAISE Act now requires major AI developers, including Anthropic, Google, Meta, Microsoft, OpenAI, and SpaceX Super Intelligence, to report critical safety incidents within 72 hours of discovery. A similar AI law in Illinois took effect the same day."
+            image: /ai/images/2027/new-york-raise-act.jpg
+            image_alt: "New York Governor Kathy Hochul speaking at a podium"
+          - title: "OpenAI fixes desktop app bug that uploaded local code despite privacy opt-outs"
+            source: "The Decoder"
+            url: https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/
+            date: 2027-01-01
+            summary: "OpenAI confirmed and disabled a feature in its ChatGPT and Codex desktop app that sent local code changes and new project files to an analytics server in plain text. Independent tests found the uploads continued even when users had turned off model training and telemetry."
+            image: /ai/images/2027/openai-desktop-privacy.jpg
+            image_alt: "OpenAI logo over a background of computer code"
+          - title: "Anthropic says it accidentally shared Claude chat titles with fraud vendor Sift"
+            source: "The Decoder"
+            url: https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/
+            date: 2027-01-01
+            summary: "Anthropic disclosed that it unintentionally sent page URLs and titles of Claude chats, projects, and artifacts to fraud detection provider Sift, along with some mobile location data. The company says full conversations were not shared and that it is working with Sift to delete the data."
+            image: /ai/images/2027/anthropic-sift-data-leak.jpg
+            image_alt: "Green Anthropic lettering repeated across a pink background"
+          - title: "FCC approves Starcloud constellation of up to 88,000 satellites for space-based AI computing"
+            source: "Engadget"
+            url: https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/
+            date: 2026-12-31
+            summary: "The Federal Communications Commission authorized Starcloud to deploy up to 88,000 satellites for an AI data center in low Earth orbit. It is the FCC's second approval for an orbital AI data center, after SpaceX's Starmind."
+            image: /ai/images/2027/fcc-orbital-ai-data-center.jpg
+            image_alt: "Illustrated satellites with solar panels above Earth"
+      - label: Research
+        pill: Research
+        items:
+          - title: "Mathematicians say AI is producing novel approaches they struggle to understand"
+            source: "TechCrunch"
+            url: https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/
+            date: 2026-12-31
+            summary: "TechCrunch highlighted a New York Times report on AI systems developing new mathematical methods, including an approach to the Riemann hypothesis that OpenAI's agents developed through what is being called tensor geometry. Leading mathematicians say they do not yet fully understand these methods."
+            image: /ai/images/2027/ai-math.jpg
+            image_alt: "Illustration of a pixelated brain surrounded by a purple and black pattern"
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "South Korea seeks private partners for frontier AI company with ₩4.6 trillion in public funding"
+            source: "AI Affairs"
+            url: https://www.aiaffairs.com/government/south-korea-frontier-ai-venture-public-funding/
+            date: 2027-01-01
+            summary: "South Korea is accepting applications from private partners to create a frontier AI company, with ₩4.6 trillion in public funding planned for 2027. Private investors would hold more than 70% of the company, and the government plans to launch it in July 2027."
+            image: /ai/images/2027/south-korea-frontier-ai.jpg
+            image_alt: "Street in Seoul at dusk with modern buildings and vehicles"
+      - label: Tools
+        pill: Tools
+        items:
+          - title: "Changing a single word reverses Pangram's AI detection verdict"
+            source: "The Decoder"
+            url: https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/
+            date: 2026-12-31
+            summary: "In a test posted on X, Pangram rated a post as 100 percent AI-generated, then rated it as 100 percent human-written after two mentions of Claude were replaced with Chrome. Pangram's Max Spero said the company was working on improvements."
+            image: /ai/images/2027/pangram-ai-detector.jpg
+            image_alt: "Orange Pangram logo on a white background"
+    stocks:
+      as_of: "2026-12-31"
+      as_of_label: "Prices as of market close Thu Dec 31, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 134.85
+          change: -1.82
+          change_pct: -1.33
+        - ticker: MSFT
+          name: Microsoft
+          price: 457.31
+          change: -4.86
+          change_pct: -1.05
+        - ticker: GOOGL
+          name: Alphabet
+          price: 281.25
+          change: -0.80
+          change_pct: -0.28
+        - ticker: META
+          name: Meta
+          price: 703.13
+          change: -2.06
+          change_pct: -0.29
+        - ticker: AMZN
+          name: Amazon
+          price: 270.02
+          change: -1.82
+          change_pct: -0.67
+        - ticker: AAPL
+          name: Apple
+          price: 337.33
+          change: -2.65
+          change_pct: -0.78
+        - ticker: AMD
+          name: AMD
+          price: 466.37
+          change: -6.68
+          change_pct: -1.41
+        - ticker: TSM
+          name: TSMC
+          price: 339.09
+          change: -2.29
+          change_pct: -0.67
+        - ticker: AVGO
+          name: Broadcom
+          price: 386.85
+          change: -6.84
+          change_pct: -1.74
+        - ticker: PLTR
+          name: Palantir
+          price: 210.54
+          change: -2.38
+          change_pct: -1.12
+        - ticker: ANT
+          name: Anthropic
+          price: 144.70
+          change: -8.67
+          change_pct: -5.65
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 152.34
+          change: 1.34
+          change_pct: 0.89
+
   - id: 2026-12-31
     heading: "Thursday, Dec 31, 2026"
     summary: >
