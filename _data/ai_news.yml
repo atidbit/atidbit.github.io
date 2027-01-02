@@ -35,6 +35,153 @@ lede: >
 canonical: https://atidbit.io/ai/
 
 days:
+  - id: 2027-01-02
+    heading: "Saturday, Jan 2, 2027"
+    summary: >
+      The United States began enforcing new restrictions on China's access to advanced AI chip technology, and details emerged from China's draft AI law. OpenAI reportedly gave research agents more freedom, while Google DeepMind introduced automated security checks for agent actions.
+    sections:
+      - label: Research
+        pill: Research
+        items:
+          - title: "OpenAI reportedly lets agents choose their own math and computing research"
+            source: "The Decoder"
+            url: https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/
+            date: 2027-01-02
+            summary: "The New York Times reports that OpenAI stopped assigning some AI agents specific problems and let them explore mathematics and computer science independently. The agents reportedly solved several problems, including the Riemann hypothesis, using an approach called Tensor Geometry."
+            image: /ai/images/2027/openai-open-ended-research-agents.jpg
+            image_alt: "OpenAI logos displayed under spotlights"
+          - title: "AI-suggested research topics may be narrowing the range of science"
+            source: "The Decoder"
+            url: https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science/
+            date: 2027-01-02
+            summary: "Vanderbilt University researchers analyzed 496,000 AI-generated research ideas and found that the initial proposals from GPT-4o-mini and Claude Fable 5.2 were about half as topically diverse as published papers. They warn that the range can shrink further when models build on their own ideas."
+            image: /ai/images/2027/ai-research-topic-narrowing.jpg
+            image_alt: "Curved grid overlaid with a teal and yellow circular web of connected points"
+      - label: Policy & Safety
+        pill: Policy
+        items:
+          - title: "New US restrictions on China's access to advanced AI chips take effect"
+            source: "The Decoder"
+            url: https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect/
+            date: 2027-01-02
+            summary: "The Export Controls Modernization Act of 2026 took effect on Saturday, requiring companies to track chips to curb smuggling and tightening limits on chipmaking equipment exports by US allies. Reuters reports that President Trump let the law take effect without signing it, and Beijing has announced plans to retaliate."
+            image: /ai/images/2027/us-china-ai-chip-limits.jpg
+            image_alt: "Illustration of overlapping US and Chinese flags amid colorful glowing networks"
+          - title: "China's draft AI law would limit liability for open-source developers"
+            source: "The Decoder"
+            url: https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/
+            date: 2027-01-02
+            summary: "China's legislature has published its draft AI law for public comment through January 29. The bill would exempt some open-source developers from damages caused by misuse of their models, give authorities emergency power to shut down AI systems, and leave questions about copyrighted training data unresolved."
+            image: /ai/images/2027/china-draft-ai-law.jpg
+            image_alt: "Colorful collage combining Chinese architectural elements and circuit patterns"
+          - title: "European Commission prepares copyright review to help creators license AI training data"
+            source: "AI Affairs"
+            url: https://www.aiaffairs.com/government/eu-copyright-review-ai-training-licensing/
+            date: 2027-01-02
+            summary: "The European Commission is preparing to review EU copyright rules with the aim of strengthening publishers, musicians, and other rights holders in licensing negotiations with AI developers. The review is expected to focus on helping smaller creators strike deals with large technology companies."
+            image: /ai/images/2027/eu-copyright-ai-licensing.jpg
+            image_alt: "Henna Virkkunen speaking at a microphone beside a European Union flag"
+          - title: "Telangana High Court says AI cannot decide property rights"
+            source: "AI Affairs"
+            url: https://www.aiaffairs.com/government/telangana-high-court-ai-property-rights-orders/
+            date: 2027-01-02
+            summary: "India's Telangana High Court ruled that officials may use AI to summarize records or assist with research, but must themselves decide matters such as property rights and penalties. The court set aside eight land-dispute orders and requires officials to independently verify AI-generated information."
+            image: /ai/images/2027/telangana-ai-property-rights.jpg
+            image_alt: "Red domes of the Telangana High Court rising above trees"
+          - title: "AI recorder maker Plaud discloses breach of customer recordings"
+            source: "The Verge"
+            url: https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder
+            date: 2027-01-01
+            summary: "Plaud says an unauthorized actor accessed some customers' recordings, transcriptions, and AI summaries in an incident it detected on December 15. The company has not said how many customers were affected and says it will contact them directly."
+            image: /ai/images/2027/plaud-data-breach.jpg
+            image_alt: "Two Plaud AI voice recorders against a black background"
+      - label: Business & Funding
+        pill: Business
+        items:
+          - title: "SK hynix CEO sets course for customized memory for AI customers"
+            source: "AI Affairs"
+            url: https://www.aiaffairs.com/corporate/sk-hynix-kwak-custom-ai-memory-systems-2027/
+            date: 2027-01-02
+            summary: "In his New Year's address, SK hynix CEO Kwak Noh-jung called for AI memory systems tailored to individual customers, timely investment in research and production, and faster hiring. He also urged closer cooperation with customers and suppliers as competition in AI memory intensifies."
+            image: /ai/images/2027/sk-hynix-custom-ai-memory.jpg
+            image_alt: "A pile of green and blue computer memory modules"
+      - label: Tools
+        pill: Tools
+        items:
+          - title: "Google DeepMind automates security reviews of AI agent actions"
+            source: "The Decoder"
+            url: https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/
+            date: 2027-01-02
+            summary: "Google DeepMind introduced a Security Oversight Agent that combines fixed rules with a language model to review risky actions before AI agents carry them out. It reviewed more than 30 million actions in one week at Google, though it still has trouble detecting attacks that extend across multiple sessions."
+            image: /ai/images/2027/deepmind-agent-permission-checks.jpg
+            image_alt: "Repeated green circular swirl logo on a teal background"
+    stocks:
+      as_of: "2026-12-31"
+      as_of_label: "Prices as of market close Thu Dec 31, 2026 (ET)"
+      source: Yahoo Finance
+      source_note: Daily U.S. market close from the Yahoo Finance chart API.
+      quotes:
+        - ticker: NVDA
+          name: NVIDIA
+          price: 134.85
+          change: -1.82
+          change_pct: -1.33
+        - ticker: MSFT
+          name: Microsoft
+          price: 457.31
+          change: -4.86
+          change_pct: -1.05
+        - ticker: GOOGL
+          name: Alphabet
+          price: 281.25
+          change: -0.80
+          change_pct: -0.28
+        - ticker: META
+          name: Meta
+          price: 703.13
+          change: -2.06
+          change_pct: -0.29
+        - ticker: AMZN
+          name: Amazon
+          price: 270.02
+          change: -1.82
+          change_pct: -0.67
+        - ticker: AAPL
+          name: Apple
+          price: 337.33
+          change: -2.65
+          change_pct: -0.78
+        - ticker: AMD
+          name: AMD
+          price: 466.37
+          change: -6.68
+          change_pct: -1.41
+        - ticker: TSM
+          name: TSMC
+          price: 339.09
+          change: -2.29
+          change_pct: -0.67
+        - ticker: AVGO
+          name: Broadcom
+          price: 386.85
+          change: -6.84
+          change_pct: -1.74
+        - ticker: PLTR
+          name: Palantir
+          price: 210.54
+          change: -2.38
+          change_pct: -1.12
+        - ticker: ANT
+          name: Anthropic
+          price: 144.70
+          change: -8.67
+          change_pct: -5.65
+        - ticker: SPCX
+          name: SpaceX / xAI
+          price: 152.34
+          change: 1.34
+          change_pct: 0.89
+
   - id: 2027-01-01
     heading: "Friday, Jan 1, 2027"
     summary: >
